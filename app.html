@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matristräning i App Store</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Kort adress till appen: matristest.se/app. Inte i sitemap.xml.
+     Länken märks av build/kampanjlankar.py med etiketten app; adressen i
+     meta refresh skrivs för hand och ska vara samma som länkens. Skriptet
+     läser länken, så den är sanningen när JavaScript finns. -->
+<meta http-equiv="refresh" content="0;url=https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=app&amp;mt=8">
+<link rel="stylesheet" href="/assets/site.css?v=17">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  location.replace(document.getElementById("store").href);
+});
+</script>
+</head>
+<body>
+<div class="page">
+<nav class="nav"><a class="wordmark" href="/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Matristräning</span></a></nav>
+<main>
+  <section class="block-head" style="padding-top:96px">
+    <h1>Till App Store</h1>
+    <p>Appen öppnas i App Store. Händer inget, tryck på knappen. <span lang="en">Opening the App Store. If nothing happens, tap the button.</span></p>
+    <div class="actions" style="display:flex;gap:12px;justify-content:center;margin-top:24px"><a class="button primary" id="store" href="https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=app&amp;mt=8">Öppna i App Store</a></div>
+  </section>
+</main>
+</div>
+</body>
+</html>
