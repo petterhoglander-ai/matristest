@@ -2,111 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rotation of the whole cell: how the rule works in matrix tests</title>
-<meta name="description" content="Rotation of the whole cell: everything in the cell turns by the same number of degrees from cell to cell, figure, lines and dot together. Solved example with answer.">
-<link rel="canonical" href="https://matristest.se/en/rules/rotation-of-the-whole-cell.html">
-<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/rotation-av-hela-rutan.html">
-<link rel="alternate" hreflang="en" href="https://matristest.se/en/rules/rotation-of-the-whole-cell.html">
-<link rel="alternate" hreflang="de" href="https://matristest.se/de/regeln/drehung-des-ganzen-feldes.html">
-<link rel="alternate" hreflang="nb" href="https://matristest.se/no/regler/rotasjon-av-hele-ruten.html">
-<link rel="alternate" hreflang="da" href="https://matristest.se/da/regler/rotation-af-hele-feltet.html">
-<link rel="alternate" hreflang="x-default" href="https://matristest.se/regler/rotation-av-hela-rutan.html">
-<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Matrix Reasoning Trainer">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="Rotation of the whole cell: how the rule works in matrix tests">
-<meta property="og:description" content="Rotation of the whole cell: everything in the cell turns by the same number of degrees from cell to cell, figure, lines and dot together. Solved example with answer.">
-<meta property="og:url" content="https://matristest.se/en/rules/rotation-of-the-whole-cell.html">
-<meta property="og:image" content="https://matristest.se/assets/img/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="apple-itunes-app" content="app-id=6814397251">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?v=17">
+<link rel="canonical" href="https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html">
+<meta http-equiv="refresh" content="0; url=https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html">
+<script>location.replace("https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html" + location.hash);</script>
 </head>
 <body>
-<div class="page">
-
-<nav class="nav" aria-label="Main menu">
-  <a class="wordmark" href="/en/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Matrix Reasoning Trainer</span></a>
-  <div class="links"><a href="/en/#try">Try a task</a><a href="/en/rules/">The rules</a><a href="/en/matrix-reasoning-test.html">About matrix tests</a></div>
-  <div class="spacer"></div>
-  <div class="lang" aria-label="Language"><a href="/regler/rotation-av-hela-rutan.html" lang="sv" hreflang="sv">SV</a><span lang="en">EN</span></div>
-  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
-  <a class="cta" href="https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=en-rules&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Try it for free</a>
-</nav>
-
-<main>
-  <header class="page-header">
-    <p class="meta">Rule type in matrix reasoning tests</p>
-    <h1>Rotation of the whole cell</h1>
-  </header>
-
-  <div class="narrow">
-  <article class="card prose">
-    <h2>How the rule works</h2>
-    <p>The whole content of the cell turns by the same number of degrees from cell to cell, 90 or 180, clockwise or counterclockwise. The figure, the lines along the edge and the dot turn together, as if the paper itself were turned.</p>
-    <p>The difference from a figure merely rotating is that everything comes along. A task where the lines along the edge change place at the same time as the figure turns is almost always a rotation of the whole cell. Fix your eye on one corner and follow it.</p>
-  </article>
-
-  <section class="card example" aria-labelledby="exempel">
-    <h2 id="exempel">Solved example</h2>
-    <p class="caption">The bottom right cell is the answer, marked. The explanation below the matrix is the same text the app gives.</p>
-    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:87,&quot;position&quot;:6,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:174,&quot;position&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:93,&quot;position&quot;:2,&quot;rotation&quot;:270,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:174,&quot;position&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:93,&quot;position&quot;:2,&quot;rotation&quot;:270,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:171,&quot;position&quot;:4,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:93,&quot;position&quot;:2,&quot;rotation&quot;:270,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:171,&quot;position&quot;:4,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:87,&quot;position&quot;:6,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:1}],&quot;revealed&quot;:8}' data-matrix-label="Solved matrix of three by three cells"></div>
-    <h3>Rules in the example</h3>
-    <ul>
-      <li>The whole content of the cell rotates 90 degrees clockwise to the right and 90 degrees downwards.</li>
-      <li>The size is very small, medium and very large, once in every row and every column.</li>
-      <li>Everything else is the same in every cell.</li>
-    </ul>
-    <p class="caption">Level 4 in the app. The same example is shown in the app after a wrong answer on this rule. Rules in the example: Rotation of the whole cell, Three values distributed.</p>
-  </section>
-
-  <section class="card prose">
-    <h2>How to recognise it</h2>
-    <ol>
-      <li>Do the edge lines change place between cells while the figure turns at the same time? Then the whole cell is turning.</li>
-      <li>Pick a clear marker, a corner or a line, and see how many degrees it moves per step.</li>
-      <li>Turn the second cell of the last row the same amount. Check that both figure and lines match the option.</li>
-    </ol>
-    <p class="caption">More about the format: <a href="/en/matrix-reasoning-test.html">what a matrix reasoning test is</a> and <a href="/en/logical-reasoning-test.html">how logical reasoning tests are used in recruitment</a>.</p>
-  </section>
-
-  <nav class="pager" aria-label="All rules">
-    <a class="prev" href="/en/rules/mirroring.html"><span>Previous rule</span><strong>Mirroring</strong></a>
-    <a class="all" href="/en/rules/">All rules</a>
-    <a class="next" href="/en/rules/nested-figures.html"><span>Next rule</span><strong>Nested figures</strong></a>
-  </nav>
-  </div>
-
-  <section class="block" id="get">
-    <div class="cta-panel">
-      <h2>Practise for real.</h2>
-      <p>In the app the tasks are generated on the phone and the answer explains every rule. Five tasks are free; the rest unlocks with a one-time purchase.</p>
-      <a class="button light" href="https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=en-rules&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Get it on the App Store</a>
-      <p class="note">Requires an iPhone with iOS 17 or later.</p>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <nav>
-    <a href="/en/">Start</a>
-    <a href="/en/privacy.html">Privacy policy</a>
-    <a href="/en/support.html">Support</a>
-    <a href="/regler/rotation-av-hela-rutan.html" hreflang="sv">Svenska</a>
-    <a href="/de/regeln/drehung-des-ganzen-feldes.html" hreflang="de">Deutsch</a>
-    <a href="/no/regler/rotasjon-av-hele-ruten.html" hreflang="nb">Norsk</a>
-    <a href="/da/regler/rotation-af-hele-feltet.html" hreflang="da">Dansk</a>
-  </nav>
-</footer>
-</div>
-<script src="/assets/matrix.js?v=17" defer></script>
+<p><a href="https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html">https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html</a></p>
 </body>
 </html>
