@@ -14,7 +14,12 @@
     en: ["This page is available in English.", "Read in English", "Close"],
     de: ["Diese Seite gibt es auch auf Deutsch.", "Auf Deutsch lesen", "Schließen"],
     nb: ["Denne siden finnes også på norsk.", "Les på norsk", "Lukk"],
-    da: ["Denne side findes også på dansk.", "Læs på dansk", "Luk"]
+    da: ["Denne side findes også på dansk.", "Læs på dansk", "Luk"],
+    nl: ["Deze pagina is ook in het Nederlands beschikbaar.", "Lees in het Nederlands", "Sluiten"],
+    fr: ["Cette page existe aussi en français.", "Lire en français", "Fermer"],
+    es: ["Esta página también está en español.", "Leer en español", "Cerrar"],
+    fi: ["Tämä sivu on myös suomeksi.", "Lue suomeksi", "Sulje"],
+    pl: ["Ta strona jest też dostępna po polsku.", "Czytaj po polsku", "Zamknij"]
   };
 
   function code(tag) {

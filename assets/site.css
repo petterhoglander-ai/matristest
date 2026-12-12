@@ -328,6 +328,30 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .dark-card .caption { opacity: 0.6; }
 @media (max-width: 820px) { .dark-card { grid-template-columns: 1fr; } }
 
+/* Inför testet som karusell (2026-12-12): en bild per test som har en
+   sida på sidans språk. Bläddras med punkterna under, med pilarna på
+   tangentbordet eller med fingret. Utan skript står bilderna i rad och
+   går att svepa. */
+.carousel { position: relative; }
+.carousel-track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: var(--radius-panel);
+}
+.carousel-track::-webkit-scrollbar { display: none; }
+.carousel-track > .dark-card { flex: 0 0 100%; scroll-snap-align: start; }
+.carousel-dots { display: flex; justify-content: center; gap: 4px; margin-top: var(--space-snug); }
+.carousel-dots button {
+  width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer;
+  display: grid; place-items: center;
+}
+.carousel-dots button::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--ink); opacity: 0.25; transition: opacity 0.2s, transform 0.2s;
+}
+.carousel-dots button[aria-current="true"]::before { opacity: 0.9; transform: scale(1.25); }
+.carousel-dots button:focus-visible { outline: 2px solid var(--accent, currentColor); border-radius: 50%; }
+@media (prefers-reduced-motion: reduce) { .carousel-track { scroll-behavior: auto; } }
+
 /* Hämta appen. */
 .cta-panel {
   border-radius: var(--radius-panel); text-align: center; color: #FFFFFF;

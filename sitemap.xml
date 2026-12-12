@@ -2,32 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://matristest.se/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/"/>
   </url>
   <url>
     <loc>https://matristest.se/vad-ar-ett-matristest.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/vad-ar-ett-matristest.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/matrix-reasoning-test.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrizentest.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/hva-er-en-matrisetest.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/hvad-er-en-matrixtest.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/abstract-redeneren.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/test-de-matrices.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/que-es-un-test-de-matrices.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/mika-on-matriisitesti.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-matryc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/matrix-reasoning-test.html"/>
   </url>
   <url>
     <loc>https://matristest.se/begavningstest.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/begavningstest.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/logical-reasoning-test.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/einstellungstest-logisches-denken.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/evnetest.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/logiktest.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/capaciteitentest.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/test-psychotechnique.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/test-psicotecnico.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/soveltuvuustesti.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-logiczny.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/logical-reasoning-test.html"/>
   </url>
   <url>
@@ -41,13 +56,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/alva-labs-logic-test.html"/>
   </url>
   <url>
-    <loc>https://matristest.se/alva-labs-logiktest-exempel.html</loc>
-    <lastmod>2026-12-12</lastmod>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest-exempel.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html"/>
-  </url>
-  <url>
     <loc>https://matristest.se/matrigma-test.html</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/matrigma-test.html"/>
@@ -55,6 +63,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrigma-test.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/matrigma-test.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/matrigma-test.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/matrigma-testi.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/matrigma-test.html"/>
   </url>
   <url>
@@ -65,6 +74,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/raven-matrizentest.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/raven-matriser.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/raven-matricer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/raven-matrices.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/matrices-de-raven.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/matrices-de-raven.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/ravenin-matriisit.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/matryce-ravena.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/ravens-progressive-matrices.html"/>
   </url>
   <url>
@@ -82,6 +96,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/shl-test-induktives-denken.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/shl-test.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/shl-test.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/shl-test.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/test-shl.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/test-shl.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/shl-testi.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-shl.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/shl-inductive-reasoning-test.html"/>
   </url>
   <url>
@@ -92,6 +111,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/cubiks-logiks-test.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/cubiks-logiks.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/cubiks-logiks.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/cubiks-logiks.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/cubiks-logiks.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/cubiks-logiks.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/cubiks-logiks.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-cubiks-logiks.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/cubiks-logiks-test.html"/>
   </url>
   <url>
@@ -137,37 +161,123 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/"/>
   </url>
   <url>
     <loc>https://matristest.se/integritetspolicy.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/integritetspolicy.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/datenschutz.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/personvern.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/privatlivspolitik.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/privacybeleid.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/politique-de-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/tietosuojakaytanto.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/polityka-prywatnosci.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/privacy.html"/>
   </url>
   <url>
     <loc>https://matristest.se/support.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/support.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/support.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/support.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/support.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/support.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/support.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/support.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/tuki.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/pomoc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/support.html"/>
   </url>
   <url>
     <loc>https://matristest.se/villkor.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/villkor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/nutzungsbedingungen.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/vilkar.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/vilkaar.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/gebruiksvoorwaarden.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/conditions-d-utilisation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/condiciones.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/kayttoehdot.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/regulamin.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/terms.html"/>
+  </url>
+  <url>
+    <loc>https://matristest.se/alva-labs-logiktest-exempel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest-exempel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/alva-labs-logiktest-beispiele.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/alva-labs-logikktest-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/alva-labs-logiktest-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html"/>
+  </url>
+  <url>
+    <loc>https://matristest.se/raven-matriser-exempel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/raven-matriser-exempel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/ravens-progressive-matrices-examples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/raven-matrizentest-beispiele.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/raven-matriser-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/raven-matricer-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/raven-matrices-voorbeelden.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/matrices-de-raven-exemples.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/matrices-de-raven-ejemplos.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/ravenin-matriisit-esimerkit.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/matryce-ravena-przyklady.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/ravens-progressive-matrices-examples.html"/>
+  </url>
+  <url>
+    <loc>https://matristest.se/shl-test-exempel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/shl-test-exempel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/shl-inductive-reasoning-test-examples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/shl-test-induktives-denken-beispiele.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/shl-test-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/shl-test-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/shl-test-voorbeelden.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/test-shl-exemples.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/test-shl-ejemplos.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/shl-testi-esimerkit.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-shl-przyklady.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/shl-inductive-reasoning-test-examples.html"/>
+  </url>
+  <url>
+    <loc>https://matristest.se/matrigma-test-exempel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/matrigma-test-exempel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/matrigma-test-examples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrigma-test-beispiele.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/matrigma-test-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/matrigma-test-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/matrigma-testi-esimerkit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/matrigma-test-examples.html"/>
+  </url>
+  <url>
+    <loc>https://matristest.se/cubiks-logiks-exempel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/cubiks-logiks-exempel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/cubiks-logiks-test-examples.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/cubiks-logiks-test-beispiele.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/cubiks-logiks-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/cubiks-logiks-eksempler.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/cubiks-logiks-voorbeelden.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/cubiks-logiks-exemples.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/cubiks-logiks-ejemplos.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/cubiks-logiks-esimerkit.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-cubiks-logiks-przyklady.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/cubiks-logiks-test-examples.html"/>
   </url>
   <url>
     <loc>https://matristest.se/regler/stegvis-forandring.html</loc>
@@ -177,6 +287,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/schrittweise-aenderung.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/trinnvis-endring.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/trinvis-aendring.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/stapsgewijze-verandering.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/changement-pas-a-pas.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/cambio-paso-a-paso.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/vaiheittainen-muutos.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/zmiana-krok-po-kroku.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/step-by-step-change.html"/>
   </url>
   <url>
@@ -187,6 +302,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/verteilung-von-drei-werten.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/fordeling-av-tre.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/fordeling-af-tre.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/drie-waarden-verdeeld.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/trois-valeurs-reparties.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/tres-valores-repartidos.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/kolmen-arvon-jako.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/rozklad-trzech-wartosci.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/three-values-distributed.html"/>
   </url>
   <url>
@@ -197,6 +317,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/kombinierte-muster.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/monstre-slatt-sammen.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/monstre-lagt-sammen.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/gecombineerde-patronen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/motifs-combines.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/patrones-combinados.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/yhdistetyt-kuviot.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/nalozenie-wzorow.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/patterns-combined.html"/>
   </url>
   <url>
@@ -207,6 +332,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/sich-aufhebende-muster.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/monstre-som-opphever-hverandre.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/monstre-der-ophaever-hinanden.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/patronen-die-elkaar-opheffen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/motifs-qui-s-annulent.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/patrones-que-se-anulan.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/kumoutuvat-osat.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/wzory-ktore-sie-znosza.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/patterns-cancelling-out.html"/>
   </url>
   <url>
@@ -217,6 +347,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/gemeinsame-muster.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/felles-monster.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/faelles-monstre.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/gemeenschappelijke-patronen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/motifs-en-commun.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/patrones-en-comun.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/yhteiset-osat.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/czesc-wspolna.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/patterns-in-common.html"/>
   </url>
   <url>
@@ -227,6 +362,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/rechnen-mit-der-anzahl.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/regning-med-antall.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/regning-med-antal.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/rekenen-met-het-aantal.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/calcul-sur-le-nombre.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/aritmetica-con-el-numero.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/laskutoimitus-maarilla.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/dzialania-na-liczbie.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/arithmetic-on-the-number.html"/>
   </url>
   <url>
@@ -237,6 +377,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/bewegung-entlang-einer-bahn.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/bevegelse-langs-bane.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/bevaegelse-langs-en-bane.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/beweging-langs-een-baan.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/deplacement-le-long-d-un-trace.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/movimiento-por-una-trayectoria.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/liike-radalla.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/ruch-po-sciezce.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/movement-along-a-path.html"/>
   </url>
   <url>
@@ -247,6 +392,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/spiegelung.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/speiling.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/spejling.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/spiegeling.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/miroir.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/reflejo.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/peilaus.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/odbicie-lustrzane.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/mirroring.html"/>
   </url>
   <url>
@@ -257,6 +407,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/drehung-des-ganzen-feldes.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/rotasjon-av-hele-ruten.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/rotation-af-hele-feltet.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/rotatie-van-het-hele-vak.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/rotation-de-toute-la-case.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/rotacion-de-toda-la-celda.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/koko-ruudun-kierto.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/obrot-calej-komorki.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html"/>
   </url>
   <url>
@@ -267,6 +422,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/verschachtelte-figuren.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/figurer-inni-hverandre.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/figurer-i-figurer.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/figuren-in-elkaar.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/figures-imbriquees.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/figuras-anidadas.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/sisakkaiset-kuviot.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/figury-zagniezdzone.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/nested-figures.html"/>
   </url>
   <url>
@@ -277,6 +437,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/anzahl-der-ecken.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/antall-sider.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/antal-sider.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/aantal-zijden.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/nombre-de-cotes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/numero-de-lados.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/kulmien-maara.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/liczba-bokow.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/number-of-sides.html"/>
   </url>
   <url>
@@ -287,6 +452,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/fuellgrad.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/fyllingsgrad.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/fyldningsgrad.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/vullingsgraad.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/degre-de-remplissage.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/grado-de-relleno.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/tayttoaste.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/stopien-wypelnienia.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/degree-of-fill.html"/>
   </url>
   <url>
@@ -297,6 +467,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/bedingte-regel.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/betinget-regel.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/betinget-regel.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/voorwaardelijke-regel.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/regle-conditionnelle.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/regla-condicional.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/ehdollinen-saanto.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/regula-warunkowa.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/conditional-rule.html"/>
   </url>
   <url>
@@ -307,6 +482,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/gemeinsame-aenderung.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/samvariasjon.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/samvariation.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/samenhang.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/covariation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/covariacion.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/yhteisvaihtelu.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/wspolzmiennosc.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/covariation.html"/>
   </url>
   <url>
@@ -317,6 +497,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/platzweise-verknuepfung.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/plass-for-plass.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/plads-for-plads.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/combinatie-per-plek.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/combinaison-par-emplacement.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/combinacion-hueco-a-hueco.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/paikoittainen-yhdistely.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/laczenie-miejsce-po-miejscu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html"/>
   </url>
   <url>
@@ -327,6 +512,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/wachsender-schritt.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/voksende-steg.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/voksende-trin.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/groeiende-stap.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/pas-croissant.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/paso-creciente.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/kasvava-askel.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/rosnacy-krok.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/growing-step.html"/>
   </url>
   <url>
@@ -337,6 +527,11 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/drehen-und-wechseln-im-kreuz.html"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/veksling-i-korset.html"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/skift-i-korset.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/draaien-en-wisselen-in-het-kruis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/rotation-et-echange-dans-la-croix.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/giro-y-cambio-en-la-cruz.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/kierto-ja-vaihto-ristissa.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/obrot-i-zamiana-w-krzyzu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/turn-and-change-in-the-cross.html"/>
   </url>
 </urlset>

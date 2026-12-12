@@ -11,6 +11,7 @@
 <link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrigma-test.html">
 <link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/matrigma-test.html">
 <link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/matrigma-test.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/matrigma-testi.html">
 <link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/matrigma-test.html">
 <meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
@@ -77,6 +78,15 @@
   ]
 }
 </script>
+<style>
+.worked .solved { margin: var(--space-snug) auto; max-width: 360px; }
+.worked .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: var(--space-snug) auto 0; padding: 0; list-style: none; max-width: 360px; }
+.worked .choices li { margin: 0; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.worked .choices .glyph { aspect-ratio: 1; padding: 6px; border: 1.5px solid var(--hairline); border-radius: 12px; background: var(--card); margin-bottom: 4px; color: var(--ink); }
+.worked .choices .glyph svg { color: var(--ink); opacity: 1; }
+.worked details { margin-top: var(--space-snug); }
+.worked .answer { font-weight: 600; }
+</style>
 <script src="/assets/lang.js?v=1" defer></script>
 </head>
 <body>
@@ -196,6 +206,40 @@
         <li>Det finns också en version på 40 minuter. Får du den står det i instruktionerna.</li>
       </ul>
       <p class="caption">Enligt Assessios <a href="https://helpcenter2.assessio.com/product-documentation/matrigma" rel="nofollow">produktdokumentation</a> och <a href="https://www.assessio.com/candidates-students/" rel="nofollow">sida för kandidater</a>, lästa 2026-11-05. Matristräning är fristående och har ingen koppling till Assessio eller Matrigma. Nivån i appen är appens egen skala, inte en förutsägelse av resultatet på något annat test.</p>
+    </article>
+  </section>
+
+  <section class="block narrow worked" id="exempel">
+    <article class="card prose">
+      <h2>Så löser du en uppgift.</h2>
+      <p>Ett exempel med samma sorts regler: åtta rutor, en tom, sex alternativ. Försök själv innan du öppnar lösningen.</p>
+      <ol>
+        <li>Läs den översta raden från vänster till höger. Vad ändras, och hur?</li>
+        <li>Titta på varje egenskap för sig: form, antal, fyllnad, riktning. Ofta ändras två saker samtidigt efter var sin regel.</li>
+        <li>Kontrollera mot kolumnerna. En regel som stämmer i raderna men inte i kolumnerna är fel regel.</li>
+        <li>Bestäm vad den tomma rutan ska innehålla innan du tittar på alternativen. Välj sedan det enda som stämmer med alla regler.</li>
+      </ol>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},null],&quot;revealed&quot;:-1}' data-matrix-label="Matris med tre gånger tre rutor där den nedre högra är tom"></div>
+      <ol class="choices" aria-label="Sex svarsalternativ, A till F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Visa lösningen</summary>
+        <p class="answer">Svaret är C.</p>
+        <ul>
+          <li>Ofylld, fylld och streckad förekommer en gång i varje rad och varje kolumn.</li>
+          <li>Storleken ökar 1 steg åt höger och ändras inte nedåt.</li>
+          <li>Allt annat är lika i alla rutor.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Samma matris med svaret på plats"></div>
+        <p class="caption">Nivå 3 av 10 i appen. Regler: Fördelning av tre, Stegvis förändring.</p>
+      </details>
+      <p><a href="/matrigma-test-exempel.html">Fler lösta uppgifter, från lätt till svår</a></p>
     </article>
   </section>
 
@@ -324,10 +368,15 @@
     <a href="https://matrixreasoning.app/de/matrigma-test.html" hreflang="de">Deutsch</a>
     <a href="https://matrixreasoning.app/no/matrigma-test.html" hreflang="nb">Norsk</a>
     <a href="https://matrixreasoning.app/da/matrigma-test.html" hreflang="da">Dansk</a>
+    <a href="https://matrixreasoning.app/nl/" hreflang="nl">Nederlands</a>
+    <a href="https://matrixreasoning.app/fr/" hreflang="fr">Français</a>
+    <a href="https://matrixreasoning.app/es/" hreflang="es">Español</a>
+    <a href="https://matrixreasoning.app/fi/matrigma-testi.html" hreflang="fi">Suomi</a>
+    <a href="https://matrixreasoning.app/pl/" hreflang="pl">Polski</a>
   </nav>
 </footer>
 
 </div>
-<script src="/assets/matrix.js?v=17" defer></script>
+<script src="/assets/matrix.js?v=18" defer></script>
 </body>
 </html>

@@ -533,6 +533,91 @@
       wrongAnswer: "Forkert, det rigtige svar er {letter}",
       restart: "Tag testen igen",
       loadError: "Opgaverne kunne ikke indlæses."
+    },
+    nl: {
+      task: "Vraag {n} van {total}",
+      prompt: "Welke figuur past in het lege vak?",
+      optionLabel: "Optie {letter}",
+      progressLabel: "Vraag {n} van {total}",
+      resultLabel: "Je resultaat",
+      score: "{correct} van {total} goed",
+      pitchTitle: "Oefen in de app en ga twee niveaus omhoog.",
+      pitchBody: "Dat laten onze gegevens zien: zoveel stijgen gebruikers gemiddeld tussen hun eerste en hun laatste test. De uitleg verklaart elke regel die je mist.",
+      getApp: "Download in de App Store",
+      note: "Vijf opgaven gratis. Eenmalige aankoop, geen abonnement.",
+      review: "Toon de antwoorden",
+      right: "Goed",
+      wrongAnswer: "Fout, het juiste antwoord is {letter}",
+      restart: "Doe de test opnieuw",
+      loadError: "De opgaven konden niet worden geladen."
+    },
+    fr: {
+      task: "Question {n} sur {total}",
+      prompt: "Quelle figure va dans la case vide ?",
+      optionLabel: "Option {letter}",
+      progressLabel: "Question {n} sur {total}",
+      resultLabel: "Votre résultat",
+      score: "{correct} sur {total} justes",
+      pitchTitle: "Entraînez-vous dans l'app et gagnez deux niveaux.",
+      pitchBody: "C'est ce que montrent nos données : c'est la progression moyenne des utilisateurs entre leur premier et leur dernier test. Les corrections expliquent chaque règle qui vous échappe.",
+      getApp: "Télécharger dans l'App Store",
+      note: "Cinq exercices gratuits. Achat unique, sans abonnement.",
+      review: "Voir les corrections",
+      right: "Juste",
+      wrongAnswer: "Faux, la bonne réponse est {letter}",
+      restart: "Refaire le test",
+      loadError: "Les exercices n'ont pas pu être chargés."
+    },
+    es: {
+      task: "Pregunta {n} de {total}",
+      prompt: "¿Qué figura encaja en la celda vacía?",
+      optionLabel: "Opción {letter}",
+      progressLabel: "Pregunta {n} de {total}",
+      resultLabel: "Tu resultado",
+      score: "{correct} de {total} correctas",
+      pitchTitle: "Practica en la app y sube dos niveles.",
+      pitchBody: "Es lo que muestran nuestros datos: eso es lo que sube de media un usuario entre su primer test y el último. Las explicaciones aclaran cada regla que se te escapa.",
+      getApp: "Descargar en el App Store",
+      note: "Cinco ejercicios gratis. Pago único, sin suscripción.",
+      review: "Ver las respuestas",
+      right: "Correcto",
+      wrongAnswer: "Incorrecto, la respuesta correcta es la {letter}",
+      restart: "Repetir el test",
+      loadError: "No se pudieron cargar los ejercicios."
+    },
+    fi: {
+      task: "Kysymys {n}/{total}",
+      prompt: "Mikä kuvio sopii tyhjään ruutuun?",
+      optionLabel: "Vaihtoehto {letter}",
+      progressLabel: "Kysymys {n}/{total}",
+      resultLabel: "Tuloksesi",
+      score: "{correct}/{total} oikein",
+      pitchTitle: "Harjoittele sovelluksessa ja nouse kaksi tasoa.",
+      pitchBody: "Näin kertoo datamme: sen verran käyttäjät nousevat keskimäärin ensimmäisestä testistään viimeisimpään. Ratkaisut selittävät jokaisen säännön, joka jää huomaamatta.",
+      getApp: "Lataa App Storesta",
+      note: "Viisi tehtävää ilmaiseksi. Kertaostos, ei tilausta.",
+      review: "Näytä ratkaisut",
+      right: "Oikein",
+      wrongAnswer: "Väärin, oikea vastaus on {letter}",
+      restart: "Tee testi uudelleen",
+      loadError: "Tehtäviä ei voitu ladata."
+    },
+    pl: {
+      task: "Pytanie {n} z {total}",
+      prompt: "Która figura pasuje do pustej komórki?",
+      optionLabel: "Odpowiedź {letter}",
+      progressLabel: "Pytanie {n} z {total}",
+      resultLabel: "Twój wynik",
+      score: "Poprawne: {correct} z {total}",
+      pitchTitle: "Ćwicz w aplikacji i wejdź dwa poziomy wyżej.",
+      pitchBody: "Tak pokazują nasze dane: średnio o tyle rośnie poziom użytkowników między pierwszym a ostatnim testem. Odpowiedzi wyjaśniają każdą regułę, którą przeoczysz.",
+      getApp: "Pobierz w App Store",
+      note: "Pięć zadań za darmo. Jednorazowy zakup, bez subskrypcji.",
+      review: "Pokaż odpowiedzi",
+      right: "Dobrze",
+      wrongAnswer: "Źle, poprawna odpowiedź to {letter}",
+      restart: "Zrób test jeszcze raz",
+      loadError: "Nie udało się wczytać zadań."
     }
   };
 
@@ -723,6 +808,61 @@
     window.addEventListener("hashchange", openFromHash);
     openFromHash();
   }
+
+  /* Karusellen med testen på startsidorna (2026-12-12). Punkterna visar
+     och väljer bild; svep och pilarna fungerar också. Ingen automatisk
+     växling. */
+  function startCarousels() {
+    var all = document.querySelectorAll("[data-carousel]");
+    for (var i = 0; i < all.length; i++) setupCarousel(all[i]);
+  }
+  function setupCarousel(root) {
+    var track = root.querySelector(".carousel-track");
+    var slides = track.children;
+    var dots = root.querySelector(".carousel-dots");
+    if (!track || slides.length < 2 || !dots) return;
+    var label = dots.getAttribute("data-label") || "{n} / {total}";
+    var buttons = [];
+    for (var i = 0; i < slides.length; i++) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("aria-label", label.replace("{n}", i + 1).replace("{total}", slides.length));
+      b.addEventListener("click", (function (n) { return function () { go(n); }; })(i));
+      dots.appendChild(b);
+      buttons.push(b);
+      slides[i].setAttribute("role", "group");
+      slides[i].setAttribute("aria-roledescription", "slide");
+    }
+    function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+    function go(n) {
+      n = Math.max(0, Math.min(slides.length - 1, n));
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      track.scrollTo({ left: n * track.clientWidth, behavior: smooth ? "smooth" : "auto" });
+      mark(n);
+    }
+    function mark(n) {
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].setAttribute("aria-current", i === n ? "true" : "false");
+        slides[i].setAttribute("aria-hidden", i === n ? "false" : "true");
+        var links = slides[i].querySelectorAll("a");
+        for (var j = 0; j < links.length; j++) {
+          if (i === n) links[j].removeAttribute("tabindex"); else links[j].setAttribute("tabindex", "-1");
+        }
+      }
+    }
+    var timer;
+    track.addEventListener("scroll", function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () { mark(current()); }, 80);
+    });
+    root.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { go(current() + 1); e.preventDefault(); }
+      if (e.key === "ArrowLeft") { go(current() - 1); e.preventDefault(); }
+    });
+    mark(0);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startCarousels);
+  else startCarousels();
 
   window.MatrixRender = { renderCell: renderCell, renderMissing: renderMissing };
 

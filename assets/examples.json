@@ -6,7 +6,12 @@
         "da" : "Trinvis ændring",
         "de" : "Schrittweise Änderung",
         "en" : "Step by step change",
+        "es" : "Cambio paso a paso",
+        "fi" : "Vaiheittainen muutos",
+        "fr" : "Changement pas à pas",
         "nb" : "Trinnvis endring",
+        "nl" : "Stapsgewijze verandering",
+        "pl" : "Zmiana krok po kroku",
         "sv" : "Stegvis förändring"
       },
       "puzzle" : {
@@ -83,9 +88,29 @@
             "The size decreases by 1 step to the right and does not change downwards.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El tamaño disminuye 1 paso hacia la derecha y no cambia hacia abajo.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Koko pienenee oikealle mentäessä yhden kokoluokan ja pysyy alaspäin mentäessä samana.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La taille diminue d'un pas vers la droite et ne change pas vers le bas.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Størrelsen minker med 1 steg mot høyre og endres ikke nedover.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De grootte wordt 1 stap kleiner naar rechts en verandert niet naar beneden.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Rozmiar maleje o 1 krok od lewej do prawej i nie zmienia się od góry do dołu.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Storleken minskar 1 steg åt höger och ändras inte nedåt.",
@@ -148,8 +173,23 @@
           "en" : [
             "Step by step change"
           ],
+          "es" : [
+            "Cambio paso a paso"
+          ],
+          "fi" : [
+            "Vaiheittainen muutos"
+          ],
+          "fr" : [
+            "Changement pas à pas"
+          ],
           "nb" : [
             "Trinnvis endring"
+          ],
+          "nl" : [
+            "Stapsgewijze verandering"
+          ],
+          "pl" : [
+            "Zmiana krok po kroku"
           ],
           "sv" : [
             "Stegvis förändring"
@@ -168,7 +208,12 @@
         "da" : "Fordeling af tre",
         "de" : "Verteilung von drei Werten",
         "en" : "Three values distributed",
+        "es" : "Tres valores repartidos",
+        "fi" : "Kolmen arvon jako",
+        "fr" : "Trois valeurs réparties",
         "nb" : "Fordeling av tre",
+        "nl" : "Drie waarden verdeeld",
+        "pl" : "Rozkład trzech wartości",
         "sv" : "Fördelning av tre"
       },
       "puzzle" : {
@@ -245,9 +290,29 @@
             "Unfilled, filled and dotted each appear once in every row and every column.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "Cada uno de estos valores aparece una vez en cada fila y cada columna: sin relleno, macizo y punteado.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: tyhjä, täytetty ja pilkullinen.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Vide, plein et pointillé apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Disse forekommer én gang i hver rad og hver kolonne: ufylt, fylt og prikkete.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "Elk van deze drie komt één keer voor in elke rij en elke kolom: ongevuld, gevuld en gestippeld.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Każda z trzech wartości – puste, pełne i w kropki – występuje raz w każdym wierszu i w każdej kolumnie.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Ofylld, fylld och prickig förekommer en gång i varje rad och varje kolumn.",
@@ -310,8 +375,23 @@
           "en" : [
             "Three values distributed"
           ],
+          "es" : [
+            "Tres valores repartidos"
+          ],
+          "fi" : [
+            "Kolmen arvon jako"
+          ],
+          "fr" : [
+            "Trois valeurs réparties"
+          ],
           "nb" : [
             "Fordeling av tre"
+          ],
+          "nl" : [
+            "Drie waarden verdeeld"
+          ],
+          "pl" : [
+            "Rozkład trzech wartości"
           ],
           "sv" : [
             "Fördelning av tre"
@@ -330,7 +410,12 @@
         "da" : "Mønstre lagt sammen",
         "de" : "Kombinierte Muster",
         "en" : "Patterns combined",
+        "es" : "Patrones combinados",
+        "fi" : "Yhdistetyt kuviot",
+        "fr" : "Motifs combinés",
         "nb" : "Mønstre slått sammen",
+        "nl" : "Gecombineerde patronen",
+        "pl" : "Nałożenie wzorów",
         "sv" : "Mönster som slås ihop"
       },
       "puzzle" : {
@@ -410,10 +495,35 @@
             "The third cell is the first two laid on top of each other. Every line is kept. This holds in rows and columns.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El número de esquinas aumenta en 1 hacia la derecha y disminuye en 1 hacia abajo.",
+            "La tercera celda son las dos primeras superpuestas. Se conservan todas las líneas. Se cumple en filas y columnas.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kulmien määrä kasvaa oikealle mentäessä 1 kerrallaan ja vähenee alaspäin mentäessä 1 kerrallaan.",
+            "Kolmas ruutu on kaksi ensimmäistä päällekkäin. Kaikki viivat säilyvät. Pätee riveillä ja sarakkeissa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Le nombre de coins augmente de 1 vers la droite et diminue de 1 vers le bas.",
+            "La troisième case est la superposition des deux premières. Tous les traits sont conservés. C'est le cas dans les lignes et les colonnes.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Antallet hjørner øker med 1 mot høyre og minker med 1 nedover.",
             "Den tredje ruten er de to første lagt oppå hverandre. Alle linjer blir stående. Gjelder i rader og kolonner.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "Het aantal hoeken neemt met 1 toe naar rechts en neemt met 1 af naar beneden.",
+            "Het derde vak is de eerste twee over elkaar gelegd. Elke lijn blijft staan. Dit geldt in rijen en kolommen.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Liczba kątów rośnie o 1 od lewej do prawej i maleje o 1 od góry do dołu.",
+            "Trzecia komórka to dwie pierwsze nałożone na siebie. Zostają wszystkie linie. Dotyczy to wierszy i kolumn.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Antalet hörn ökar med 1 åt höger och minskar med 1 nedåt.",
@@ -480,9 +590,29 @@
             "Number of sides",
             "Patterns combined"
           ],
+          "es" : [
+            "Número de lados",
+            "Patrones combinados"
+          ],
+          "fi" : [
+            "Kulmien määrä",
+            "Yhdistetyt kuviot"
+          ],
+          "fr" : [
+            "Nombre de côtés",
+            "Motifs combinés"
+          ],
           "nb" : [
             "Antall sider",
             "Mønstre slått sammen"
+          ],
+          "nl" : [
+            "Aantal zijden",
+            "Gecombineerde patronen"
+          ],
+          "pl" : [
+            "Liczba boków",
+            "Nałożenie wzorów"
           ],
           "sv" : [
             "Antal sidor",
@@ -503,7 +633,12 @@
         "da" : "Mønstre, der ophæver hinanden",
         "de" : "Sich aufhebende Muster",
         "en" : "Patterns cancelling out",
+        "es" : "Patrones que se anulan",
+        "fi" : "Kumoutuvat osat",
+        "fr" : "Motifs qui s'annulent",
         "nb" : "Mønstre som opphever hverandre",
+        "nl" : "Patronen die elkaar opheffen",
+        "pl" : "Wzory, które się znoszą",
         "sv" : "Mönster som tar ut varandra"
       },
       "puzzle" : {
@@ -575,10 +710,35 @@
             "The third cell is the first two laid on top of each other, but lines present in both disappear. This holds in rows and columns.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La tercera celda de cada fila es la primera con los símbolos en orden inverso.",
+            "La tercera celda son las dos primeras superpuestas, pero las líneas que están en ambas desaparecen. Se cumple en filas y columnas.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Jokaisen rivin kolmas ruutu on ensimmäinen ruutu, jossa symbolit ovat käänteisessä järjestyksessä.",
+            "Kolmas ruutu on kaksi ensimmäistä päällekkäin, mutta molemmissa olevat viivat katoavat. Pätee riveillä ja sarakkeissa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Dans chaque ligne, la troisième case est la première avec les symboles dans l'ordre inverse.",
+            "La troisième case est la superposition des deux premières, mais les traits présents dans les deux disparaissent. C'est le cas dans les lignes et les colonnes.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Den tredje ruten i hver rad er den første med symbolene i omvendt rekkefølge.",
             "Den tredje ruten er de to første lagt oppå hverandre, men linjer som finnes i begge, forsvinner. Gjelder i rader og kolonner.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "Het derde vak in elke rij is het eerste, met de tekens in omgekeerde volgorde.",
+            "Het derde vak is de eerste twee over elkaar gelegd, maar lijnen die in beide staan verdwijnen. Dit geldt in rijen en kolommen.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Trzecia komórka w każdym wierszu to pierwsza z symbolami w odwrotnej kolejności.",
+            "Trzecia komórka to dwie pierwsze nałożone na siebie, ale linie obecne w obu znikają. Dotyczy to wierszy i kolumn.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Tredje rutan i varje rad är den första med symbolerna i omvänd ordning.",
@@ -639,9 +799,29 @@
             "Mirroring",
             "Patterns cancelling out"
           ],
+          "es" : [
+            "Reflejo",
+            "Patrones que se anulan"
+          ],
+          "fi" : [
+            "Peilaus",
+            "Kumoutuvat osat"
+          ],
+          "fr" : [
+            "Miroir",
+            "Motifs qui s'annulent"
+          ],
           "nb" : [
             "Speiling",
             "Mønstre som opphever hverandre"
+          ],
+          "nl" : [
+            "Spiegeling",
+            "Patronen die elkaar opheffen"
+          ],
+          "pl" : [
+            "Odbicie lustrzane",
+            "Wzory, które się znoszą"
           ],
           "sv" : [
             "Spegling",
@@ -662,7 +842,12 @@
         "da" : "Fælles mønstre",
         "de" : "Gemeinsame Muster",
         "en" : "Patterns in common",
+        "es" : "Patrones en común",
+        "fi" : "Yhteiset osat",
+        "fr" : "Motifs en commun",
         "nb" : "Felles mønster",
+        "nl" : "Gemeenschappelijke patronen",
+        "pl" : "Część wspólna",
         "sv" : "Mönster som är gemensamma"
       },
       "puzzle" : {
@@ -742,10 +927,35 @@
             "The third cell is what the first two have in common: only lines present in both are kept. This holds in rows and columns.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El número de la tercera celda es la diferencia entre las dos primeras: 5 − 3 = 2. Se cumple en cada fila.",
+            "La tercera celda es lo que las dos primeras tienen en común: solo se conservan las líneas que están en ambas. Se cumple en filas y columnas.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kolmannen ruudun määrä on kahden ensimmäisen erotus: 5 − 3 = 2. Pätee jokaisella rivillä.",
+            "Kolmas ruutu on se, mikä kahdella ensimmäisellä on yhteistä: vain molemmissa olevat viivat säilyvät. Pätee riveillä ja sarakkeissa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Le nombre dans la troisième case est la différence entre les deux premiers : 5 − 3 = 2. C'est le cas dans chaque ligne.",
+            "La troisième case est ce que les deux premières ont en commun : seuls les traits présents dans les deux sont conservés. C'est le cas dans les lignes et les colonnes.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Antallet i den tredje ruten er differansen mellom de to første: 5 − 3 = 2. Gjelder i hver rad.",
             "Den tredje ruten er det de to første har felles: bare linjer som finnes i begge, blir stående. Gjelder i rader og kolonner.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "Het aantal in het derde vak is het verschil tussen de eerste twee: 5 − 3 = 2. Dit geldt in elke rij.",
+            "Het derde vak is wat de eerste twee gemeen hebben: alleen lijnen die in beide staan blijven over. Dit geldt in rijen en kolommen.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Liczba w trzeciej komórce to różnica dwóch pierwszych: 5 − 3 = 2. Dotyczy to każdego wiersza.",
+            "Trzecia komórka to część wspólna dwóch pierwszych: zostają tylko linie obecne w obu. Dotyczy to wierszy i kolumn.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Antalet i tredje rutan är skillnaden mellan de två första: 5 − 3 = 2. Gäller i varje rad.",
@@ -812,9 +1022,29 @@
             "Arithmetic on the number",
             "Patterns in common"
           ],
+          "es" : [
+            "Aritmética con el número",
+            "Patrones en común"
+          ],
+          "fi" : [
+            "Laskutoimitus määrillä",
+            "Yhteiset osat"
+          ],
+          "fr" : [
+            "Calcul sur le nombre",
+            "Motifs en commun"
+          ],
           "nb" : [
             "Regning med antall",
             "Felles mønster"
+          ],
+          "nl" : [
+            "Rekenen met het aantal",
+            "Gemeenschappelijke patronen"
+          ],
+          "pl" : [
+            "Działania na liczbie",
+            "Część wspólna"
           ],
           "sv" : [
             "Aritmetik på antal",
@@ -835,7 +1065,12 @@
         "da" : "Regning med antal",
         "de" : "Rechnen mit der Anzahl",
         "en" : "Arithmetic on the number",
+        "es" : "Aritmética con el número",
+        "fi" : "Laskutoimitus määrillä",
+        "fr" : "Calcul sur le nombre",
         "nb" : "Regning med antall",
+        "nl" : "Rekenen met het aantal",
+        "pl" : "Działania na liczbie",
         "sv" : "Aritmetik på antal"
       },
       "puzzle" : {
@@ -915,10 +1150,35 @@
             "Square, triangle and cross each appear once in every row and every column.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El número de la tercera celda es la diferencia entre las dos primeras: 2 − 1 = 1. Se cumple en cada fila.",
+            "Cada uno de estos valores aparece una vez en cada fila y cada columna: cuadrado, triángulo y cruz.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kolmannen ruudun määrä on kahden ensimmäisen erotus: 2 − 1 = 1. Pätee jokaisella rivillä.",
+            "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: neliö, kolmio ja risti.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Le nombre dans la troisième case est la différence entre les deux premiers : 2 − 1 = 1. C'est le cas dans chaque ligne.",
+            "Un carré, un triangle et une croix apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Antallet i den tredje ruten er differansen mellom de to første: 2 − 1 = 1. Gjelder i hver rad.",
             "Disse forekommer én gang i hver rad og hver kolonne: kvadrat, trekant og kors.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "Het aantal in het derde vak is het verschil tussen de eerste twee: 2 − 1 = 1. Dit geldt in elke rij.",
+            "Elk van deze drie komt één keer voor in elke rij en elke kolom: vierkant, driehoek en kruis.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Liczba w trzeciej komórce to różnica dwóch pierwszych: 2 − 1 = 1. Dotyczy to każdego wiersza.",
+            "Każda z trzech wartości – kwadrat, trójkąt i krzyż – występuje raz w każdym wierszu i w każdej kolumnie.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Antalet i tredje rutan är skillnaden mellan de två första: 2 − 1 = 1. Gäller i varje rad.",
@@ -985,9 +1245,29 @@
             "Arithmetic on the number",
             "Three values distributed"
           ],
+          "es" : [
+            "Aritmética con el número",
+            "Tres valores repartidos"
+          ],
+          "fi" : [
+            "Laskutoimitus määrillä",
+            "Kolmen arvon jako"
+          ],
+          "fr" : [
+            "Calcul sur le nombre",
+            "Trois valeurs réparties"
+          ],
           "nb" : [
             "Regning med antall",
             "Fordeling av tre"
+          ],
+          "nl" : [
+            "Rekenen met het aantal",
+            "Drie waarden verdeeld"
+          ],
+          "pl" : [
+            "Działania na liczbie",
+            "Rozkład trzech wartości"
           ],
           "sv" : [
             "Aritmetik på antal",
@@ -1008,7 +1288,12 @@
         "da" : "Bevægelse langs en bane",
         "de" : "Bewegung entlang einer Bahn",
         "en" : "Movement along a path",
+        "es" : "Movimiento por una trayectoria",
+        "fi" : "Liike radalla",
+        "fr" : "Déplacement le long d'un tracé",
         "nb" : "Bevegelse langs bane",
+        "nl" : "Beweging langs een baan",
+        "pl" : "Ruch po ścieżce",
         "sv" : "Rörelse längs bana"
       },
       "puzzle" : {
@@ -1093,9 +1378,29 @@
             "The figure walks through the grid row by row, from the top left and around again: moves 2 steps forward to the right and 1 downwards.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La figura ocupa una de las nueve posiciones de la celda. Las posiciones se cuentan como se lee, de izquierda a derecha y fila por fila, y después de la última viene otra vez la primera. La figura avanza 2 posiciones por cada celda hacia la derecha y 1 por cada celda hacia abajo.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kuvio on yhdessä ruudun yhdeksästä paikasta. Paikat lasketaan lukusuunnassa, vasemmalta oikealle ja rivi kerrallaan, ja viimeisen jälkeen tulee taas ensimmäinen. Kuvio siirtyy eteenpäin: 2 paikkaa aina kun siirrytään ruutu oikealle ja 1 aina kun siirrytään ruutu alaspäin.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La figure occupe l'une des neuf places de la case. Les places se comptent dans le sens de la lecture, de gauche à droite et ligne par ligne, et après la dernière vient de nouveau la première. La figure avance de 2 places à chaque case vers la droite et de 1 à chaque case vers le bas.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Figuren vandrer gjennom rutenettet rad for rad, fra øverst til venstre og rundt igjen fra begynnelsen, og den flytter seg 2 steg framover for hvert steg mot høyre og 1 steg for hvert steg nedover.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De figuur staat op een van negen plaatsen in het vak. De plaatsen worden geteld zoals je leest, van links naar rechts en rij voor rij, en na de laatste komt de eerste weer. De figuur gaat 2 plaatsen vooruit voor elk vak naar rechts en 1 voor elk vak naar beneden.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Figura stoi na jednym z dziewięciu miejsc w komórce. Miejsca liczy się tak, jak się czyta: od lewej do prawej, wiersz po wierszu, a po ostatnim znów jest pierwsze. Figura przesuwa się o 2 miejsca do przodu z każdą komórką w prawo i o 1 z każdą komórką w dół.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Figuren vandrar genom rastret radvis, från övre vänster och om igen från början: flyttar 2 steg framåt åt höger och 1 steg nedåt.",
@@ -1164,8 +1469,23 @@
           "en" : [
             "Movement along a path"
           ],
+          "es" : [
+            "Movimiento por una trayectoria"
+          ],
+          "fi" : [
+            "Liike radalla"
+          ],
+          "fr" : [
+            "Déplacement le long d'un tracé"
+          ],
           "nb" : [
             "Bevegelse langs bane"
+          ],
+          "nl" : [
+            "Beweging langs een baan"
+          ],
+          "pl" : [
+            "Ruch po ścieżce"
           ],
           "sv" : [
             "Rörelse längs bana"
@@ -1184,7 +1504,12 @@
         "da" : "Spejling",
         "de" : "Spiegelung",
         "en" : "Mirroring",
+        "es" : "Reflejo",
+        "fi" : "Peilaus",
+        "fr" : "Miroir",
         "nb" : "Speiling",
+        "nl" : "Spiegeling",
+        "pl" : "Odbicie lustrzane",
         "sv" : "Spegling"
       },
       "puzzle" : {
@@ -1280,10 +1605,35 @@
             "The third cell in every row is the first one mirrored in a horizontal axis: top and bottom swap.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La dirección gira 90° en sentido horario hacia la derecha y 45° hacia abajo.",
+            "La tercera celda de cada fila es la primera reflejada sobre un eje horizontal: arriba y abajo se intercambian.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Suunta kiertyy myötäpäivään: oikealle mentäessä 90° ja alaspäin mentäessä 45°.",
+            "Jokaisen rivin kolmas ruutu on ensimmäinen ruutu peilattuna vaakasuoran akselin suhteen: ylä- ja alaosa vaihtavat paikkaa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La direction tourne de 90° dans le sens horaire vers la droite et de 45° vers le bas.",
+            "Dans chaque ligne, la troisième case est la première retournée selon un axe horizontal : le haut et le bas sont inversés.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Retningen dreies 90° med klokken mot høyre og 45° nedover.",
             "Den tredje ruten i hver rad er den første speilvendt om en vannrett akse: oppe og nede bytter plass.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De richting draait 90° met de klok mee naar rechts en 45° naar beneden.",
+            "Het derde vak in elke rij is het eerste, gespiegeld in een horizontale as: boven en onder wisselen om.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Kierunek zmienia się o 90° zgodnie z ruchem wskazówek zegara od lewej do prawej i o 45° od góry do dołu.",
+            "Trzecia komórka w każdym wierszu to pierwsza odbita względem osi poziomej: góra i dół zamieniają się miejscami.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Riktningen vrids 90° medurs åt höger och 45° nedåt.",
@@ -1362,9 +1712,29 @@
             "Step by step change",
             "Mirroring"
           ],
+          "es" : [
+            "Cambio paso a paso",
+            "Reflejo"
+          ],
+          "fi" : [
+            "Vaiheittainen muutos",
+            "Peilaus"
+          ],
+          "fr" : [
+            "Changement pas à pas",
+            "Miroir"
+          ],
           "nb" : [
             "Trinnvis endring",
             "Speiling"
+          ],
+          "nl" : [
+            "Stapsgewijze verandering",
+            "Spiegeling"
+          ],
+          "pl" : [
+            "Zmiana krok po kroku",
+            "Odbicie lustrzane"
           ],
           "sv" : [
             "Stegvis förändring",
@@ -1385,7 +1755,12 @@
         "da" : "Rotation af hele feltet",
         "de" : "Drehung des ganzen Feldes",
         "en" : "Rotation of the whole cell",
+        "es" : "Rotación de toda la celda",
+        "fi" : "Koko ruudun kierto",
+        "fr" : "Rotation de toute la case",
         "nb" : "Rotasjon av hele ruten",
+        "nl" : "Rotatie van het hele vak",
+        "pl" : "Obrót całej komórki",
         "sv" : "Rotation av hela rutan"
       },
       "puzzle" : {
@@ -1481,10 +1856,35 @@
             "The size is very small, medium and very large, once in every row and every column.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "Todo el contenido de la celda gira 90 grados en sentido horario hacia la derecha y 90 grados hacia abajo.",
+            "El tamaño es muy pequeño, mediano y muy grande, una vez en cada fila y cada columna.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Ruudun koko sisältö kiertyy myötäpäivään: oikealle mentäessä 90 astetta ja alaspäin mentäessä 90 astetta.",
+            "Koko on hyvin pieni, keskikokoinen ja hyvin suuri, kukin kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Tout le contenu de la case tourne de 90 degrés dans le sens horaire vers la droite et de 90 degrés vers le bas.",
+            "La taille est tour à tour très petite, moyenne et très grande, une fois dans chaque ligne et chaque colonne.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Hele innholdet i ruten dreies 90 grader med klokken mot høyre og 90 grader nedover.",
             "Størrelsen er svært liten, middels og svært stor, én gang i hver rad og hver kolonne.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De hele inhoud van het vak draait 90 graden met de klok mee naar rechts en 90 graden naar beneden.",
+            "De figuur is heel klein, middelgroot en heel groot, één keer in elke rij en elke kolom.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Cała zawartość komórki obraca się o 90° zgodnie z ruchem wskazówek zegara od lewej do prawej i o 90° od góry do dołu.",
+            "Rozmiar: bardzo mały, średni i bardzo duży – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Hela rutans innehåll vrids 90 grader medurs åt höger och 90 grader nedåt.",
@@ -1563,9 +1963,29 @@
             "Rotation of the whole cell",
             "Three values distributed"
           ],
+          "es" : [
+            "Rotación de toda la celda",
+            "Tres valores repartidos"
+          ],
+          "fi" : [
+            "Koko ruudun kierto",
+            "Kolmen arvon jako"
+          ],
+          "fr" : [
+            "Rotation de toute la case",
+            "Trois valeurs réparties"
+          ],
           "nb" : [
             "Rotasjon av hele ruten",
             "Fordeling av tre"
+          ],
+          "nl" : [
+            "Rotatie van het hele vak",
+            "Drie waarden verdeeld"
+          ],
+          "pl" : [
+            "Obrót całej komórki",
+            "Rozkład trzech wartości"
           ],
           "sv" : [
             "Rotation av hela rutan",
@@ -1586,7 +2006,12 @@
         "da" : "Figurer i figurer",
         "de" : "Verschachtelte Figuren",
         "en" : "Nested figures",
+        "es" : "Figuras anidadas",
+        "fi" : "Sisäkkäiset kuviot",
+        "fr" : "Figures imbriquées",
         "nb" : "Figurer inni hverandre",
+        "nl" : "Figuren in elkaar",
+        "pl" : "Figury zagnieżdżone",
         "sv" : "Nästlade figurer"
       },
       "puzzle" : {
@@ -1682,10 +2107,35 @@
             "Triangle, pentagon and heptagon each appear once in every row and every column.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La figura interior toma estos valores, cada uno una vez en cada fila y cada columna: círculo, triángulo y rombo.",
+            "Cada uno de estos valores aparece una vez en cada fila y cada columna: triángulo, pentágono y heptágono.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Sisempi kuvio on ympyrä, kolmio ja vinoneliö, kukin kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+            "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: kolmio, viisikulmio ja seitsenkulmio.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La figure intérieure est tour à tour un cercle, un triangle et un losange, une fois dans chaque ligne et chaque colonne.",
+            "Un triangle, un pentagone et un heptagone apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Den indre figuren er sirkel, trekant og rombe, én gang i hver rad og hver kolonne.",
             "Disse forekommer én gang i hver rad og hver kolonne: trekant, femkant og sjukant.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De binnenste figuur wisselt tussen cirkel, driehoek en ruit, één keer in elke rij en elke kolom.",
+            "Elk van deze drie komt één keer voor in elke rij en elke kolom: driehoek, vijfhoek en zevenhoek.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Figura wewnętrzna: koło, trójkąt i romb – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+            "Każda z trzech wartości – trójkąt, pięciokąt i siedmiokąt – występuje raz w każdym wierszu i w każdej kolumnie.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Den inre figuren är cirkel, triangel och romb, en gång i varje rad och varje kolumn.",
@@ -1764,9 +2214,29 @@
             "Nested figures",
             "Three values distributed"
           ],
+          "es" : [
+            "Figuras anidadas",
+            "Tres valores repartidos"
+          ],
+          "fi" : [
+            "Sisäkkäiset kuviot",
+            "Kolmen arvon jako"
+          ],
+          "fr" : [
+            "Figures imbriquées",
+            "Trois valeurs réparties"
+          ],
           "nb" : [
             "Figurer inni hverandre",
             "Fordeling av tre"
+          ],
+          "nl" : [
+            "Figuren in elkaar",
+            "Drie waarden verdeeld"
+          ],
+          "pl" : [
+            "Figury zagnieżdżone",
+            "Rozkład trzech wartości"
           ],
           "sv" : [
             "Nästlade figurer",
@@ -1787,7 +2257,12 @@
         "da" : "Antal sider",
         "de" : "Anzahl der Ecken",
         "en" : "Number of sides",
+        "es" : "Número de lados",
+        "fi" : "Kulmien määrä",
+        "fr" : "Nombre de côtés",
         "nb" : "Antall sider",
+        "nl" : "Aantal zijden",
+        "pl" : "Liczba boków",
         "sv" : "Antal sidor"
       },
       "puzzle" : {
@@ -1875,10 +2350,35 @@
             "The number of corners decreases by 1 to the right and 1 downwards.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La posición de la figura toma estos valores, cada uno una vez en cada fila y cada columna: arriba a la izquierda, arriba a la derecha y en medio a la izquierda.",
+            "El número de esquinas disminuye en 1 hacia la derecha y en 1 hacia abajo.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kuvio on ylhäällä vasemmalla, ylhäällä oikealla ja keskellä vasemmalla, kukin paikka kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+            "Kulmien määrä vähenee oikealle mentäessä 1 kerrallaan ja alaspäin mentäessä 1 kerrallaan.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La figure se trouve tour à tour en haut à gauche, en haut à droite et au milieu à gauche, une fois dans chaque ligne et chaque colonne.",
+            "Le nombre de coins diminue de 1 vers la droite et de 1 vers le bas.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Figuren står øverst til venstre, øverst til høyre og midt til venstre, én gang i hver rad og hver kolonne.",
             "Antallet hjørner minker med 1 mot høyre og 1 nedover.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De figuur staat linksboven, rechtsboven en links in het midden, één keer in elke rij en elke kolom.",
+            "Het aantal hoeken neemt met 1 af naar rechts en met 1 naar beneden.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Miejsce figury: u góry po lewej, u góry po prawej i pośrodku po lewej – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+            "Liczba kątów maleje o 1 od lewej do prawej i o 1 od góry do dołu.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Figurens plats är övre vänster, övre höger och mitten vänster, en gång i varje rad och varje kolumn.",
@@ -1951,9 +2451,29 @@
             "Three values distributed",
             "Number of sides"
           ],
+          "es" : [
+            "Tres valores repartidos",
+            "Número de lados"
+          ],
+          "fi" : [
+            "Kolmen arvon jako",
+            "Kulmien määrä"
+          ],
+          "fr" : [
+            "Trois valeurs réparties",
+            "Nombre de côtés"
+          ],
           "nb" : [
             "Fordeling av tre",
             "Antall sider"
+          ],
+          "nl" : [
+            "Drie waarden verdeeld",
+            "Aantal zijden"
+          ],
+          "pl" : [
+            "Rozkład trzech wartości",
+            "Liczba boków"
           ],
           "sv" : [
             "Fördelning av tre",
@@ -1974,7 +2494,12 @@
         "da" : "Fyldningsgrad",
         "de" : "Füllgrad",
         "en" : "Degree of fill",
+        "es" : "Grado de relleno",
+        "fi" : "Täyttöaste",
+        "fr" : "Degré de remplissage",
         "nb" : "Fyllingsgrad",
+        "nl" : "Vullingsgraad",
+        "pl" : "Stopień wypełnienia",
         "sv" : "Fyllnadsgrad"
       },
       "puzzle" : {
@@ -2070,10 +2595,35 @@
             "The filled share decreases by 25 percentage points to the right and increases by 25 percentage points downwards.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El punto está en la esquina superior derecha, el centro del lado derecho y el centro del lado inferior, una vez en cada fila y cada columna.",
+            "La parte rellena disminuye 25 puntos porcentuales hacia la derecha y 25 puntos porcentuales más hacia abajo.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Piste on oikeassa yläkulmassa, oikean reunan keskellä ja alareunan keskellä, kukin paikka kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+            "Täyttöaste vähenee oikealle mentäessä 25 prosenttiyksikköä ja kasvaa alaspäin mentäessä 25 prosenttiyksikköä.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Le point se trouve tour à tour dans le coin en haut à droite, au milieu à droite et en bas au milieu, une fois dans chaque ligne et chaque colonne.",
+            "La part remplie diminue de 25 points de pourcentage vers la droite et augmente de 25 points de pourcentage vers le bas.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Prikken står i øvre høyre hjørne, midt til høyre og midt nederst, én gang i hver rad og hver kolonne.",
             "Fyllingsgraden minker med 25 prosentpoeng mot høyre og øker med 25 prosentpoeng nedover.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De stip staat in de hoek rechtsboven, rechts in het midden en middenonder, één keer in elke rij en elke kolom.",
+            "Het gevulde deel neemt met 25 procentpunten af naar rechts en neemt met 25 procentpunten toe naar beneden.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Położenie kropki: w prawym górnym rogu, pośrodku po prawej i na dole pośrodku – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+            "Stopień wypełnienia maleje o 25 pkt proc. od lewej do prawej i rośnie o 25 pkt proc. od góry do dołu.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Pricken står i övre högra hörnet, mitt till höger och mitt nedtill, en gång i varje rad och varje kolumn.",
@@ -2152,9 +2702,29 @@
             "Three values distributed",
             "Degree of fill"
           ],
+          "es" : [
+            "Tres valores repartidos",
+            "Grado de relleno"
+          ],
+          "fi" : [
+            "Kolmen arvon jako",
+            "Täyttöaste"
+          ],
+          "fr" : [
+            "Trois valeurs réparties",
+            "Degré de remplissage"
+          ],
           "nb" : [
             "Fordeling av tre",
             "Fyllingsgrad"
+          ],
+          "nl" : [
+            "Drie waarden verdeeld",
+            "Vullingsgraad"
+          ],
+          "pl" : [
+            "Rozkład trzech wartości",
+            "Stopień wypełnienia"
           ],
           "sv" : [
             "Fördelning av tre",
@@ -2175,7 +2745,12 @@
         "da" : "Betinget regel",
         "de" : "Bedingte Regel",
         "en" : "Conditional rule",
+        "es" : "Regla condicional",
+        "fi" : "Ehdollinen sääntö",
+        "fr" : "Règle conditionnelle",
         "nb" : "Betinget regel",
+        "nl" : "Voorwaardelijke regel",
+        "pl" : "Reguła warunkowa",
         "sv" : "Villkorad regel"
       },
       "puzzle" : {
@@ -2263,10 +2838,35 @@
             "The fill determines the direction: unfilled means 90°, dotted means 270° and striped means 0°. Each pair appears once in every row and every column.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El tamaño es muy pequeño, mediano y muy grande, una vez en cada fila y cada columna.",
+            "El relleno determina la dirección: sin relleno significa 90°, punteado significa 270° y rayado significa 0°. Cada pareja aparece una vez en cada fila y cada columna.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Koko on hyvin pieni, keskikokoinen ja hyvin suuri, kukin kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+            "Täyttö ratkaisee, mikä suunta on: tyhjä → 90°, pilkullinen → 270° ja raidallinen → 0°. Jokainen pari esiintyy kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La taille est tour à tour très petite, moyenne et très grande, une fois dans chaque ligne et chaque colonne.",
+            "Le remplissage détermine la direction : vide donne 90°, pointillé donne 270° et rayé donne 0°. Chaque paire apparaît une fois dans chaque ligne et chaque colonne.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Størrelsen er svært liten, middels og svært stor, én gang i hver rad og hver kolonne.",
             "Fyllet bestemmer retningen: ufylt gir 90°, prikkete gir 270° og stripete gir 0°. Hvert par forekommer én gang i hver rad og hver kolonne.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De figuur is heel klein, middelgroot en heel groot, één keer in elke rij en elke kolom.",
+            "De vulling bepaalt de richting: ongevuld betekent 90°, gestippeld betekent 270° en gestreept betekent 0°. Elk paar komt één keer voor in elke rij en elke kolom.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Rozmiar: bardzo mały, średni i bardzo duży – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+            "Cecha „kierunek” zależy od cechy „wypełnienie”: puste → 90°, w kropki → 270° i w paski → 0°. Każda para występuje raz w każdym wierszu i w każdej kolumnie.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Storleken är mycket liten, mellan och mycket stor, en gång i varje rad och varje kolumn.",
@@ -2339,9 +2939,29 @@
             "Three values distributed",
             "Conditional rule"
           ],
+          "es" : [
+            "Tres valores repartidos",
+            "Regla condicional"
+          ],
+          "fi" : [
+            "Kolmen arvon jako",
+            "Ehdollinen sääntö"
+          ],
+          "fr" : [
+            "Trois valeurs réparties",
+            "Règle conditionnelle"
+          ],
           "nb" : [
             "Fordeling av tre",
             "Betinget regel"
+          ],
+          "nl" : [
+            "Drie waarden verdeeld",
+            "Voorwaardelijke regel"
+          ],
+          "pl" : [
+            "Rozkład trzech wartości",
+            "Reguła warunkowa"
           ],
           "sv" : [
             "Fördelning av tre",
@@ -2362,7 +2982,12 @@
         "da" : "Samvariation",
         "de" : "Gemeinsame Änderung",
         "en" : "Covariation",
+        "es" : "Covariación",
+        "fi" : "Yhteisvaihtelu",
+        "fr" : "Covariation",
         "nb" : "Samvariasjon",
+        "nl" : "Samenhang",
+        "pl" : "Współzmienność",
         "sv" : "Samvariation"
       },
       "puzzle" : {
@@ -2439,9 +3064,29 @@
             "The number of figures and their size are linked: the more figures, the smaller they are.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "El número de figuras y su tamaño están relacionados: cuantas más figuras, más pequeñas son.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kuvioiden määrä ja koko liittyvät toisiinsa: mitä enemmän kuvioita, sitä pienempiä ne ovat.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Le nombre de figures et leur taille sont liés : plus il y a de figures, plus elles sont petites.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Antallet figurer og størrelsen henger sammen: jo flere figurer, desto mindre er de.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "Het aantal figuren en hun grootte hangen samen: hoe meer figuren, hoe kleiner ze zijn.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Liczba figur i ich rozmiar są powiązane: im więcej figur, tym są mniejsze.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Antalet figurer och storleken hänger ihop: ju fler figurer, desto mindre är de.",
@@ -2504,8 +3149,23 @@
           "en" : [
             "Covariation"
           ],
+          "es" : [
+            "Covariación"
+          ],
+          "fi" : [
+            "Yhteisvaihtelu"
+          ],
+          "fr" : [
+            "Covariation"
+          ],
           "nb" : [
             "Samvariasjon"
+          ],
+          "nl" : [
+            "Samenhang"
+          ],
+          "pl" : [
+            "Współzmienność"
           ],
           "sv" : [
             "Samvariation"
@@ -2524,7 +3184,12 @@
         "da" : "Plads for plads",
         "de" : "Platzweise Verknüpfung",
         "en" : "Slot by slot combination",
+        "es" : "Combinación hueco a hueco",
+        "fi" : "Paikoittainen yhdistely",
+        "fr" : "Combinaison par emplacement",
         "nb" : "Plass for plass",
+        "nl" : "Combinatie per plek",
+        "pl" : "Łączenie miejsce po miejscu",
         "sv" : "Platsoperator"
       },
       "puzzle" : {
@@ -2604,10 +3269,35 @@
             "The third cell is worked out slot by slot from the first two: two equal symbols become a flag pointing left, a flag pointing left changes nothing, and two different ones among a square, a diamond and a flag pointing right become the third. This holds in rows and columns.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La figura alterna entre vertical y horizontal con cada paso hacia la derecha y con cada paso hacia abajo.",
+            "La tercera celda se calcula hueco a hueco a partir de las dos primeras: dos símbolos iguales dan una bandera hacia la izquierda, una bandera hacia la izquierda no cambia nada, y dos distintos entre un cuadrado, un rombo y una bandera hacia la derecha dan el tercero. Se cumple en filas y columnas.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Kuvio vaihtelee pystysuoran ja vaakasuoran asennon välillä joka askeleella oikealle ja joka askeleella alaspäin.",
+            "Kolmas ruutu lasketaan paikka paikalta kahdesta ensimmäisestä: kahdesta samasta merkistä tulee ”vasemmalle osoittava lippu”, ”vasemmalle osoittava lippu” ei muuta mitään, ja kahdesta eri merkistä joukosta ”neliö”, ”vinoneliö” ja ”oikealle osoittava lippu” tulee joukon kolmas. Pätee riveillä ja sarakkeissa.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La figure alterne entre debout et couchée à chaque case vers la droite et à chaque case vers le bas.",
+            "La troisième case se calcule emplacement par emplacement à partir des deux premières : deux symboles identiques donnent un drapeau tourné vers la gauche, un drapeau tourné vers la gauche ne change rien, et deux symboles différents parmi un carré, un losange et un drapeau tourné vers la droite donnent le troisième. C'est le cas dans les lignes et les colonnes.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Figuren veksler mellom stående og liggende for hvert steg mot høyre og hvert steg nedover.",
             "Den tredje ruten regnes ut plass for plass fra de to første: to like tegn blir et flagg mot venstre, et flagg mot venstre endrer ingenting, og to ulike av et kvadrat, en rombe og et flagg mot høyre blir det tredje. Gjelder i rader og kolonner.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De figuur wisselt tussen staand en liggend bij elke stap naar rechts en elke stap naar beneden.",
+            "Het derde vak wordt plek voor plek uit de eerste twee afgeleid: twee gelijke tekens worden een vlag naar links, een vlag naar links verandert niets, en twee verschillende uit een vierkant, een ruit en een vlag naar rechts worden het derde. Dit geldt in rijen en kolommen.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Figura zmienia położenie z pionowego na poziome i odwrotnie w każdej kolejnej komórce, od lewej do prawej i od góry do dołu.",
+            "Trzecia komórka powstaje miejsce po miejscu z dwóch pierwszych: z dwóch jednakowych symboli powstaje flaga w lewo, flaga w lewo niczego nie zmienia, a z dwóch różnych spośród: kwadrat, romb i flaga w prawo powstaje ten trzeci. Dotyczy to wierszy i kolumn.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Figuren växlar mellan stående och liggande för varje steg åt höger och varje steg nedåt.",
@@ -2674,9 +3364,29 @@
             "Movement along a path",
             "Slot by slot combination"
           ],
+          "es" : [
+            "Movimiento por una trayectoria",
+            "Combinación hueco a hueco"
+          ],
+          "fi" : [
+            "Liike radalla",
+            "Paikoittainen yhdistely"
+          ],
+          "fr" : [
+            "Déplacement le long d'un tracé",
+            "Combinaison par emplacement"
+          ],
           "nb" : [
             "Bevegelse langs bane",
             "Plass for plass"
+          ],
+          "nl" : [
+            "Beweging langs een baan",
+            "Combinatie per plek"
+          ],
+          "pl" : [
+            "Ruch po ścieżce",
+            "Łączenie miejsce po miejscu"
           ],
           "sv" : [
             "Rörelse längs bana",
@@ -2697,7 +3407,12 @@
         "da" : "Voksende trin",
         "de" : "Wachsender Schritt",
         "en" : "Growing step",
+        "es" : "Paso creciente",
+        "fi" : "Kasvava askel",
+        "fr" : "Pas croissant",
         "nb" : "Voksende steg",
+        "nl" : "Groeiende stap",
+        "pl" : "Rosnący krok",
         "sv" : "Växande steg"
       },
       "puzzle" : {
@@ -2785,10 +3500,35 @@
             "The number of figures increases by 1 to the right and 1 downwards.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "La dirección gira 45° en el primer paso y 90° en el siguiente: en sentido antihorario hacia la derecha y en sentido horario hacia abajo.",
+            "El número de figuras aumenta en 1 hacia la derecha y en 1 hacia abajo.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Suunta kiertyy 45° ensimmäisellä askeleella ja 90° seuraavalla: vastapäivään oikealle mentäessä ja myötäpäivään alaspäin mentäessä.",
+            "Kuvioiden määrä kasvaa oikealle mentäessä 1 kerrallaan ja alaspäin mentäessä 1 kerrallaan.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "La direction tourne de 45° de la première à la deuxième case, puis de 90° de la deuxième à la troisième : dans le sens antihoraire vers la droite et dans le sens horaire vers le bas.",
+            "Le nombre de figures augmente de 1 vers la droite et de 1 vers le bas.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Retningen dreies 45° i det første steget og 90° i det neste: mot klokken mot høyre og med klokken nedover.",
             "Antallet figurer øker med 1 mot høyre og 1 nedover.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De richting draait 45° bij de eerste stap en 90° bij de volgende: tegen de klok in naar rechts en met de klok mee naar beneden.",
+            "Het aantal figuren neemt met 1 toe naar rechts en met 1 naar beneden.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Kierunek zmienia się o 45° w pierwszym kroku i o 90° w następnym: przeciwnie do ruchu wskazówek zegara od lewej do prawej i zgodnie z ruchem wskazówek zegara od góry do dołu.",
+            "Liczba figur rośnie o 1 od lewej do prawej i o 1 od góry do dołu.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Riktningen vrids 45° i första steget och 90° i nästa: moturs åt höger och medurs nedåt.",
@@ -2861,9 +3601,29 @@
             "Growing step",
             "Step by step change"
           ],
+          "es" : [
+            "Paso creciente",
+            "Cambio paso a paso"
+          ],
+          "fi" : [
+            "Kasvava askel",
+            "Vaiheittainen muutos"
+          ],
+          "fr" : [
+            "Pas croissant",
+            "Changement pas à pas"
+          ],
           "nb" : [
             "Voksende steg",
             "Trinnvis endring"
+          ],
+          "nl" : [
+            "Groeiende stap",
+            "Stapsgewijze verandering"
+          ],
+          "pl" : [
+            "Rosnący krok",
+            "Zmiana krok po kroku"
           ],
           "sv" : [
             "Växande steg",
@@ -2884,7 +3644,12 @@
         "da" : "Skift i korset",
         "de" : "Drehen und Wechseln im Kreuz",
         "en" : "Turn and change in the cross",
+        "es" : "Giro y cambio en la cruz",
+        "fi" : "Kierto ja vaihto ristissä",
+        "fr" : "Rotation et échange dans la croix",
         "nb" : "Veksling i korset",
+        "nl" : "Draaien en wisselen in het kruis",
+        "pl" : "Obrót i zamiana w krzyżu",
         "sv" : "Växling i korset"
       },
       "puzzle" : {
@@ -2977,9 +3742,29 @@
             "The symbols move 90° clockwise with every step to the right and 90° counterclockwise with every step downwards, and with every step each symbol changes to the next: a square becomes a diamond, a diamond becomes a circle and a circle becomes a square.",
             "Everything else is the same in every cell."
           ],
+          "es" : [
+            "Los símbolos se mueven 90° en sentido horario con cada paso hacia la derecha y 90° en sentido antihorario con cada paso hacia abajo, y con cada paso cada símbolo pasa al siguiente: un cuadrado se convierte en un rombo, un rombo se convierte en un círculo y un círculo se convierte en un cuadrado.",
+            "Todo lo demás es igual en todas las celdas."
+          ],
+          "fi" : [
+            "Merkit kiertyvät 90° myötäpäivään joka askeleella oikealle ja 90° vastapäivään joka askeleella alaspäin, ja joka askeleella jokainen merkki vaihtuu seuraavaan kierrossa neliö → vinoneliö → ympyrä → neliö.",
+            "Kaikki muu on samanlaista kaikissa ruuduissa."
+          ],
+          "fr" : [
+            "Les symboles tournent de 90° dans le sens horaire à chaque case vers la droite et de 90° dans le sens antihoraire à chaque case vers le bas, et à chaque case, chaque symbole devient le suivant : un carré devient un losange, un losange devient un cercle et un cercle devient un carré.",
+            "Tout le reste est identique dans toutes les cases."
+          ],
           "nb" : [
             "Tegnene flytter seg 90° med klokken for hvert steg mot høyre og 90° mot klokken for hvert steg nedover, og for hvert steg bytter hvert tegn til det neste: et kvadrat blir en rombe, en rombe blir en sirkel og en sirkel blir et kvadrat.",
             "Alt annet er likt i alle rutene."
+          ],
+          "nl" : [
+            "De tekens draaien 90° met de klok mee bij elke stap naar rechts en 90° tegen de klok in bij elke stap naar beneden, en bij elke stap wordt elk teken het volgende: een vierkant wordt een ruit, een ruit wordt een cirkel en een cirkel wordt een vierkant.",
+            "Al het andere is in elk vak hetzelfde."
+          ],
+          "pl" : [
+            "Symbole przesuwają się o 90° zgodnie z ruchem wskazówek zegara od lewej do prawej i przesuwają się o 90° przeciwnie do ruchu wskazówek zegara od góry do dołu, a w każdej kolejnej komórce każdy symbol zamienia się na następny: kwadrat → romb, romb → koło i koło → kwadrat.",
+            "Wszystko inne jest takie samo we wszystkich komórkach."
           ],
           "sv" : [
             "Tecknen flyttar 90° medurs för varje steg åt höger och 90° moturs för varje steg nedåt, och för varje steg byter varje tecken till nästa: en kvadrat blir en romb, en romb blir en cirkel och en cirkel blir en kvadrat.",
@@ -3054,8 +3839,23 @@
           "en" : [
             "Turn and change in the cross"
           ],
+          "es" : [
+            "Giro y cambio en la cruz"
+          ],
+          "fi" : [
+            "Kierto ja vaihto ristissä"
+          ],
+          "fr" : [
+            "Rotation et échange dans la croix"
+          ],
           "nb" : [
             "Veksling i korset"
+          ],
+          "nl" : [
+            "Draaien en wisselen in het kruis"
+          ],
+          "pl" : [
+            "Obrót i zamiana w krzyżu"
           ],
           "sv" : [
             "Växling i korset"
@@ -3074,7 +3874,12 @@
     "en",
     "de",
     "nb",
-    "da"
+    "da",
+    "nl",
+    "fr",
+    "es",
+    "fi",
+    "pl"
   ],
   "version" : 2
 }
