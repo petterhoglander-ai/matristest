@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://matristest.se/alva-labs-logiktest.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/alva-labs-logic-test.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/alva-labs-logiktest.html"/>
@@ -41,8 +41,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/alva-labs-logic-test.html"/>
   </url>
   <url>
+    <loc>https://matristest.se/alva-labs-logiktest-exempel.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest-exempel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html"/>
+  </url>
+  <url>
     <loc>https://matristest.se/matrigma-test.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/matrigma-test.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/matrigma-test.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrigma-test.html"/>
@@ -52,7 +59,7 @@
   </url>
   <url>
     <loc>https://matristest.se/raven-matriser.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/raven-matriser.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/ravens-progressive-matrices.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/raven-matrizentest.html"/>
@@ -62,14 +69,14 @@
   </url>
   <url>
     <loc>https://matristest.se/mensa-test.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/mensa-test.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/mensa-test.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/mensa-test.html"/>
   </url>
   <url>
     <loc>https://matristest.se/shl-test.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/shl-test.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/shl-inductive-reasoning-test.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/shl-test-induktives-denken.html"/>
@@ -79,7 +86,7 @@
   </url>
   <url>
     <loc>https://matristest.se/cubiks-logiks.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/cubiks-logiks.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/cubiks-logiks-test.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/cubiks-logiks-test.html"/>
@@ -89,42 +96,42 @@
   </url>
   <url>
     <loc>https://matristest.se/jamfor.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/jamfor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/compare.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/compare.html"/>
   </url>
   <url>
     <loc>https://matristest.se/alternativ-till-squidfactor.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alternativ-till-squidfactor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/squidfactor-alternative.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/squidfactor-alternative.html"/>
   </url>
   <url>
     <loc>https://matristest.se/alternativ-till-jobtestprep.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alternativ-till-jobtestprep.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/jobtestprep-alternative.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/jobtestprep-alternative.html"/>
   </url>
   <url>
     <loc>https://matristest.se/alternativ-till-test-the-talent.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alternativ-till-test-the-talent.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/test-the-talent-alternative.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/test-the-talent-alternative.html"/>
   </url>
   <url>
     <loc>https://matristest.se/alternativ-till-iprep.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alternativ-till-iprep.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/iprep-alternative.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/iprep-alternative.html"/>
   </url>
   <url>
     <loc>https://matristest.se/regler/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/"/>
@@ -164,7 +171,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/stegvis-forandring.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/stegvis-forandring.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/step-by-step-change.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/schrittweise-aenderung.html"/>
@@ -174,7 +181,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/fordelning-av-tre.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/fordelning-av-tre.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/three-values-distributed.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/verteilung-von-drei-werten.html"/>
@@ -184,7 +191,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/monster-som-slas-ihop.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/monster-som-slas-ihop.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/patterns-combined.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/kombinierte-muster.html"/>
@@ -194,7 +201,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/monster-som-tar-ut-varandra.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/monster-som-tar-ut-varandra.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/patterns-cancelling-out.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/sich-aufhebende-muster.html"/>
@@ -204,7 +211,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/monster-som-ar-gemensamma.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/monster-som-ar-gemensamma.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/patterns-in-common.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/gemeinsame-muster.html"/>
@@ -214,7 +221,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/aritmetik-pa-antal.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/aritmetik-pa-antal.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/arithmetic-on-the-number.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/rechnen-mit-der-anzahl.html"/>
@@ -224,7 +231,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/rorelse-langs-bana.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/rorelse-langs-bana.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/movement-along-a-path.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/bewegung-entlang-einer-bahn.html"/>
@@ -234,7 +241,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/spegling.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/spegling.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/mirroring.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/spiegelung.html"/>
@@ -244,7 +251,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/rotation-av-hela-rutan.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/rotation-av-hela-rutan.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/rotation-of-the-whole-cell.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/drehung-des-ganzen-feldes.html"/>
@@ -254,7 +261,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/nastlade-figurer.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/nastlade-figurer.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/nested-figures.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/verschachtelte-figuren.html"/>
@@ -264,7 +271,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/antal-sidor.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/antal-sidor.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/number-of-sides.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/anzahl-der-ecken.html"/>
@@ -274,7 +281,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/fyllnadsgrad.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/fyllnadsgrad.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/degree-of-fill.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/fuellgrad.html"/>
@@ -284,7 +291,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/villkorad-regel.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/villkorad-regel.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/conditional-rule.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/bedingte-regel.html"/>
@@ -294,7 +301,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/samvariation.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/samvariation.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/covariation.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/gemeinsame-aenderung.html"/>
@@ -304,7 +311,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/platsoperator.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/platsoperator.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/platzweise-verknuepfung.html"/>
@@ -314,7 +321,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/vaxande-steg.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/vaxande-steg.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/growing-step.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/wachsender-schritt.html"/>
@@ -324,7 +331,7 @@
   </url>
   <url>
     <loc>https://matristest.se/regler/vaxling-i-korset.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/regler/vaxling-i-korset.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/turn-and-change-in-the-cross.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/drehen-und-wechseln-im-kreuz.html"/>

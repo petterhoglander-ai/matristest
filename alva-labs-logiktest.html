@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Öva inför Alva Labs logiktest | Matristräning</title>
+<title>Alva Labs logiktest: öva gratis med lösta uppgifter | Matristräning</title>
 <meta name="description" content="Alva Labs logiktest är 20 matrisuppgifter på två minuter var, och du får ett försök. Öva på formatet i förväg med Matristräning. Fem uppgifter gratis.">
 <link rel="canonical" href="https://matristest.se/alva-labs-logiktest.html">
 <link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest.html">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matristräning">
 <meta property="og:locale" content="sv_SE">
-<meta property="og:title" content="Öva inför Alva Labs logiktest | Matristräning">
+<meta property="og:title" content="Alva Labs logiktest: öva gratis med lösta uppgifter | Matristräning">
 <meta property="og:description" content="Alva Labs logiktest är 20 matrisuppgifter på två minuter var, och du får ett försök. Öva på formatet i förväg med Matristräning. Fem uppgifter gratis.">
 <meta property="og:url" content="https://matristest.se/alva-labs-logiktest.html">
 <meta property="og:image" content="https://matristest.se/assets/img/og.jpg">
@@ -77,6 +77,15 @@
   ]
 }
 </script>
+<style>
+.worked .solved { margin: var(--space-snug) auto; max-width: 360px; }
+.worked .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: var(--space-snug) auto 0; padding: 0; list-style: none; max-width: 360px; }
+.worked .choices li { margin: 0; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.worked .choices .glyph { aspect-ratio: 1; padding: 6px; border: 1.5px solid var(--hairline); border-radius: 12px; background: var(--card); margin-bottom: 4px; color: var(--ink); }
+.worked .choices .glyph svg { color: var(--ink); opacity: 1; }
+.worked details { margin-top: var(--space-snug); }
+.worked .answer { font-weight: 600; }
+</style>
 <script src="/assets/lang.js?v=1" defer></script>
 </head>
 <body>
@@ -195,6 +204,40 @@
         <li>Resultat på en tiogradig skala, direkt efter testet.</li>
       </ul>
       <p class="caption">Enligt <a href="https://help.alvalabs.io/en/articles/3135413-how-does-alva-s-logic-test-work" rel="nofollow">Alva Labs hjälpsida</a>, läst 2026-11-05. Matristräning är fristående och har ingen koppling till Alva Labs. Nivån i appen är appens egen skala, inte en förutsägelse av resultatet på något annat test.</p>
+    </article>
+  </section>
+
+  <section class="block narrow worked" id="exempel">
+    <article class="card prose">
+      <h2>Så löser du en uppgift.</h2>
+      <p>Ett exempel i samma format som testet: åtta rutor, en tom, sex alternativ. Försök själv innan du öppnar lösningen.</p>
+      <ol>
+        <li>Läs den översta raden från vänster till höger. Vad ändras, och hur?</li>
+        <li>Titta på varje egenskap för sig: form, antal, fyllnad, riktning. Ofta ändras två saker samtidigt efter var sin regel.</li>
+        <li>Kontrollera mot kolumnerna. En regel som stämmer i raderna men inte i kolumnerna är fel regel.</li>
+        <li>Bestäm vad den tomma rutan ska innehålla innan du tittar på alternativen. Välj sedan det enda som stämmer med alla regler.</li>
+      </ol>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},null],&quot;revealed&quot;:-1}' data-matrix-label="Matris med tre gånger tre rutor där den nedre högra är tom"></div>
+      <ol class="choices" aria-label="Sex svarsalternativ, A till F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroS&quot;,&quot;size&quot;:3}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:2,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroT&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Visa lösningen</summary>
+        <p class="answer">Svaret är D.</p>
+        <ul>
+          <li>Storleken ändras inte åt höger och ökar 1 steg nedåt.</li>
+          <li>Fylld, streckad och prickig förekommer en gång i varje rad och varje kolumn.</li>
+          <li>Allt annat är lika i alla rutor.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Samma matris med svaret på plats"></div>
+        <p class="caption">Nivå 3 av 10 i appen. Regler: Stegvis förändring, Fördelning av tre.</p>
+      </details>
+      <p><a href="/alva-labs-logiktest-exempel.html">Fler lösta uppgifter, från lätt till svår</a></p>
     </article>
   </section>
 

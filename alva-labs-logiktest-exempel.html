@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alva Labs logiktest: exempeluppgifter med lösningar | Matristräning</title>
+<meta name="description" content="Tre lösta matrisuppgifter i samma format som Alva Labs logiktest, från lätt till svår. Försök själv och öppna sedan lösningen, regel för regel.">
+<link rel="canonical" href="https://matristest.se/alva-labs-logiktest-exempel.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest-exempel.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/alva-labs-logic-test-examples.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matristräning">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Alva Labs logiktest: exempeluppgifter med lösningar | Matristräning">
+<meta property="og:description" content="Tre lösta matrisuppgifter i samma format som Alva Labs logiktest, från lätt till svår. Försök själv och öppna sedan lösningen, regel för regel.">
+<meta property="og:url" content="https://matristest.se/alva-labs-logiktest-exempel.html">
+<meta property="og:image" content="https://matristest.se/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=17">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Är det här riktiga uppgifter från Alva Labs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nej. Uppgifterna är våra egna, i samma format: tre gånger tre rutor, sex alternativ och exakt ett rätt svar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hur svåra är uppgifterna i det riktiga testet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Testet är adaptivt, så svårigheten följer dina svar. Den som svarar rätt får svårare uppgifter, ungefär som stegen från uppgift 1 till 3 här."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Var finns fler övningsuppgifter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Startsidan har ett test med fem uppgifter. Appen Matristräning har fem gratis och resten med ett engångsköp, med facit som förklarar varje regel."
+      }
+    }
+  ]
+}
+</script>
+<style>
+.worked .solved { margin: var(--space-snug) auto; max-width: 360px; }
+.worked .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: var(--space-snug) auto 0; padding: 0; list-style: none; max-width: 360px; }
+.worked .choices li { margin: 0; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.worked .choices .glyph { aspect-ratio: 1; padding: 6px; border: 1.5px solid var(--hairline); border-radius: 12px; background: var(--card); margin-bottom: 4px; color: var(--ink); }
+.worked .choices .glyph svg { color: var(--ink); opacity: 1; }
+.worked details { margin-top: var(--space-snug); }
+.worked .answer { font-weight: 600; }
+</style>
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Huvudmeny">
+  <a class="wordmark" href="/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Matristräning</span></a>
+  <div class="links"><a href="#prova">Prova en uppgift</a><a href="/regler/">Reglerna</a><a href="/vad-ar-ett-matristest.html">Om matristest</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Språk"><span lang="sv">SV</span><a href="https://matrixreasoning.app/alva-labs-logic-test-examples.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/se/app/id6814397251?pt=126693486&amp;ct=sv-alva-labs-logiktest-exempel&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Prova gratis</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Inför Alva Labs logiktest</p>
+    <h1>Exempeluppgifter inför Alva Labs logiktest.</h1>
+    <p class="lead">Tre uppgifter i samma format som testet: tre gånger tre rutor, sex alternativ, ett rätt. De blir svårare för varje uppgift, som i ett adaptivt test när du svarar rätt.</p>
+  </header>
+
+  <section class="block narrow worked" id="uppgift-1">
+    <article class="card prose">
+      <h2>Uppgift 1: lätt</h2>
+      <p>Två saker ändras mellan rutorna. Hitta båda innan du väljer.</p>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},null],&quot;revealed&quot;:-1}' data-matrix-label="Matris med tre gånger tre rutor där den nedre högra är tom"></div>
+      <ol class="choices" aria-label="Sex svarsalternativ, A till F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroS&quot;,&quot;size&quot;:3}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:2,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroT&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Visa lösningen</summary>
+        <p class="answer">Svaret är D.</p>
+        <ul>
+          <li>Storleken ändras inte åt höger och ökar 1 steg nedåt.</li>
+          <li>Fylld, streckad och prickig förekommer en gång i varje rad och varje kolumn.</li>
+          <li>Allt annat är lika i alla rutor.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Samma matris med svaret på plats"></div>
+        <p class="caption">Nivå 3 av 10 i appen. Regler: Stegvis förändring, Fördelning av tre.</p>
+      </details>
+    </article>
+  </section>
+  <section class="block narrow worked" id="uppgift-2">
+    <article class="card prose">
+      <h2>Uppgift 2: medel</h2>
+      <p>Pilarna pekar åt olika håll, och antalet ändras. Ta en egenskap i taget, och läs både raderna och kolumnerna.</p>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:2,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:2,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:5,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},null],&quot;revealed&quot;:-1}' data-matrix-label="Matris med tre gånger tre rutor där den nedre högra är tom"></div>
+      <ol class="choices" aria-label="Sex svarsalternativ, A till F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:2,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:3,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Visa lösningen</summary>
+        <p class="answer">Svaret är A.</p>
+        <ul>
+          <li>Riktningen är 90°, 180° och 315°, en gång i varje rad och varje kolumn.</li>
+          <li>Antalet figurer minskar med 1 åt höger och ökar med 1 nedåt.</li>
+          <li>Allt annat är lika i alla rutor.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:2,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:2,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:5,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5},{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:180,&quot;shape&quot;:&quot;arrow&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Samma matris med svaret på plats"></div>
+        <p class="caption">Nivå 5 av 10 i appen. Regler: Fördelning av tre, Stegvis förändring.</p>
+      </details>
+    </article>
+  </section>
+  <section class="block narrow worked" id="uppgift-3">
+    <article class="card prose">
+      <h2>Uppgift 3: svår</h2>
+      <p>Tre regler samtidigt. En av dem räknar: jämför antalet i tredje rutan med antalet i de två första.</p>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:45,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:5,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:45,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:5,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:270,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},null],&quot;revealed&quot;:-1}' data-matrix-label="Matris med tre gånger tre rutor där den nedre högra är tom"></div>
+      <ol class="choices" aria-label="Sex svarsalternativ, A till F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:5,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:3,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Visa lösningen</summary>
+        <p class="answer">Svaret är A.</p>
+        <ul>
+          <li>Riktningen vrids 45° medurs åt höger och 45° moturs nedåt.</li>
+          <li>Antalet i tredje rutan är skillnaden mellan de två första: 5 − 1 = 4. Gäller i varje rad.</li>
+          <li>Ofylld, streckad och prickig förekommer en gång i varje rad och varje kolumn.</li>
+          <li>Allt annat är lika i alla rutor.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:45,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:3,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:90,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:5,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:45,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:5,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:270,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:315,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:4,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;rotation&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Samma matris med svaret på plats"></div>
+        <p class="caption">Nivå 8 av 10 i appen. Regler: Stegvis förändring, Aritmetik på antal, Fördelning av tre.</p>
+      </details>
+    </article>
+  </section>
+
+  <section class="block narrow">
+    <article class="card prose">
+      <h2>Reglerna i uppgifterna.</h2>
+      <p>Uppgifterna byggs av ett fåtal regeltyper. Varje regel har en egen sida med ett löst exempel.</p>
+      <ul>
+        <li><a href="/regler/fordelning-av-tre.html">Fördelning av tre</a>: tre värden förekommer en gång i varje rad och kolumn.</li>
+        <li><a href="/regler/stegvis-forandring.html">Stegvis förändring</a>: något ökar eller minskar lika mycket för varje steg.</li>
+        <li><a href="/regler/aritmetik-pa-antal.html">Aritmetik på antal</a>: antalet i tredje rutan räknas ur de två första.</li>
+      </ul>
+      <p><a href="/alva-labs-logiktest.html">Om Alva Labs logiktest: format, tid och förberedelse</a></p>
+      <p class="caption">Matristräning är fristående och har ingen koppling till Alva Labs. Nivån i appen är appens egen skala, inte en förutsägelse av resultatet på något annat test.</p>
+    </article>
+  </section>
+
+  <section class="block narrow more">
+    <div class="block-head">
+      <h2>Vanliga frågor om exempeluppgifterna.</h2>
+    </div>
+    <div class="card">
+      <details>
+        <summary>Är det här riktiga uppgifter från Alva Labs?</summary>
+        <p>Nej. Uppgifterna är våra egna, i samma format: tre gånger tre rutor, sex alternativ och exakt ett rätt svar.</p>
+      </details>
+      <details>
+        <summary>Hur svåra är uppgifterna i det riktiga testet?</summary>
+        <p>Testet är adaptivt, så svårigheten följer dina svar. Den som svarar rätt får svårare uppgifter, ungefär som stegen från uppgift 1 till 3 här.</p>
+      </details>
+      <details>
+        <summary>Var finns fler övningsuppgifter?</summary>
+        <p>Startsidan har ett test med fem uppgifter. Appen Matristräning har fem gratis och resten med ett engångsköp, med facit som förklarar varje regel.</p>
+      </details>
+    </div>
+  </section>
+
+<section class="block" id="hamta">
+    <div class="cta-panel">
+      <h2>Hämta Matristräning.</h2>
+      <p>Fem träningsuppgifter med facit är gratis. Resten låses upp med ett engångsköp: betala en gång, ingen månadsavgift som hos andra. Ingen inloggning, inga annonser. Dina resultat stannar i telefonen.</p>
+      <a class="button light" href="https://apps.apple.com/se/app/id6814397251?pt=126693486&amp;ct=sv-alva-labs-logiktest-exempel&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Hämta i App Store</a>
+      <p class="note">Kräver iPhone med iOS 17 eller senare.</p>
+    </div>
+  </section>
+
+  <section class="block narrow more" id="om">
+    <div class="block-head">
+      <h2>Om matristest.</h2>
+      <p>Vad formatet är, hur man angriper en uppgift, och svar på det folk brukar undra.</p>
+    </div>
+    <div class="card">
+      <details id="vad-ar-ett-matristest">
+        <summary>Vad är ett matristest?</summary>
+        <p>Ett matristest, ofta kallat logiktest eller begåvningstest, mäter förmågan att se mönster i figurer. Varje uppgift är ett rutnät med tre gånger tre rutor. Åtta av dem innehåller figurer som följer en eller flera regler, och den nionde saknas. Uppgiften är att hitta reglerna och välja det alternativ som passar i den tomma rutan.</p>
+        <p>Reglerna gäller i både rader och kolumner och styr olika delar av figuren: form, antal, storlek, fyllnad, riktning, linjer i kanten eller en prick som flyttar sig. På de lättaste uppgifterna gäller en regel. På de svåraste gäller tre eller fyra samtidigt, och alternativen skiljer sig bara i en detalj.</p>
+        <p>Formatet är vanligt vid rekrytering, som en del av urvalet före intervju, och det går att öva på. Den som har sett formatet förut tappar ingen tid på att förstå uppgiften och går in lugnare. Mer står på sidorna <a href="/vad-ar-ett-matristest.html">Vad är ett matristest</a> och <a href="/begavningstest.html">Begåvningstest vid rekrytering</a>.</p>
+      </details>
+      <details>
+        <summary>Arbetsordning som hjälper</summary>
+        <ol>
+          <li>Dela upp rutan i delar: form, antal, storlek, fyllnad, riktning, linjer, prick.</li>
+          <li>Hitta regeln för varje del i rad 1 och 2. Kontrollera att den håller i kolumnerna.</li>
+          <li>Bygg svaret i huvudet innan du tittar på alternativen.</li>
+          <li>Stryk alternativ som bryter mot en regel. Flera skiljer sig bara i en detalj.</li>
+          <li>Använd tiden. Ett förhastat fel kostar mer än några extra sekunder.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Hur lång tid tar det att öva inför ett logiktest?</summary>
+        <p>Formatet sitter efter några dagar. Det viktiga är att ha sett alla regeltyper och att ha gjort några uppgifter på tid. Några fokuserade pass ger mer än veckor av spridd övning.</p>
+      </details>
+      <details>
+        <summary>Går det att förbättra sitt resultat på ett begåvningstest genom att öva?</summary>
+        <p>Övning gör skillnad på den här typen av uppgifter. Den som känner formatet slipper lära sig det under testet, gör färre slarvfel och använder tiden bättre. Ingen kan lova ett resultat, och nivån i appen är appens egen skala.</p>
+      </details>
+      <details>
+        <summary>Vad är skillnaden mellan matristest, logiktest och begåvningstest?</summary>
+        <p>Orden används om vartannat. Begåvningstest är det breda ordet för test som mäter tänkande. Logiktest är den del som handlar om mönster och slutledning. Matristest är formatet: ett rutnät med tre gånger tre figurer där en ruta saknas.</p>
+      </details>
+      <details>
+        <summary>Vilka regler kan förekomma?</summary>
+        <p>Appen har arton regeltyper: stegvis förändring, fördelning av tre, konstant, mönster som slås ihop, mönster som tar ut varandra, mönster som är gemensamma, aritmetik på antal, rörelse längs bana, spegling, rotation av hela rutan, nästlade figurer, antal sidor, fyllnadsgrad, villkorad regel, samvariation, platsoperator, växande steg och växling i korset. Facit säger vilka som gällde i varje uppgift. <a href="/regler/">Varje regel har en egen sida med ett löst exempel.</a></p>
+      </details>
+      <details id="alva-labs-fragan">
+        <summary>Passar övningen inför Alva Labs logiktest?</summary>
+        <p>Ja. Alva Labs logiktest bygger på matrisuppgifter av samma slag: tre gånger tre figurer, en ruta saknas, stigande svårighet. Matristräning är fristående och har ingen koppling till Alva Labs. Mer om formatet står under <a href="#alva-labs">Bra inför Alva Labs logiktest</a>.</p>
+      </details>
+      <details>
+        <summary>Vad kostar appen?</summary>
+        <p>Fem träningsuppgifter är gratis. Resten låses upp med ett engångsköp, utan prenumeration. Priset visas i App Store.</p>
+      </details>
+      <details>
+        <summary>Vad sparas om mig?</summary>
+        <p>Resultat och statistik stannar i telefonen. Appen har inga konton och inga annonser. Den skickar anonym användningsstatistik som går att stänga av. Den här webbplatsen använder inga kakor och ingen spårning. Se <a href="/integritetspolicy.html">integritetspolicyn</a>.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav class="footer-links" aria-label="Inför testet">
+    <span>Inför testet:</span>
+    <a href="/alva-labs-logiktest.html">Alva Labs</a>
+    <a href="/matrigma-test.html">Matrigma</a>
+    <a href="/raven-matriser.html">Raven</a>
+    <a href="/mensa-test.html">Mensa</a>
+    <a href="/shl-test.html">SHL</a>
+    <a href="/cubiks-logiks.html">Logiks</a>
+  </nav>
+  <nav class="footer-links" aria-label="Jämförelser">
+    <span>Jämför med:</span>
+    <a href="/jamfor.html">Alla tjänster</a>
+    <a href="/alternativ-till-squidfactor.html">SquidFactor</a>
+    <a href="/alternativ-till-jobtestprep.html">JobTestPrep</a>
+    <a href="/alternativ-till-test-the-talent.html">Test The Talent</a>
+    <a href="/alternativ-till-iprep.html">iPrep</a>
+  </nav>
+  <nav>
+    <a href="/integritetspolicy.html">Integritetspolicy</a>
+    <a href="/support.html">Support</a>
+    <a href="https://matrixreasoning.app/alva-labs-logic-test-examples.html" hreflang="en">English</a>
+    <a href="https://matrixreasoning.app/de/" hreflang="de">Deutsch</a>
+    <a href="https://matrixreasoning.app/no/" hreflang="nb">Norsk</a>
+    <a href="https://matrixreasoning.app/da/" hreflang="da">Dansk</a>
+  </nav>
+</footer>
+
+</div>
+<script src="/assets/matrix.js?v=17" defer></script>
+</body>
+</html>
