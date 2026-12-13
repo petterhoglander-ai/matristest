@@ -743,6 +743,12 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .iphone .navbar { display: flex; align-items: center; gap: 8px; padding: 6px 16px 0; min-height: 58px; }
 .iphone .nav-title { flex: 1; text-align: center; font-size: 17px; font-weight: 600; opacity: 0; }
 .iphone .body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 0 16px 32px; scrollbar-width: none; }
+/* I mobilen rullar telefonens skärm först efter ett tryck i den, och ett
+   svep som når slutet går vidare till sidan (phone.js, engage). */
+@media (max-width: 1099px) {
+  .iphone:not(.engaged) .body { overflow-y: hidden; touch-action: pan-y; }
+  .iphone .body { overscroll-behavior: auto; }
+}
 .iphone .body::-webkit-scrollbar { display: none; }
 .iphone .page-title { font-size: 32px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; text-align: center; margin: 2px 0 10px; color: var(--ink); max-width: none; }
 .iphone .card { padding: 16px; margin: 0; }
@@ -890,6 +896,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 /* Platsen: i hjälten på mobil, i hyllan till höger på desktop. */
 .iphone-slot { display: flex; justify-content: center; margin-top: 44px; padding-bottom: 40px; }
 .dock { display: none; }
+.phone-hint { display: none; }
 @media (max-width: 720px) { .iphone-slot { margin-top: 32px; padding-bottom: 28px; } }
 @media (min-width: 1100px) {
   .page.has-phone { max-width: 1280px; display: grid; grid-template-columns: minmax(0, 1fr) 392px; column-gap: 40px; }
@@ -899,11 +906,19 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   .page.has-phone > .footer { grid-column: 1 / -1; }
   .has-phone .iphone-slot { display: none; }
   .has-phone .hero {
-    text-align: left; padding: 64px 56px; display: flex; flex-direction: column; justify-content: center;
+    /* Centrerad som allt under (Petters önskemål 2026-12-13). */
+    padding: 64px 56px; display: flex; flex-direction: column; justify-content: center;
     min-height: clamp(520px, calc(100vh - 150px), 820px);
   }
   .has-phone .hero h1 { margin: 0; font-size: clamp(52px, 6vw, 80px); }
-  .has-phone .hero .lead { margin-left: 0; }
-  .has-phone .hero .actions { align-items: flex-start; }
+  /* Pilen mot telefonen, lutad, nere till höger i hjälten. */
+  .has-phone .hero { position: relative; }
+  .phone-hint {
+    display: flex; position: absolute; right: 30px; bottom: 40px; margin: 0; align-items: flex-start; gap: 6px;
+    color: var(--launch-top); font-size: 19px; font-weight: 700; letter-spacing: -0.01em;
+    transform: rotate(-6deg); transform-origin: right bottom; pointer-events: none;
+  }
+  .phone-hint span { padding-top: 26px; }
+  .phone-hint-arrow { width: 84px; height: 50px; transform: rotate(-30deg) translateY(-6px); }
 }
 @media (prefers-reduced-motion: reduce) { .iphone .menu { animation: none; } }

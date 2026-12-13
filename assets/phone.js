@@ -73,8 +73,34 @@
     rules: {},         // regeltyp: { seen, wrong }
     tests: [],         // { answers, score, total, time }
     medals: {},        // id: true
+    testUsed: false,   // testet påbörjat (ett svar räcker)
     look: null         // null (följ sidan), "light", "dark"
   };
+
+  // Testet och de fem träningsuppgifterna går att göra en gång på webben
+  // (Petters beslut 2026-12-13), sedan bara en knapp till appen. Därför
+  // sparas det man gjort i webbläsarens localStorage, som språkraden i
+  // lang.js: ingen kaka, och ingenting skickas. Den som tömmer sin
+  // webbläsare kan göra om det; spärren är en tröskel, inget lås.
+  var STORE = "matristraning.telefon.v1";
+  function load() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(STORE) || "null");
+      if (!saved) return;
+      ["answered", "trained", "streak", "bestStreak", "rules", "tests", "medals", "testUsed"].forEach(function (k) {
+        if (saved[k] != null) state[k] = saved[k];
+      });
+    } catch (e) {}
+  }
+  function save() {
+    try {
+      localStorage.setItem(STORE, JSON.stringify({
+        answered: state.answered, trained: state.trained, streak: state.streak, bestStreak: state.bestStreak,
+        rules: state.rules, medals: state.medals, testUsed: state.testUsed,
+        tests: state.tests.map(function (x) { return { score: x.score, total: x.total, time: x.time }; })
+      }));
+    } catch (e) {}
+  }
   var stack = [{ name: "start" }]; // skärmarna under startskärmen
   var session = null;               // pågående omgång, över allt annat
   var menuOpen = null;              // null, "main", "language", "appearance"
@@ -205,9 +231,12 @@
     return '<div class="scr start">' + top +
       '<div class="start-mid"><h1 class="hero-title">' + esc(t("app.name")) + '</h1><p class="intro">' + esc(t("start.subtitle")) + "</p>" +
       '<div class="specimen">' + grid(data.specimen) + "</div></div>" +
-      '<div class="start-actions">' +
-      '<button type="button" class="pbtn primary start-btn" data-act="test">' + esc(t("start.test")) + "</button>" +
-      '<button type="button" class="pbtn secondary start-btn" data-act="train">' + esc(t("start.train")) + "</button>" +
+      // När både testet och de fem träningsuppgifterna är gjorda finns
+      // bara knappen till appen kvar.
+      '<div class="start-actions">' + (state.testUsed && state.trained >= FREE
+        ? appButton(web("getApp")).replace('class="pbtn primary"', 'class="pbtn primary start-btn"')
+        : '<button type="button" class="pbtn primary start-btn" data-act="test">' + esc(t("start.test")) + "</button>" +
+          '<button type="button" class="pbtn secondary start-btn" data-act="train">' + esc(t("start.train")) + "</button>") +
       "</div></div>";
   }
 
@@ -422,7 +451,7 @@
       '<div class="card pitch"><h2>' + esc(web("pitchTitle")) + "</h2><p>" + esc(web("pitchBody")) + "</p>" + appButton(web("getApp")) +
       '<p class="soft small center">' + esc(web("note")) + "</p></div>" +
       (test ? section(t("result.review"), lockedReview()) : "") +
-      '<div class="result-actions">' + (test ? '<button type="button" class="pbtn secondary wide" data-act="test">' + esc(web("restart")) + "</button>" : "") +
+      '<div class="result-actions">' +
       '<button type="button" class="pbtn plain wide" data-act="home">' + esc(t("result.home")) + "</button></div>";
     return '<div class="scr result">' + head + '<div class="body">' + body + "</div></div>";
   }
@@ -430,9 +459,12 @@
   function begin(mode) {
     if (mode === "train" && state.trained >= FREE) return paywall("limit");
     if (mode === "test" && !TEST_OPEN) return paywall("test");
+    if (mode === "test" && state.testUsed) return paywall("testUsed");
     stopTimer();
     session = {
-      mode: mode, index: 0, chosen: null, answered: false, answers: [], left: SECONDS, done: false, news: [], sub: null,
+      // Träningen fortsätter där den slutade, så att samma uppgift inte
+      // kommer igen efter ett avbrott.
+      mode: mode, index: mode === "train" ? state.trained : 0, chosen: null, answered: false, answers: [], left: SECONDS, done: false, news: [], sub: null,
       puzzles: mode === "test" ? data.test : data.training
     };
     closeMenu(true);
@@ -457,7 +489,9 @@
     s.answers[s.index] = s.chosen;
     record(p, s.chosen);
     if (s.mode === "train") state.trained += 1;
+    else state.testUsed = true;
     s.news = s.news.concat(awardMedals());
+    save();
     if (s.mode === "train") { s.answered = true; show(sessionScreen(), null); return; }
     advance();
   }
@@ -484,6 +518,7 @@
       var now = new Date();
       state.tests.push({ puzzles: s.puzzles, answers: s.answers.slice(), score: score, total: s.puzzles.length,
         time: now.toLocaleTimeString(document.documentElement.lang || undefined, { hour: "2-digit", minute: "2-digit" }) });
+      save();
     }
     show(resultScreen(), "fade");
   }
@@ -573,6 +608,7 @@
     var title, body;
     if (reason === "limit") { title = t("paywall.title"); body = t("paywall.body", { count: FREE }); }
     else if (reason === "test") { title = t("paywall.title.test"); body = t("paywall.body.test"); }
+    else if (reason === "testUsed") { title = t("paywall.title.test"); body = t("paywall.benefit.3"); }
     else if (reason === "review") { title = t("result.review"); body = t("result.review.locked"); }
     else { title = t("paywall.title.rules"); body = t("paywall.body.rules", { count: data.examples.length }); }
     var wrap = document.createElement("div");
@@ -703,15 +739,35 @@
     root.style.height = Math.round((H + 2 * BEZEL) * scale) + "px";
   }
 
+  /* ---- Rullningen på mobilen ------------------------------------------ */
+
+  // I mobilen ligger telefonen mitt i sidan. Ett svep som börjar på den
+  // ska rulla sidan, inte telefonens skärm, annars fastnar man mitt i
+  // sidan (Petter 2026-12-13). Telefonens skärm rullar därför först när
+  // man tryckt i den, och slutar när man rör sidan utanför eller telefonen
+  // rullats ur bild. På datorn, i hyllan, rullar den som vanligt.
+  function engage() {
+    var set = function (on) { root.classList.toggle("engaged", !!on); };
+    root.addEventListener("pointerdown", function () { set(true); });
+    document.addEventListener("pointerdown", function (e) { if (!root.contains(e.target)) set(false); }, true);
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.intersectionRatio < 0.6) set(false); });
+      }, { threshold: [0, 0.6] }).observe(root);
+    }
+  }
+
   /* ---- Start ---------------------------------------------------------- */
 
   function boot(json) {
     data = json;
+    load();
     screen.innerHTML = statusBar() + '<div class="layer"></div>';
     layer = screen.querySelector(".layer");
     show(startScreen(), null);
     screen.addEventListener("click", onClick);
     screen.addEventListener("keydown", onKey);
+    engage();
     root.classList.add("ready");
   }
 
