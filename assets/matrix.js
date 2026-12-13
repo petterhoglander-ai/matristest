@@ -864,7 +864,9 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", startCarousels);
   else startCarousels();
 
-  window.MatrixRender = { renderCell: renderCell, renderMissing: renderMissing };
+  // phone.js (iPhonen på startsidan) ritar med samma funktioner och läser
+  // samma texter för resultatet.
+  window.MatrixRender = { renderCell: renderCell, renderMissing: renderMissing, t: t, appleLogo: APPLE_LOGO };
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

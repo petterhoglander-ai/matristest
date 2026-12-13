@@ -600,3 +600,310 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   .bar-row { grid-template-columns: 1fr; gap: var(--space-tight); }
   .bar-track { max-width: calc(100% - 72px); }
 }
+
+/* ---- iPhonen på startsidan (2026-12-13) ------------------------------
+   Appen i en telefon: startskärmen, testet, träningen och menyn. Allt inne
+   i skärmen är ritat i appens punkter (402 × 874) och skalas med --s, som
+   phone.js sätter. På desktop står telefonen i hyllan till höger och följer
+   med när sidan rullar; på mobilen står den i hjälten. */
+
+.iphone { --s: 0.75; position: relative; width: calc(426px * var(--s)); height: calc(898px * var(--s)); margin: 0 auto; flex: 0 0 auto; }
+.iphone-device {
+  position: absolute; top: 0; left: 0; width: 426px; height: 898px; padding: 12px;
+  transform: scale(var(--s)); transform-origin: 0 0;
+  border-radius: 68px; background: #0F141B;
+  box-shadow: 0 0 0 1.5px #2B323D, inset 0 0 0 2px rgba(255, 255, 255, 0.09), 0 40px 90px rgba(15, 20, 27, 0.30), 0 12px 30px rgba(15, 20, 27, 0.16);
+}
+.iphone-screen {
+  position: relative; width: 402px; height: 874px; overflow: hidden; isolation: isolate;
+  border-radius: 56px; text-align: left; color: var(--ink); font-family: var(--font);
+  font-size: 17px; line-height: 1.35; letter-spacing: -0.01em;
+  background-color: var(--background);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.iphone-screen > img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+.iphone a:hover { text-decoration: none; }
+.iphone button { font: inherit; color: inherit; -webkit-tap-highlight-color: transparent; }
+
+/* Telefonens eget utseende, valt i menyn. Utan val följer den sidan. */
+.iphone[data-look="light"] {
+  --background: #F1F3F7; --card: #FFFFFF; --raised: #FFFFFF; --ink: #0F141B; --ink-soft: #5A6472;
+  --hairline: rgba(15, 20, 27, 0.10); --accent: #16307A; --on-accent: #FFFFFF; --correct: #16714A; --wrong: #A33622;
+  --correct-tint: rgba(22, 113, 74, 0.12); --wrong-tint: rgba(163, 54, 34, 0.10);
+  --shadow: 0 1px 2px rgba(15, 20, 27, 0.04), 0 8px 24px rgba(15, 20, 27, 0.05); --grid: rgba(15, 20, 27, 0.035);
+  --ph-glass: rgba(255, 255, 255, 0.80); --ph-menu: rgba(244, 245, 248, 0.90);
+  color-scheme: light;
+}
+.iphone[data-look="dark"] {
+  --background: #0A0D12; --card: #161B23; --raised: #1C222B; --ink: #E9EDF3; --ink-soft: #9BA5B4;
+  --hairline: rgba(233, 237, 243, 0.10); --accent: #9BB0FF; --on-accent: #0A0D12; --correct: #54CC92; --wrong: #FF8E75;
+  --correct-tint: rgba(84, 204, 146, 0.14); --wrong-tint: rgba(255, 142, 117, 0.12);
+  --shadow: none; --grid: rgba(233, 237, 243, 0.035);
+  --ph-glass: rgba(34, 40, 50, 0.78); --ph-menu: rgba(36, 42, 52, 0.92);
+  color-scheme: dark;
+}
+.iphone { --ph-glass: rgba(255, 255, 255, 0.80); --ph-menu: rgba(244, 245, 248, 0.90); }
+@media (prefers-color-scheme: dark) {
+  .iphone:not([data-look]) { --ph-glass: rgba(34, 40, 50, 0.78); --ph-menu: rgba(36, 42, 52, 0.92); }
+}
+
+/* Statusraden. */
+.iphone .sb { position: absolute; top: 0; left: 0; right: 0; height: 54px; z-index: 30; display: flex; align-items: center; justify-content: space-between; padding: 6px 34px 0 52px; pointer-events: none; color: var(--ink); }
+.iphone .sb-time { font-size: 17px; font-weight: 600; letter-spacing: -0.02em; }
+.iphone .sb-island { position: absolute; top: 11px; left: 50%; width: 124px; height: 36px; margin-left: -62px; border-radius: 20px; background: #000; }
+.iphone .sb-icons { display: inline-flex; align-items: center; gap: 6px; }
+.iphone .sb-icons svg { fill: currentColor; display: block; }
+.iphone .sb-signal { width: 18px; height: 11px; }
+.iphone .sb-wifi { width: 16px; height: 12px; }
+.iphone .sb-battery { width: 26px; height: 12px; }
+
+/* Skärmarna. */
+.iphone .layer { position: absolute; inset: 0; }
+.iphone .scr {
+  position: absolute; inset: 0; display: flex; flex-direction: column; padding-top: 54px;
+  background-color: var(--background);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+.iphone .ic { width: 22px; height: 22px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.iphone .ic .dot { fill: currentColor; stroke: none; }
+.iphone .ic .fillish { fill: currentColor; }
+.iphone .ic.trail { width: 15px; height: 15px; margin-left: auto; color: var(--ink-soft); stroke-width: 2.4; }
+.iphone .ic.gold { color: #E8A80C; stroke-width: 1; }
+.iphone .glass {
+  background: var(--ph-glass); color: var(--ink);
+  -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%);
+  border: 0.5px solid var(--hairline); box-shadow: 0 2px 12px rgba(15, 20, 27, 0.08);
+}
+.iphone .circle { width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; cursor: pointer; padding: 0; color: var(--accent); }
+.iphone .circle .ic { width: 21px; height: 21px; stroke-width: 2.2; }
+.iphone .circle-spacer { width: 46px; flex: 0 0 auto; }
+.iphone .pill { height: 46px; border-radius: 23px; display: inline-flex; align-items: center; gap: 8px; padding: 0 16px 0 7px; font-size: 15px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.iphone .pill.upgrade { padding-left: 12px; color: #8A5A00; flex-shrink: 0; }
+.iphone .pill.status { min-width: 0; }
+.iphone .pill span { overflow: hidden; text-overflow: ellipsis; }
+.iphone[data-look="dark"] .pill.upgrade { color: #E8B54A; }
+@media (prefers-color-scheme: dark) { .iphone:not([data-look]) .pill.upgrade { color: #E8B54A; } }
+.iphone .topbar { display: flex; align-items: center; gap: 8px; padding: 6px 16px 0; min-height: 58px; }
+.iphone .grow { flex: 1; }
+.iphone .stage-dot { width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF; box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.55); }
+.iphone .stage-dot .ic { width: 17px; height: 17px; stroke-width: 2; }
+.iphone .stage-0 { background: #D9534F; }
+.iphone .stage-1 { background: #E0A800; }
+.iphone .stage-2, .iphone .stage-3 { background: #23A26D; }
+
+/* Knapparna, som startskärmens i appen. */
+.iphone .pbtn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 58px; padding: 0 36px; border-radius: 29px; border: 0; cursor: pointer;
+  font-size: 18px; font-weight: 600; letter-spacing: -0.01em; text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+.iphone .pbtn:active { transform: scale(0.97); }
+.iphone .pbtn.primary {
+  color: var(--on-accent); background: var(--accent);
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0));
+  box-shadow: 0 10px 26px rgba(22, 48, 122, 0.28);
+}
+.iphone .pbtn.secondary { color: var(--ink); background: var(--card); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--accent) 45%, transparent), 0 6px 18px rgba(15, 20, 27, 0.06); }
+.iphone .pbtn.plain { color: var(--accent); background: transparent; min-height: 50px; }
+.iphone .pbtn.wide { width: 100%; padding: 0 20px; }
+.iphone .pbtn:disabled { opacity: 0.35; cursor: default; transform: none; }
+.iphone .pbtn .apple { width: 20px; height: 20px; }
+
+/* Startskärmen. */
+.iphone .start-mid { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 0 16px; }
+.iphone .hero-title { font-size: 36px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; margin: 0; max-width: none; text-align: center; color: var(--ink); }
+.iphone .intro { font-size: 17px; line-height: 1.35; color: var(--ink-soft); text-align: center; max-width: 360px; margin: -12px auto 0; }
+.iphone .page .intro { margin: 0 auto 8px; }
+.iphone .specimen { width: 300px; transform: rotate(-1deg); }
+.iphone .specimen .matrix { border-radius: 22px; box-shadow: 0 10px 30px rgba(15, 20, 27, 0.10); }
+/* Lika breda båda, så breda som den längsta texten, och mitt på (som i appen). */
+.iphone .start-actions { display: grid; grid-template-columns: minmax(250px, max-content); justify-content: center; gap: 16px; padding: 0 16px 44px; }
+
+/* Menyn. */
+.iphone .menu-wrap { position: absolute; inset: 0; z-index: 20; }
+.iphone .veil { position: absolute; inset: 0; }
+.iphone .menu {
+  position: absolute; top: 60px; right: 12px; width: 300px; padding: 8px 0; border-radius: 28px; -webkit-backdrop-filter: blur(30px) saturate(180%); backdrop-filter: blur(30px) saturate(180%);
+  background: var(--ph-menu); box-shadow: 0 24px 70px rgba(15, 20, 27, 0.28);
+  transform-origin: 92% 0; animation: ph-menu 0.22s cubic-bezier(0.2, 0.9, 0.3, 1.15) both;
+}
+.iphone .menu-wrap.closing .menu { animation: ph-menu-out 0.16s ease both; }
+.iphone .mrow { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 50px; padding: 4px 22px; border: 0; background: none; font-size: 17px; text-align: left; color: var(--ink); cursor: pointer; text-decoration: none; }
+.iphone .mrow:hover, .iphone .mrow:focus-visible { background: var(--hairline); outline: none; }
+.iphone .mrow > .ic:first-child { color: var(--accent); }
+.iphone .mrow.head { font-weight: 600; }
+.iphone .msep { display: block; height: 1px; margin: 6px 22px; background: var(--hairline); }
+@keyframes ph-menu { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: none; } }
+@keyframes ph-menu-out { to { opacity: 0; transform: scale(0.7); } }
+
+/* Undersidorna. */
+.iphone .navbar { display: flex; align-items: center; gap: 8px; padding: 6px 16px 0; min-height: 58px; }
+.iphone .nav-title { flex: 1; text-align: center; font-size: 17px; font-weight: 600; opacity: 0; }
+.iphone .body { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 0 16px 32px; scrollbar-width: none; }
+.iphone .body::-webkit-scrollbar { display: none; }
+.iphone .page-title { font-size: 32px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; text-align: center; margin: 2px 0 10px; color: var(--ink); max-width: none; }
+.iphone .card { padding: 16px; margin: 0; }
+.iphone .card p { font-size: 16px; }
+.iphone .card.flush { padding: 0; overflow: hidden; }
+.iphone .card.flush .matrix { border: 0; border-radius: 0; max-width: none; }
+.iphone .card + .card { margin-top: 12px; }
+.iphone .sec { margin-top: 24px; }
+.iphone .sec-title { font-size: 15px; font-weight: 600; color: var(--ink-soft); margin: 0 0 8px 4px; }
+.iphone .sec-note { font-size: 13px; color: var(--ink-soft); margin: 8px 4px 0; }
+.iphone .soft { color: var(--ink-soft); }
+.iphone .small { font-size: 14px; line-height: 1.35; }
+.iphone .center { text-align: center; }
+.iphone .card.rows { padding: 0 4px; }
+.iphone .row { display: flex; align-items: center; gap: 10px; width: 100%; padding: 13px 12px; border: 0; border-bottom: 1px solid var(--hairline); background: none; text-align: left; cursor: pointer; }
+.iphone .row:last-child { border-bottom: 0; }
+.iphone .row-main { display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 0; }
+.iphone .row-main strong { font-size: 16px; font-weight: 600; }
+.iphone .bar { display: block; height: 6px; border-radius: 3px; background: var(--hairline); overflow: hidden; }
+.iphone .bar span { display: block; height: 100%; border-radius: 3px; background: var(--wrong); }
+.iphone .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.iphone .tiles div { display: flex; flex-direction: column; gap: 2px; font-size: 14px; color: var(--ink-soft); }
+.iphone .tiles .big { font-size: 34px; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; }
+.iphone .ready-head { display: flex; align-items: center; gap: 12px; font-size: 18px; margin-bottom: 8px; }
+.iphone .ready .soft { font-size: 15px; margin: 0 0 6px; }
+.iphone .req { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0 0; margin-top: 10px; border-top: 1px solid var(--hairline); font-size: 15px; }
+.iphone .req span:last-child { font-variant-numeric: tabular-nums; font-weight: 600; }
+.iphone .medal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.iphone .medal-grid .card + .card { margin-top: 0; }
+.iphone .medal { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 14px; }
+.iphone .medal strong { font-size: 15px; line-height: 1.25; }
+.iphone .medal .small { font-size: 13px; }
+.iphone .medal-icon { width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--hairline); color: var(--ink-soft); font-size: 15px; flex: 0 0 auto; }
+.iphone .medal-icon .ic { width: 22px; height: 22px; }
+.iphone .medal.got .medal-icon, .iphone .medal-icon.got { background: linear-gradient(160deg, #F4CF63, #C98E12); color: #FFFFFF; box-shadow: 0 4px 12px rgba(201, 142, 18, 0.35); }
+.iphone .medal:not(.got) strong { color: var(--ink-soft); }
+.iphone .steps-list { margin: 0; padding-left: 22px; }
+.iphone .steps-list li { margin: 0 0 10px; font-size: 16px; }
+.iphone .steps-list li:last-child { margin: 0; }
+.iphone .qa { padding: 0 16px; }
+.iphone .qa details { border-bottom: 1px solid var(--hairline); }
+.iphone .qa details:last-child { border-bottom: 0; }
+.iphone details[open] > summary .trail { transform: rotate(90deg); }
+.iphone .qa p { margin: 0 0 14px; font-size: 15px; color: var(--ink-soft); }
+.iphone .lines { margin: 0; padding-left: 18px; }
+.iphone .lines li { margin: 0 0 6px; font-size: 15px; line-height: 1.38; }
+.iphone .lines li::marker { color: var(--ink-soft); }
+.iphone .matrix.solved .cell.revealed { background: var(--correct-tint); }
+
+/* Uppgiften. */
+.iphone .session-top { padding-bottom: 6px; }
+.iphone .sess-title { flex: 1; text-align: center; font-size: 17px; font-weight: 600; color: var(--ink-soft); }
+.iphone .timer { font-size: 17px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; width: auto; min-width: 66px; border-radius: 23px; padding: 0 12px; }
+.iphone .session > .body { display: flex; flex-direction: column; gap: 12px; padding: 4px 16px 16px; }
+.iphone .board .matrix { max-width: none; border-radius: 22px; box-shadow: 0 8px 26px rgba(15, 20, 27, 0.07); }
+.iphone .board.small { width: 248px; margin: 0 auto; }
+.iphone .board .cell { --pad: 6px; }
+.iphone .opts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.iphone .opts .option { border-radius: 18px; padding: 8px; box-shadow: 0 2px 8px rgba(15, 20, 27, 0.04); }
+.iphone .opts .option .letter { top: 7px; left: 10px; font-size: 12px; }
+.iphone .opts.row6 { grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.iphone .opts.row6 .option { border-radius: 12px; padding: 4px; cursor: default; }
+.iphone .opts.row6 .option .letter { top: 3px; left: 5px; font-size: 9px; }
+.iphone .option.dim { opacity: 0.4; }
+.iphone .option.is-right { border-color: var(--correct); box-shadow: inset 0 0 0 1px var(--correct); }
+.iphone .option.is-wrong { border-color: var(--wrong); box-shadow: inset 0 0 0 1px var(--wrong); }
+.iphone .mark { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; color: #FFFFFF; flex: 0 0 auto; }
+.iphone .option .mark { position: absolute; top: -6px; right: -6px; }
+.iphone .mark .ic { width: 12px; height: 12px; stroke-width: 3; }
+.iphone .mark.ok { background: var(--correct); }
+.iphone .mark.no { background: var(--wrong); }
+.iphone .facit { border-left: 4px solid var(--wrong); }
+.iphone .facit.ok { border-left-color: var(--correct); }
+.iphone .facit-head { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -0.02em; margin: 0 0 10px; }
+.iphone .facit-head .mark { width: 24px; height: 24px; }
+.iphone .facit-head .mark .ic { width: 14px; height: 14px; }
+.iphone .facit-rules { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--hairline); }
+.iphone .facit-rules .soft { font-size: 15px; margin: 0 0 2px; }
+.iphone .rule-link { display: flex; align-items: center; width: 100%; padding: 10px 0; border: 0; background: none; font-size: 16px; font-weight: 600; color: var(--accent); cursor: pointer; text-align: left; }
+.iphone .rule-link .trail { color: var(--accent); }
+.iphone .bottombar { margin: 0 12px 14px; padding: 10px; border-radius: 34px; }
+.iphone .bottombar .pbtn { min-height: 56px; }
+
+/* Resultatet. */
+.iphone .result > .body { padding-top: 4px; }
+.iphone .result .steps { margin: 4px auto 18px; }
+.iphone .result-top { text-align: center; margin-bottom: 18px; }
+.iphone .result-top .soft { margin: 0; font-size: 15px; }
+.iphone .result-top .small { margin: 8px auto 0; max-width: 320px; font-size: 14px; }
+.iphone .score { font-size: 44px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; margin: 4px 0 0; font-variant-numeric: tabular-nums; }
+.iphone .pitch h2 { font-size: 20px; margin: 0 0 8px; }
+.iphone .pitch p { font-size: 15px; color: var(--ink-soft); }
+.iphone .pitch .pbtn { width: 100%; margin: 6px 0 10px; padding: 0 16px; font-size: 17px; }
+.iphone .pitch .small { margin: 0; font-size: 13px; }
+.iphone .news { display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 12px; text-align: left; cursor: pointer; }
+.iphone .news > span:nth-child(2) { display: flex; flex-direction: column; gap: 2px; }
+.iphone .result-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+
+/* Det låsta: genomgången, reglerna och köpväggen (2026-12-13). */
+.iphone .locked-review p { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--ink-soft); margin: 0 0 12px; }
+.iphone .locked-review .ic { width: 18px; height: 18px; color: var(--ink-soft); margin-top: 1px; }
+.iphone .locked-review .pbtn { min-height: 50px; font-size: 16px; }
+.iphone .locked-rules { position: relative; margin-top: 12px; }
+.iphone .locked-rules .faded { filter: blur(1.5px); opacity: 0.5; -webkit-mask-image: linear-gradient(#000 10%, transparent 90%); mask-image: linear-gradient(#000 10%, transparent 90%); pointer-events: none; }
+.iphone .locked-text { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; margin-top: -40px; position: relative; }
+.iphone .locked-text h2 { font-size: 22px; letter-spacing: -0.02em; margin: 0; color: var(--ink); }
+.iphone .locked-text p { margin: 0; font-size: 15px; color: var(--ink-soft); max-width: 330px; }
+.iphone .locked-text .pbtn { margin-top: 8px; min-height: 52px; font-size: 17px; padding: 0 28px; }
+.iphone .paywall-wrap { position: absolute; inset: 0; z-index: 25; }
+.iphone .paywall-wrap .veil { background: rgba(10, 13, 18, 0.35); animation: ph-fade 0.25s ease both; }
+.iphone .sheet {
+  position: absolute; left: 0; right: 0; bottom: 0; top: 64px; display: flex; flex-direction: column; align-items: center;
+  padding: 120px 24px 44px; border-radius: 38px 38px 0 0; text-align: center;
+  background-color: var(--background);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 22px 22px; box-shadow: 0 -10px 40px rgba(15, 20, 27, 0.18);
+  animation: ph-up 0.4s cubic-bezier(0.2, 0.85, 0.25, 1) both;
+}
+.iphone .paywall-wrap.closing .sheet { animation: ph-down 0.26s ease both; }
+.iphone .paywall-wrap.closing .veil { opacity: 0; transition: opacity 0.26s ease; }
+.iphone .sheet-close { position: absolute; top: 14px; right: 14px; }
+.iphone .sheet-icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 28px rgba(22, 48, 122, 0.25); margin-bottom: 24px; }
+.iphone .sheet h2 { font-size: 30px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.12; margin: 0 0 12px; color: var(--ink); }
+.iphone .sheet > p { font-size: 18px; line-height: 1.4; color: var(--ink-soft); margin: 0; max-width: 330px; }
+.iphone .sheet .store { width: 100%; min-height: 70px; border-radius: 35px; font-size: 21px; margin-bottom: 14px; }
+.iphone .sheet .store .apple { width: 24px; height: 24px; }
+.iphone .sheet .small { margin: 0; font-size: 14px; }
+
+/* Rörelserna: in från höger, upp nedifrån, tona. */
+.iphone .in-push { animation: ph-push-in 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) both; box-shadow: -12px 0 30px rgba(15, 20, 27, 0.12); z-index: 2; }
+.iphone .out-push { animation: ph-push-out 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.iphone .in-pop { animation: ph-pop-in 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.iphone .out-pop { animation: ph-pop-out 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) both; box-shadow: -12px 0 30px rgba(15, 20, 27, 0.12); z-index: 2; }
+.iphone .in-up { animation: ph-up 0.4s cubic-bezier(0.2, 0.85, 0.25, 1) both; z-index: 2; }
+.iphone .out-down { animation: ph-down 0.36s cubic-bezier(0.4, 0, 0.8, 0.6) both; z-index: 2; }
+.iphone .in-fade { animation: ph-fade 0.28s ease both; z-index: 2; }
+@keyframes ph-push-in { from { transform: translateX(100%); } }
+@keyframes ph-push-out { to { transform: translateX(-28%); } }
+@keyframes ph-pop-in { from { transform: translateX(-28%); } }
+@keyframes ph-pop-out { to { transform: translateX(100%); } }
+@keyframes ph-up { from { transform: translateY(100%); } }
+@keyframes ph-down { to { transform: translateY(100%); } }
+@keyframes ph-fade { from { opacity: 0; } }
+
+/* Platsen: i hjälten på mobil, i hyllan till höger på desktop. */
+.iphone-slot { display: flex; justify-content: center; margin-top: 44px; padding-bottom: 40px; }
+.dock { display: none; }
+@media (max-width: 720px) { .iphone-slot { margin-top: 32px; padding-bottom: 28px; } }
+@media (min-width: 1100px) {
+  .page.has-phone { max-width: 1280px; display: grid; grid-template-columns: minmax(0, 1fr) 392px; column-gap: 40px; }
+  .page.has-phone > .nav { grid-column: 1 / -1; width: 100%; max-width: none; }
+  .page.has-phone > main { grid-column: 1; grid-row: 2; min-width: 0; }
+  .page.has-phone > .dock { display: flex; justify-content: center; grid-column: 2; grid-row: 2; align-self: start; position: sticky; top: 92px; margin-top: var(--space-wide); }
+  .page.has-phone > .footer { grid-column: 1 / -1; }
+  .has-phone .iphone-slot { display: none; }
+  .has-phone .hero {
+    text-align: left; padding: 64px 56px; display: flex; flex-direction: column; justify-content: center;
+    min-height: clamp(520px, calc(100vh - 150px), 820px);
+  }
+  .has-phone .hero h1 { margin: 0; font-size: clamp(52px, 6vw, 80px); }
+  .has-phone .hero .lead { margin-left: 0; }
+  .has-phone .hero .actions { align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .iphone .menu { animation: none; } }
