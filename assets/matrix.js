@@ -833,11 +833,13 @@
       slides[i].setAttribute("role", "group");
       slides[i].setAttribute("aria-roledescription", "slide");
     }
-    function current() { return Math.round(track.scrollLeft / track.clientWidth); }
+    // Ett steg är kortets bredd plus mellanrummet mellan korten.
+    function step() { return slides.length > 1 ? slides[1].offsetLeft - slides[0].offsetLeft : track.clientWidth; }
+    function current() { return Math.round(track.scrollLeft / step()); }
     function go(n) {
       n = Math.max(0, Math.min(slides.length - 1, n));
       var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      track.scrollTo({ left: n * track.clientWidth, behavior: smooth ? "smooth" : "auto" });
+      track.scrollTo({ left: n * step(), behavior: smooth ? "smooth" : "auto" });
       mark(n);
     }
     function mark(n) {

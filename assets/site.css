@@ -334,7 +334,9 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
    går att svepa. */
 .carousel { position: relative; }
 .carousel-track {
-  display: flex; overflow-x: auto; scroll-snap-type: x mandatory;
+  /* Mellanrum mellan korten, så att de inte ser ihopsatta ut när man
+     bläddrar (2026-12-13). */
+  display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory;
   scrollbar-width: none; -webkit-overflow-scrolling: touch; border-radius: var(--radius-panel);
 }
 .carousel-track::-webkit-scrollbar { display: none; }
@@ -360,7 +362,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 }
 .cta-panel h2 { font-size: clamp(32px, 5vw, 56px); letter-spacing: -0.03em; }
 .cta-panel p { color: rgba(255, 255, 255, 0.86); max-width: 44ch; margin: var(--space-normal) auto var(--space-section); font-size: 18px; }
-.cta-panel .note { font-size: 13px; color: rgba(255, 255, 255, 0.72); margin: var(--space-snug) 0 0; }
+.cta-panel .note { font-size: 13px; color: rgba(255, 255, 255, 0.72); margin: var(--space-snug) auto 0; }
 
 /* Läs mer: frågor och svar. */
 .more details { border-bottom: 1px solid var(--hairline); }
@@ -508,9 +510,39 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 
 /* ---- Sidfot ---------------------------------------------------------- */
 
-.footer { margin-top: var(--space-block); padding-top: var(--space-wide); border-top: 1px solid var(--hairline); font-size: 13px; color: var(--ink-soft); text-align: center; }
-.footer p { margin: 0 0 var(--space-tight); }
-.footer nav a { margin: 0 var(--space-tight); }
+/* Sidfoten städad (2026-12-13): länkgrupperna står som spalter med en
+   liten rubrik, och sist en rad med Start, integritet och support till
+   vänster och språken till höger. Bara stil: sidfoten skrivs av flera
+   byggskript, och alla har samma byggstenar (nav.footer-links med en
+   span först, och en nav utan klass sist). */
+.footer {
+  margin-top: var(--space-block); padding: 56px 0 var(--space-section); border-top: 1px solid var(--hairline);
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-section); row-gap: 40px;
+  font-size: 14px; color: var(--ink-soft); text-align: left;
+}
+.footer p { margin: 0 0 var(--space-tight); grid-column: 1 / -1; }
+.footer .footer-links { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin: 0; line-height: 1.35; }
+.footer .footer-links span {
+  margin: 0 0 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft);
+}
+.footer .footer-links span::after { content: none; }
+.footer .footer-links a { margin: 0; color: var(--ink); opacity: 0.82; text-decoration: none; }
+.footer .footer-links a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
+.footer > nav:not(.footer-links) {
+  grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px;
+  padding-top: var(--space-wide); border-top: 1px solid var(--hairline); font-size: 13px;
+}
+.footer > .footer-links ~ nav:not(.footer-links) { margin-top: 8px; }
+.footer > nav:first-child:not(.footer-links) { border-top: 0; padding-top: 0; }
+.footer > nav:not(.footer-links) a { margin: 0; color: var(--ink-soft); text-decoration: none; }
+.footer > nav:not(.footer-links) a:hover { color: var(--ink); }
+/* Språken samlas till höger, efter en tunn skiljelinje. */
+.footer > nav:not(.footer-links) a:not([hreflang]) + a[hreflang] { margin-left: auto; }
+@media (max-width: 760px) {
+  .footer { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-section); padding-top: 40px; }
+  .footer > nav:not(.footer-links) a:not([hreflang]) + a[hreflang] { margin-left: 0; }
+  .footer > nav:not(.footer-links) a[hreflang] { font-size: 13px; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
@@ -563,9 +595,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .compare thead th:first-child { width: 30%; }
 .compare td.ours { font-weight: 600; }
 @media (max-width: 560px) { .compare { font-size: 15px; } .compare th, .compare td { padding: var(--space-tight) var(--space-hair); } }
-.footer .footer-links { margin: 0 0 var(--space-snug); line-height: 2; }
-.footer .footer-links span { margin-right: var(--space-hair); }
-.footer .footer-links a { margin: 0 var(--space-hair); white-space: nowrap; }
+
 
 /* Jämförelsesidan (jamfor.html), klassen .services (.matrix är uppgiftens rutnät): alla tjänster i en matris, vår kolumn först
    och tonad. Bred tabell i en rullbar ruta; radrubriken står still. */
@@ -902,7 +932,10 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   .page.has-phone { max-width: 1280px; display: grid; grid-template-columns: minmax(0, 1fr) 392px; column-gap: 40px; }
   .page.has-phone > .nav { grid-column: 1 / -1; width: 100%; max-width: none; }
   .page.has-phone > main { grid-column: 1; grid-row: 2; min-width: 0; }
-  .page.has-phone > .dock { display: flex; justify-content: center; grid-column: 2; grid-row: 2; align-self: start; position: sticky; top: 92px; margin-top: var(--space-wide); }
+  /* Hyllan sträcker sig lika långt som innehållet och telefonen klistrar
+     inne i den, så att den stannar ovanför sidfoten. */
+  .page.has-phone > .dock { display: flex; justify-content: center; align-items: flex-start; grid-column: 2; grid-row: 2; align-self: stretch; margin-top: var(--space-wide); }
+  .page.has-phone > .dock > .iphone { position: sticky; top: 92px; }
   .page.has-phone > .footer { grid-column: 1 / -1; }
   .has-phone .iphone-slot { display: none; }
   .has-phone .hero {
@@ -914,11 +947,15 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   /* Pilen mot telefonen, lutad, nere till höger i hjälten. */
   .has-phone .hero { position: relative; }
   .phone-hint {
-    display: flex; position: absolute; right: 30px; bottom: 40px; margin: 0; align-items: flex-start; gap: 6px;
-    color: var(--launch-top); font-size: 19px; font-weight: 700; letter-spacing: -0.01em;
-    transform: rotate(-6deg); transform-origin: right bottom; pointer-events: none;
+    /* Handskrivet och diskret (Petters önskemål 2026-12-13). Systemens
+       egna handstilar, inget typsnitt hämtas. */
+    display: flex; position: absolute; right: 36px; bottom: 44px; margin: 0; align-items: flex-end; gap: 2px;
+    color: var(--launch-top); opacity: 0.85; pointer-events: none;
+    font-family: "Bradley Hand", "Segoe Print", "Comic Neue", "Marker Felt", cursive;
+    font-size: 21px; font-weight: 600; letter-spacing: 0.01em;
+    transform: rotate(-4deg); transform-origin: right bottom;
   }
-  .phone-hint span { padding-top: 26px; }
-  .phone-hint-arrow { width: 84px; height: 50px; transform: rotate(-30deg) translateY(-6px); }
+  .phone-hint span { padding-bottom: 2px; }
+  .phone-hint-arrow { width: 60px; height: 37px; margin-bottom: 12px; transform: rotate(-8deg); }
 }
 @media (prefers-reduced-motion: reduce) { .iphone .menu { animation: none; } }
