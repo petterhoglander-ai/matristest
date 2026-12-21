@@ -913,6 +913,14 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .iphone .news { display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 12px; text-align: left; cursor: pointer; }
 .iphone .news > span:nth-child(2) { display: flex; flex-direction: column; gap: 2px; }
 .iphone .result-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+/* Efter testet: bara resultatet och App Store, mitt på skärmen (2026-12-21). */
+.iphone .result.clean > .body { display: flex; }
+.iphone .clean-end { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 12px 64px; }
+.iphone .clean-end .steps { margin: 0 auto 28px; }
+.iphone .clean-end .soft { margin: 0; font-size: 15px; }
+.iphone .clean-end .score { font-size: 64px; margin: 2px 0 0; }
+.iphone .clean-end .continue { margin: 44px 0 14px; font-size: 17px; font-weight: 600; color: var(--ink-soft); }
+.iphone .store-big { min-width: 230px; font-size: 19px; }
 
 /* Det låsta: genomgången, reglerna och köpväggen (2026-12-13). */
 .iphone .locked-review p { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--ink-soft); margin: 0 0 12px; }

@@ -443,6 +443,17 @@
     var total = s.puzzles.length, test = s.mode === "test";
     var head = '<div class="topbar session-top"><button type="button" class="glass circle" data-act="home" aria-label="' + esc(t("result.home")) + '">' +
       icon("close") + "</button><span class=\"grow\"></span></div>";
+    // Efter testet (Petters önskemål 2026-12-21): bara resultatet och
+    // vägen vidare, "Fortsätt träna på" och App Store. Träningen behåller
+    // sin sammanfattning.
+    if (test) {
+      return '<div class="scr result clean">' + head + '<div class="body"><div class="clean-end">' + steps(s) +
+        '<p class="soft">' + esc(web("resultLabel")) + '</p><p class="score">' +
+        esc(t("puzzle.score", { correct: score, total: total })) + "</p>" +
+        '<p class="continue">' + esc(web("continueOn")) + "</p>" +
+        '<a class="pbtn primary store-big" href="' + esc(appUrl) + '">' + R.appleLogo + "App Store</a>" +
+        "</div></div></div>";
+    }
     var body = steps(s) +
       '<div class="result-top"><p class="soft">' + esc(test ? web("resultLabel") : t("start.train")) + '</p><p class="score">' +
       esc(t("puzzle.score", { correct: score, total: total })) + "</p>" +
