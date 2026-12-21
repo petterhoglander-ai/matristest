@@ -746,7 +746,7 @@
       scale = (width - 2 * BEZEL) / W;
       // Hela telefonen ska rymmas under menyn, så att den kan stå still
       // mitt på skärmen (stoppet, 2026-12-21).
-      var room = viewHeight() - NAV - 2 * GAP;
+      var room = viewHeight() - NAV - 2 * GAP - HINT_ROOM;
       scale = Math.min(scale, (room - 2 * BEZEL) / H);
     }
     root.style.setProperty("--s", scale.toFixed(4));
@@ -763,7 +763,7 @@
   // plats), sidan snäpper dit (scroll-snap, proximity), och när den
   // släpper krymper och tonas den bort i takt med rullningen. Åt andra
   // hållet växer den fram igen. Bara rullningen styr; inga tider.
-  var NAV = 76, GAP = 12, HOLD = 0.5;
+  var NAV = 76, GAP = 12, HOLD = 0.5, HINT_ROOM = 40;
   var probe = null, stableHeight = 0, lastWidth = 0, pinTop = 0, phoneHeight = 0, pinned = false, ticking = false;
 
   // Skärmhöjden utan Safaris fält (svh). Läses om bara när bredden ändras:
@@ -802,12 +802,26 @@
     }
     var vh = viewHeight();
     phoneHeight = height;
-    pinTop = Math.round(NAV + Math.max(GAP, (vh - NAV - height) / 2));
+    pinTop = Math.round(NAV + Math.max(GAP, (vh - NAV - height - HINT_ROOM) / 2));
+    if (!hint) {
+      // "Testa appen" under telefonen (Petters önskemål 2026-12-21): tonas
+      // fram första gången telefonen stannar och bort efter några sekunder,
+      // eller direkt när man trycker i telefonen. En gång per sidvisning.
+      hint = document.createElement("p");
+      hint.className = "pin-hint";
+      hint.setAttribute("aria-hidden", "true");
+      hint.textContent = web("tryApp");
+      root.appendChild(hint);
+      root.addEventListener("pointerdown", hideHint);
+    }
     slot.style.setProperty("--pin-top", pinTop + "px");
     var pad = parseFloat(getComputedStyle(slot).paddingBottom) || 0;
     slot.style.height = Math.round(height + vh * HOLD + pad) + "px";
     effect();
   }
+
+  var hint = null, hintShown = false;
+  function hideHint() { if (hint) hint.classList.remove("show"); }
 
   function effect() {
     ticking = false;
@@ -815,11 +829,16 @@
     // Sidan snäpper till telefonen först när man börjat rulla, så att
     // hjältens rubrik syns när sidan öppnas.
     if (window.scrollY > 10) document.documentElement.classList.add("phone-snap");
-    if (calm) return;
     var r = root.getBoundingClientRect();
     // Var telefonen hade stått utan skalan (skalan utgår från mitten).
     var top = r.top - (phoneHeight - r.height) / 2;
     var t = Math.min(1, Math.max(0, (pinTop - top) / (phoneHeight * 0.75)));
+    if (hint && !hintShown && Math.abs(top - pinTop) < 6) {
+      hintShown = true;
+      hint.classList.add("show");
+      setTimeout(hideHint, 3500);
+    }
+    if (calm) return;
     root.style.transform = t ? "scale(" + (1 - 0.2 * t).toFixed(3) + ")" : "";
     root.style.opacity = t ? (1 - 0.85 * t).toFixed(3) : "";
   }

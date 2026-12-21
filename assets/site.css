@@ -973,6 +973,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .dock { display: none; }
 .phone-hint { display: none; }
 @media (max-width: 720px) { .iphone-slot { margin-top: 32px; padding-bottom: 28px; } }
+.pin-hint { display: none; }
+.iphone-slot.pin .pin-hint { display: block; }
 /* Stoppet i mobilen (Petters önskemål 2026-12-21): telefonen klistrar
    mitt på skärmen medan man rullar en halv skärmhöjd, sidan stannar där
    (snap), och när den släpper krymper och tonas den bort. Tillbaka åt
@@ -981,9 +983,19 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   .iphone-slot.pin { display: block; }
   .iphone-slot.pin > .iphone { position: sticky; top: var(--pin-top, 88px); transform-origin: 50% 50%; will-change: transform, opacity; }
   html.phone-snap { scroll-snap-type: y proximity; }
+  .iphone-slot.pin .pin-hint {
+    position: absolute; left: 50%; top: calc(100% + 12px); margin: 0; white-space: nowrap;
+    padding: 6px 14px; border-radius: 999px; font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
+    color: #FFFFFF; background: rgba(15, 20, 27, 0.72); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    opacity: 0; transform: translate(-50%, 6px); pointer-events: none;
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .iphone-slot.pin .pin-hint.show { opacity: 1; transform: translate(-50%, 0); }
   /* Snäppet sitter på en liten markör överst i platsen, inte på hela
      platsen: en snäppyta högre än skärmen låser rullningen i Safari. */
-  .pin-mark { height: 1px; margin-bottom: -1px; scroll-snap-align: start; scroll-margin-top: var(--pin-top, 88px); }
+  /* html har scroll-padding-top 88px för ankarna, och den räknas in i
+     snäppet: marginalen är telefonens plats minus den. */
+  .pin-mark { height: 1px; margin-bottom: -1px; scroll-snap-align: start; scroll-margin-top: calc(var(--pin-top, 88px) - 88px); }
 }
 @media (min-width: 1100px) {
   .page.has-phone { max-width: 1280px; display: grid; grid-template-columns: minmax(0, 1fr) 392px; column-gap: 40px; }
