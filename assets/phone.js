@@ -175,8 +175,15 @@
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     lock: '<rect x="5" y="10.5" width="14" height="10" rx="2.5" class="fillish"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/>',
     star: '<path d="M12 2.8l2.8 5.7 6.3.9-4.55 4.45 1.07 6.25L12 17.15 6.38 20.1l1.07-6.25L2.9 9.4l6.3-.9z" class="fillish"/>',
-    bolt: '<path d="M13 2L5 13.5h6L10 22l8-11.5h-6z" class="fillish"/>'
+    bolt: '<path d="M13 2L5 13.5h6L10 22l8-11.5h-6z" class="fillish"/>',
+    // Köpväggens rader, som appens SF-symboler (2.7).
+    trend: '<path d="M3 4v16h18"/><path d="M6.5 15.5l4-4.5 3 2.5 6-6.5"/><path d="M15 7h4.5v4.5"/>',
+    bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2v.5h5V16c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',
+    infinity: '<path d="M12 12c-2-2.6-3.6-4-5.5-4a4 4 0 0 0 0 8c1.9 0 3.5-1.4 5.5-4zm0 0c2 2.6 3.6 4 5.5 4a4 4 0 0 0 0-8c-1.9 0-3.5 1.4-5.5 4z"/>',
+    sparkles: '<path d="M10 3.5l1.6 4.4 4.4 1.6-4.4 1.6L10 15.5l-1.6-4.4L4 9.5l4.4-1.6z" class="fillish"/><path d="M17.5 13.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z" class="fillish"/>',
+    seal: '<path d="M12 2.8l2.2 1.6 2.7-.1.8 2.6 2.2 1.6-.9 2.5.9 2.5-2.2 1.6-.8 2.6-2.7-.1L12 21.2l-2.2-1.6-2.7.1-.8-2.6L4.1 15.5l.9-2.5-.9-2.5 2.2-1.6.8-2.6 2.7.1z" class="fillish"/><path d="M8.6 12.2l2.3 2.3 4.5-4.6"/>'
   };
+  var BENEFITS = ["trend", "bulb", "infinity", "sparkles", "seal"];
   function icon(name, cls) {
     return '<svg class="ic ' + (cls || "") + '" viewBox="0 0 24 24" aria-hidden="true">' + ICON[name] + "</svg>";
   }
@@ -223,9 +230,9 @@
   function startScreen() {
     var s = stage();
     var top = '<div class="topbar">' +
-      (state.answered > 0 ? '<button type="button" class="glass pill status" data-act="medals">' + stageDot(s) +
+      (state.answered > 0 ? '<button type="button" class="pill badge status" data-act="medals">' + stageDot(s) +
         "<span>" + esc(t("readiness.stage." + s)) + "</span></button>" : "") +
-      '<button type="button" class="glass pill upgrade" data-act="upgrade">' + icon("star", "gold") + "<span>" + esc(t("start.upgrade")) + "</span></button>" +
+      '<button type="button" class="pill badge upgrade" data-act="upgrade">' + icon("star", "gold") + "<span>" + esc(t("start.upgrade")) + "</span></button>" +
       '<span class="grow"></span><button type="button" class="glass circle" data-act="menu" aria-label="' + esc(t("menu.title")) +
       '" aria-haspopup="menu">' + icon("more") + "</button></div>";
     return '<div class="scr start">' + top +
@@ -235,8 +242,9 @@
       // bara knappen till appen kvar.
       '<div class="start-actions">' + (state.testUsed && state.trained >= FREE
         ? appButton(web("getApp")).replace('class="pbtn primary"', 'class="pbtn primary start-btn"')
-        : '<button type="button" class="pbtn primary start-btn" data-act="test">' + esc(t("start.test")) + "</button>" +
-          '<button type="button" class="pbtn secondary start-btn" data-act="train">' + esc(t("start.train")) + "</button>") +
+        // Som i 2.7: Träna med facit överst och fylld, Gör testet under.
+        : '<button type="button" class="pbtn primary start-btn" data-act="train">' + esc(t("start.train")) + "</button>" +
+          '<button type="button" class="pbtn secondary start-btn" data-act="test">' + esc(t("start.test")) + "</button>") +
       "</div></div>";
   }
 
@@ -626,11 +634,16 @@
     wrap.className = "paywall-wrap";
     wrap.innerHTML = '<div class="veil" data-act="paywall-close"></div><div class="sheet" role="dialog" aria-modal="true" aria-label="' + esc(title) + '">' +
       '<button type="button" class="glass circle sheet-close" data-act="paywall-close" aria-label="' + esc(t("result.home")) + '">' + icon("close") + "</button>" +
-      '<img class="sheet-icon" src="/icon-192.png" width="96" height="96" alt="">' +
+      // Som appens köpvägg i 2.7: kransen med betyget, rubrik och
+      // ingress, vad köpet ger, och engångsköpet ovanför knappen.
+      '<div class="sheet-scroll"><div class="laurel"><span class="laurel-stars">' + [0, 1, 2, 3, 4].map(function () { return icon("star"); }).join("") +
+      "</span><span>" + esc(t("paywall.rating")) + "</span></div>" +
       "<h2>" + esc(title) + "</h2><p>" + esc(body) + "</p>" +
-      '<span class="grow"></span>' +
-      '<a class="pbtn primary store" href="' + esc(appUrl) + '">' + R.appleLogo + esc(web("getApp")) + "</a>" +
-      '<p class="soft small">' + esc(t("paywall.oneTime.title")) + "</p></div>";
+      '<ul class="benefits">' + BENEFITS.map(function (b, i) {
+        return "<li>" + icon(b) + "<span>" + esc(t("paywall.benefit." + (i + 1))) + "</span></li>";
+      }).join("") + "</ul></div>" +
+      '<div class="sheet-foot"><p class="one-time">' + icon("seal") + esc(t("paywall.oneTime.title")) + "</p>" +
+      '<a class="pbtn primary store" href="' + esc(appUrl) + '">' + R.appleLogo + esc(web("getApp")) + "</a></div></div>";
     screen.appendChild(wrap);
     var link = wrap.querySelector(".store");
     if (link) link.focus({ preventScroll: true });
