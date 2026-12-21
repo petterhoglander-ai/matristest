@@ -733,11 +733,89 @@
     } else {
       var width = Math.min(slot.clientWidth || 340, 340);
       scale = (width - 2 * BEZEL) / W;
+      // Hela telefonen ska rymmas under menyn, så att den kan stå still
+      // mitt på skärmen (stoppet, 2026-12-21).
+      var room = viewHeight() - NAV - 2 * GAP;
+      scale = Math.min(scale, (room - 2 * BEZEL) / H);
     }
     root.style.setProperty("--s", scale.toFixed(4));
     root.style.width = Math.round((W + 2 * BEZEL) * scale) + "px";
     root.style.height = Math.round((H + 2 * BEZEL) * scale) + "px";
+    pin(inDock, Math.round((H + 2 * BEZEL) * scale));
   }
+
+  /* ---- Stoppet på mobilen --------------------------------------------- */
+
+  // Petters önskemål 2026-12-21: i mobilen ska man stanna vid telefonen
+  // och förstå att den går att använda. Telefonen klistrar mitt på
+  // skärmen medan man rullar en halv skärmhöjd (CSS sticky i en högre
+  // plats), sidan snäpper dit (scroll-snap, proximity), och när den
+  // släpper krymper och tonas den bort i takt med rullningen. Åt andra
+  // hållet växer den fram igen. Bara rullningen styr; inga tider.
+  var NAV = 76, GAP = 12, HOLD = 0.5;
+  var probe = null, stableHeight = 0, lastWidth = 0, pinTop = 0, phoneHeight = 0, pinned = false, ticking = false;
+
+  // Skärmhöjden utan Safaris fält (svh). Läses om bara när bredden ändras:
+  // Safari ändrar höjden när fälten fälls ihop, och då skulle allt hoppa.
+  function viewHeight() {
+    if (!stableHeight || window.innerWidth !== lastWidth) {
+      if (!probe) {
+        probe = document.createElement("div");
+        probe.style.cssText = "position:fixed;top:0;left:0;width:0;height:100vh;height:100svh;visibility:hidden;pointer-events:none";
+        document.body.appendChild(probe);
+      }
+      stableHeight = probe.offsetHeight || window.innerHeight;
+      lastWidth = window.innerWidth;
+    }
+    return stableHeight;
+  }
+
+  function pin(inDock, height) {
+    pinned = !inDock && !!slot;
+    if (!slot) return;
+    slot.classList.toggle("pin", pinned);
+    var mark = slot.querySelector(".pin-mark");
+    if (pinned && !mark) {
+      mark = document.createElement("div");
+      mark.className = "pin-mark";
+      mark.setAttribute("aria-hidden", "true");
+      slot.insertBefore(mark, slot.firstChild);
+    } else if (!pinned && mark) {
+      mark.remove();
+    }
+    if (!pinned) {
+      slot.style.height = "";
+      root.style.transform = root.style.opacity = "";
+      document.documentElement.classList.remove("phone-snap");
+      return;
+    }
+    var vh = viewHeight();
+    phoneHeight = height;
+    pinTop = Math.round(NAV + Math.max(GAP, (vh - NAV - height) / 2));
+    slot.style.setProperty("--pin-top", pinTop + "px");
+    var pad = parseFloat(getComputedStyle(slot).paddingBottom) || 0;
+    slot.style.height = Math.round(height + vh * HOLD + pad) + "px";
+    effect();
+  }
+
+  function effect() {
+    ticking = false;
+    if (!pinned) return;
+    // Sidan snäpper till telefonen först när man börjat rulla, så att
+    // hjältens rubrik syns när sidan öppnas.
+    if (window.scrollY > 10) document.documentElement.classList.add("phone-snap");
+    if (calm) return;
+    var r = root.getBoundingClientRect();
+    // Var telefonen hade stått utan skalan (skalan utgår från mitten).
+    var top = r.top - (phoneHeight - r.height) / 2;
+    var t = Math.min(1, Math.max(0, (pinTop - top) / (phoneHeight * 0.75)));
+    root.style.transform = t ? "scale(" + (1 - 0.2 * t).toFixed(3) + ")" : "";
+    root.style.opacity = t ? (1 - 0.85 * t).toFixed(3) : "";
+  }
+
+  window.addEventListener("scroll", function () {
+    if (pinned && !ticking) { ticking = true; requestAnimationFrame(effect); }
+  }, { passive: true });
 
   /* ---- Rullningen på mobilen ------------------------------------------ */
 

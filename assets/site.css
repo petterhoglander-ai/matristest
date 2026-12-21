@@ -176,7 +176,10 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   margin-top: var(--space-wide);
   padding: 72px var(--space-wide) 0;
   border-radius: var(--radius-panel);
+  /* clip, inte hidden: hidden gör hjälten till en rullningsbehållare, och
+     då klistrar inte telefonen i mobilen (2026-12-21). */
   overflow: hidden;
+  overflow: clip;
   text-align: center;
   color: #FFFFFF;
   background: linear-gradient(180deg, var(--launch-top) 0%, var(--launch-mid) 62%, var(--launch-bottom) 100%);
@@ -937,6 +940,18 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .dock { display: none; }
 .phone-hint { display: none; }
 @media (max-width: 720px) { .iphone-slot { margin-top: 32px; padding-bottom: 28px; } }
+/* Stoppet i mobilen (Petters önskemål 2026-12-21): telefonen klistrar
+   mitt på skärmen medan man rullar en halv skärmhöjd, sidan stannar där
+   (snap), och när den släpper krymper och tonas den bort. Tillbaka åt
+   andra hållet växer den fram igen. Höjder och skala sätter phone.js. */
+@media (max-width: 1099px) {
+  .iphone-slot.pin { display: block; }
+  .iphone-slot.pin > .iphone { position: sticky; top: var(--pin-top, 88px); transform-origin: 50% 50%; will-change: transform, opacity; }
+  html.phone-snap { scroll-snap-type: y proximity; }
+  /* Snäppet sitter på en liten markör överst i platsen, inte på hela
+     platsen: en snäppyta högre än skärmen låser rullningen i Safari. */
+  .pin-mark { height: 1px; margin-bottom: -1px; scroll-snap-align: start; scroll-margin-top: var(--pin-top, 88px); }
+}
 @media (min-width: 1100px) {
   .page.has-phone { max-width: 1280px; display: grid; grid-template-columns: minmax(0, 1fr) 392px; column-gap: 40px; }
   .page.has-phone > .nav { grid-column: 1 / -1; width: 100%; max-width: none; }
