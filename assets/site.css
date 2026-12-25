@@ -1143,3 +1143,109 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
   .phone-hint-arrow { width: 60px; height: 37px; margin-bottom: 12px; transform: rotate(-8deg); }
 }
 @media (prefers-reduced-motion: reduce) { .iphone .menu { animation: none; } }
+
+/* ---- Detta får du (2026-12-25 kväll) --------------------------------
+   Samma träning på dator, iPad, iPhone och iPhone Duo. Enheterna står på
+   en scen som skalar med bredden (container-enheter), så att de håller
+   samma uppställning från mobil till dator. Bilderna görs av
+   build/enheter.py; ramarna ritas här. */
+.devices {
+  position: relative; container-type: inline-size;
+  width: 100%; max-width: 1040px; margin: var(--space-wide) auto 0;
+  aspect-ratio: 100 / 66;
+}
+.devices::before {
+  /* Ett svagt ljus bakom enheterna, i startbildens blå. */
+  content: ""; position: absolute; inset: 6% 4% 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(60% 55% at 50% 45%, color-mix(in srgb, var(--launch-top) 26%, transparent), transparent 70%);
+  filter: blur(2cqw);
+}
+.devices .dev { position: absolute; z-index: 1; }
+.devices img { display: block; width: 100%; height: auto; }
+.dev .bezel, .dev .browser {
+  position: relative; overflow: hidden;
+  background: #0B0F16;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.06) inset,
+    0 0.15cqw 0.4cqw rgba(8, 14, 32, 0.18),
+    0 1.6cqw 4cqw -0.6cqw rgba(8, 14, 32, 0.34),
+    0 4cqw 9cqw -2cqw rgba(8, 14, 32, 0.28);
+}
+.dev .bezel::after, .dev .browser::after {
+  /* Ett tunt ljus i kanten, som metall. */
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  box-shadow: 0 0 0 0.12cqw rgba(255, 255, 255, 0.10) inset;
+}
+.dev-desktop { left: 14%; top: 0; width: 72%; }
+.dev .browser { border-radius: 1.3cqw; padding: 0; }
+.browser-bar {
+  display: flex; align-items: center; gap: 0.55cqw; height: 2.7cqw; padding: 0 1.1cqw;
+  background: #161B24; border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.browser-bar i { width: 0.8cqw; height: 0.8cqw; border-radius: 50%; background: rgba(255, 255, 255, 0.16); }
+.browser-bar span {
+  margin: 0 auto; padding: 0.25cqw 2.2cqw; border-radius: 0.6cqw; transform: translateX(-1.4cqw);
+  background: rgba(255, 255, 255, 0.06); color: rgba(255, 255, 255, 0.55);
+  font-size: clamp(5px, 1cqw, 12px); font-weight: 500; letter-spacing: 0.01em;
+}
+.dev-ipad { left: 0; bottom: 1%; width: 29%; z-index: 2; }
+.dev-ipad .bezel { padding: 1.05cqw; border-radius: 2.6cqw; }
+.dev-ipad img { border-radius: 1.6cqw; }
+.dev-duo { right: 0; bottom: 3%; width: 29%; z-index: 2; }
+.dev-duo .bezel { padding: 0.9cqw; border-radius: 3.2cqw; }
+.dev-duo .bezel::before {
+  /* Gångjärnet mitt i den uppfällda Duon. */
+  content: ""; position: absolute; top: 0.9cqw; bottom: 0.9cqw; left: 50%; width: 1px; z-index: 1;
+  background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.10) 12%, rgba(0, 0, 0, 0.10) 88%, transparent);
+}
+.dev-duo img { border-radius: 2.4cqw; }
+.dev-phone { left: 56%; bottom: -3%; width: 14%; z-index: 3; }
+.dev-phone .bezel { padding: 0.6cqw; border-radius: 2.6cqw; }
+.dev-phone img { border-radius: 2.05cqw; }
+.device-names {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 0 var(--space-normal);
+  list-style: none; padding: 0; margin: var(--space-section) 0 0;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft);
+}
+.device-names li { margin: 0; }
+.device-names li + li::before { content: "·"; margin-right: var(--space-normal); opacity: 0.6; }
+.devices-account {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  margin: var(--space-normal) auto 0; font-size: clamp(19px, 2.2vw, 24px); font-weight: 650; letter-spacing: -0.015em; color: var(--ink); text-align: center;
+}
+.devices-account svg { width: 26px; height: 26px; flex: 0 0 auto; padding: 4px; border-radius: 50%; background: var(--correct); color: #fff; box-sizing: border-box; }
+@media (max-width: 560px) { .device-names { gap: 0 10px; } .device-names li + li::before { margin-right: 10px; } }
+
+/* ---- QR-kortet och Inloggad som (2026-12-25 kväll) --------------------
+   Samma delar i webbappen (WebApp/assets/app.js); håll dem lika. */
+.qr-card {
+  position: absolute; top: calc(100% + var(--space-tight)); right: 0; z-index: 21;
+  width: 264px; box-sizing: border-box; padding: 20px 20px 16px; text-align: center;
+  border-radius: 24px; border: 1px solid var(--hairline); background: var(--card);
+  box-shadow: var(--shadow-deep);
+  transform-origin: top right; animation: qr-in 0.18s ease-out both;
+}
+.qr-card[hidden] { display: none; }
+.qr-card::before {
+  /* En liten pil upp mot knappen. */
+  content: ""; position: absolute; top: -7px; right: var(--arrow, 48px); width: 12px; height: 12px; transform: rotate(45deg);
+  background: var(--card); border-left: 1px solid var(--hairline); border-top: 1px solid var(--hairline);
+}
+.qr-frame {
+  width: 184px; height: 184px; margin: 0 auto 14px; padding: 8px; box-sizing: border-box;
+  border-radius: 18px; background: #fff; box-shadow: 0 0 0 1px rgba(15, 20, 27, 0.08), 0 8px 24px -10px rgba(15, 20, 27, 0.25);
+}
+.qr-frame img, .qr-frame svg { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+.qr-title { margin: 0; font-size: 16px; font-weight: 650; letter-spacing: -0.01em; color: var(--ink); }
+.qr-body { margin: 4px 0 12px; font-size: 14px; line-height: 1.4; color: var(--ink-soft); }
+.qr-link { display: inline-block; font-size: 14px; font-weight: 600; color: var(--accent); }
+@keyframes qr-in { from { opacity: 0; transform: translateY(-4px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .qr-card { animation: none; } }
+
+.menu-who {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 10px;
+  margin: 0 0 var(--space-tight); padding: 12px 12px 14px; border-bottom: 1px solid var(--hairline);
+}
+.menu-who span:first-child { grid-column: 1; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+.menu-who strong { grid-column: 1; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 240px; }
+.menu-who .premium-badge { grid-column: 2; grid-row: 1 / 3; }

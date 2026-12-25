@@ -35,7 +35,7 @@
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="image" href="/assets/img/sv_puzzle.webp" fetchpriority="high">
-<link rel="stylesheet" href="/assets/site.css?v=38">
+<link rel="stylesheet" href="/assets/site.css?v=40">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,10 +66,10 @@
   ]
 }
 </script>
-<script src="/assets/lang.js?v=8" defer></script>
+<script src="/assets/lang.js?v=10" defer></script>
 </head>
 <body>
-<div class="page">
+<div class="page has-phone">
 
 <nav class="nav" aria-label="Huvudmeny">
   <a class="wordmark" href="/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Matristräning</span></a>
@@ -87,6 +87,12 @@
       <a class="button light" href="https://app.matristest.se/?lang=sv">Träna nu</a>
       <div class="more-actions"><a class="button ghost" href="/android/"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.5.8-.5 1.4v16c0 .6.2 1.1.5 1.4l.1.1 9-9v-.2l-9-9-.1.1zm12.1 12.1-3-3v-.2l3-3 .1.1 3.6 2c1 .6 1 1.5 0 2.1l-3.6 2-.1.1zm-.1.1L13.1 12 4.2 20.9c.3.4.9.4 1.5.1l10.5-6.2zm0-5.6L5.7 3c-.6-.4-1.2-.3-1.5.1L13.1 12l3.1-2.8z"/></svg>Bli testare på Android</a></div>
     </div>
+    <!-- telefon -->
+    <p class="phone-hint" aria-hidden="true"><span>Testa appen till höger</span><svg class="phone-hint-arrow" viewBox="0 0 90 56" aria-hidden="true"><path d="M4 40 C 14 30, 26 21, 41 18.5 S 66 19, 80 27.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M68.5 18.5 C 72 21.5, 76.5 25, 81 27.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M81 27.8 C 76.5 29.5, 72 32, 68.8 35.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></p>
+    <div class="iphone-slot"><div class="iphone" id="prova" data-phone="/assets/phone/sv.json" data-phone-app="https://apps.apple.com/se/app/id6814397251?pt=126693486&amp;ct=sv-start-phone&amp;mt=8">
+      <div class="iphone-device"><div class="iphone-screen"><picture><source srcset="/assets/img/sv_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_puzzle.webp" width="600" height="1304" alt="" fetchpriority="high"></picture></div></div>
+    </div></div>
+    <!-- /telefon -->
   </header>
 
   <section class="block" id="niva">
@@ -159,33 +165,20 @@
   </section>
 
   <section class="block" id="appen">
+    <!-- enheter: bilderna görs av build/enheter.py -->
     <div class="block-head">
-      <h2>Så ser appen ut.</h2>
-      <p>Lugnt, nästan monokromt. Uppgiften är det enda som tar uppmärksamhet.</p>
+      <h2>Detta får du.</h2>
+      <p>Träna på datorn, på iPad eller i telefonen, också på iPhone Duo. Samma uppgifter och samma facit, var du än tränar.</p>
     </div>
-    <!-- telefon -->
-    <div class="iphone-slot"><div class="iphone" id="prova" data-phone="/assets/phone/sv.json" data-phone-app="https://apps.apple.com/se/app/id6814397251?pt=126693486&amp;ct=sv-start-phone&amp;mt=8">
-      <div class="iphone-device"><div class="iphone-screen"><picture><source srcset="/assets/img/sv_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_puzzle.webp" width="600" height="1304" alt="" fetchpriority="high"></picture></div></div>
-    </div></div>
-    <!-- /telefon -->
-    <div class="shots">
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/sv_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_puzzle.webp" width="600" height="1304" alt="Uppgiftsskärmen: en matris med tre gånger tre figurer, en ruta saknas, sex alternativ under." loading="lazy"></picture></div>
-        <figcaption><strong>Hitta regeln.</strong>Välj figuren som passar.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/sv_answer_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_answer.webp" width="600" height="1304" alt="Facit efter ett fel svar: rätt alternativ markerat och varje regel förklarad i text." loading="lazy"></picture></div>
-        <figcaption><strong>Facit direkt.</strong>Varje regel förklarad.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/sv_example_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_example.webp" width="600" height="1304" alt="Ett löst exempel på regeln fördelning av tre." loading="lazy"></picture></div>
-        <figcaption><strong>Ett exempel per regel.</strong>Se den du missade.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/sv_stats_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_stats.webp" width="600" height="1304" alt="Statistikskärmen: nivån över tid och andel fel per regeltyp." loading="lazy"></picture></div>
-        <figcaption><strong>Följ nivån.</strong>Se vad du ska träna på.</figcaption>
-      </figure>
-    </div>
+    <figure class="devices" role="img" aria-label="Matristräning på dator, iPad, iPhone och iPhone Duo">
+      <div class="dev dev-desktop"><div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.matristest.se</span></div><picture><source srcset="/assets/img/enheter/sv-desktop-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/enheter/sv-desktop.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async"></picture></div></div>
+      <div class="dev dev-ipad"><div class="bezel"><img src="/assets/img/enheter/sv-ipad.webp" width="900" height="1201" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="dev dev-duo"><div class="bezel"><img src="/assets/img/enheter/sv-duo.webp" width="760" height="1081" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="dev dev-phone"><div class="bezel"><picture><source srcset="/assets/img/sv_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/sv_puzzle.webp" width="600" height="1304" alt="" loading="lazy" decoding="async"></picture></div></div>
+    </figure>
+    <ul class="device-names" aria-hidden="true"><li>Dator</li><li>iPad</li><li>iPhone</li><li>iPhone Duo</li></ul>
+    <p class="devices-account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ett konto ger dig tillgång till alla.</span></p>
+    <!-- /enheter -->
   </section>
 
   <section class="block" id="alva-labs">
@@ -315,7 +308,7 @@
     </div>
   </section>
 </main>
-
+<!-- hylla --><aside class="dock"></aside><!-- /hylla -->
 
 <footer class="footer">
   <nav class="footer-links" aria-label="Inför testet">

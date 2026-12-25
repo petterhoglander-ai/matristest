@@ -102,18 +102,115 @@
 (function () {
   var TEXT = {
     // Meny, stäng, startsida, logga in, till kontot, börja träna,
-    // uppgradera till premium, premium, uppgradera kort (smala skärmar).
-    sv: ["Meny", "Stäng menyn", "Startsida", "Logga in", "Gå till kontot", "Börja träna", "Uppgradera till premium", "Premium", "Uppgradera"],
-    en: ["Menu", "Close the menu", "Home", "Log in", "Go to the account", "Start training", "Upgrade to premium", "Premium", "Upgrade"],
-    de: ["Menü", "Menü schließen", "Startseite", "Anmelden", "Zum Konto", "Training starten", "Auf Premium upgraden", "Premium", "Upgraden"],
-    nb: ["Meny", "Lukk menyen", "Forside", "Logg inn", "Gå til kontoen", "Begynn å trene", "Oppgrader til premium", "Premium", "Oppgrader"],
-    da: ["Menu", "Luk menuen", "Forside", "Log ind", "Gå til kontoen", "Begynd at træne", "Opgrader til premium", "Premium", "Opgrader"],
-    nl: ["Menu", "Menu sluiten", "Startpagina", "Inloggen", "Naar je account", "Begin met trainen", "Upgrade naar premium", "Premium", "Upgraden"],
-    fr: ["Menu", "Fermer le menu", "Accueil", "Se connecter", "Aller au compte", "Commencer", "Passer à premium", "Premium", "Premium"],
-    es: ["Menú", "Cerrar el menú", "Inicio", "Iniciar sesión", "Ir a la cuenta", "Empezar a entrenar", "Mejorar a premium", "Premium", "Mejorar"],
-    fi: ["Valikko", "Sulje valikko", "Etusivu", "Kirjaudu", "Siirry tiliin", "Aloita harjoittelu", "Päivitä premiumiin", "Premium", "Päivitä"],
-    pl: ["Menu", "Zamknij menu", "Strona główna", "Zaloguj się", "Przejdź do konta", "Zacznij trenować", "Przejdź na premium", "Premium", "Premium"]
+    // uppgradera till premium, premium, uppgradera kort (smala skärmar),
+    // logga ut.
+    sv: ["Meny", "Stäng menyn", "Startsida", "Logga in", "Gå till kontot", "Börja träna", "Uppgradera till premium", "Premium", "Uppgradera", "Logga ut"],
+    en: ["Menu", "Close the menu", "Home", "Log in", "Go to the account", "Start training", "Upgrade to premium", "Premium", "Upgrade", "Log out"],
+    de: ["Menü", "Menü schließen", "Startseite", "Anmelden", "Zum Konto", "Training starten", "Auf Premium upgraden", "Premium", "Upgraden", "Abmelden"],
+    nb: ["Meny", "Lukk menyen", "Forside", "Logg inn", "Gå til kontoen", "Begynn å trene", "Oppgrader til premium", "Premium", "Oppgrader", "Logg ut"],
+    da: ["Menu", "Luk menuen", "Forside", "Log ind", "Gå til kontoen", "Begynd at træne", "Opgrader til premium", "Premium", "Opgrader", "Log ud"],
+    nl: ["Menu", "Menu sluiten", "Startpagina", "Inloggen", "Naar je account", "Begin met trainen", "Upgrade naar premium", "Premium", "Upgraden", "Uitloggen"],
+    fr: ["Menu", "Fermer le menu", "Accueil", "Se connecter", "Aller au compte", "Commencer", "Passer à premium", "Premium", "Premium", "Se déconnecter"],
+    es: ["Menú", "Cerrar el menú", "Inicio", "Iniciar sesión", "Ir a la cuenta", "Empezar a entrenar", "Mejorar a premium", "Premium", "Mejorar", "Cerrar sesión"],
+    fi: ["Valikko", "Sulje valikko", "Etusivu", "Kirjaudu", "Siirry tiliin", "Aloita harjoittelu", "Päivitä premiumiin", "Premium", "Päivitä", "Kirjaudu ulos"],
+    pl: ["Menu", "Zamknij menu", "Strona główna", "Zaloguj się", "Przejdź do konta", "Zacznij trenować", "Przejdź na premium", "Premium", "Premium", "Wyloguj się"]
   };
+  // QR-kortet för Ladda ner appen och raden Inloggad som (2026-12-25 kväll):
+  // rubrik, text, länk, inloggad som.
+  var MORE = {
+    sv: ["Skanna med kameran", "Appen öppnas i App Store på din iPhone.", "Öppna App Store", "Inloggad som"],
+    en: ["Scan with your camera", "The app opens in the App Store on your iPhone.", "Open the App Store", "Signed in as"],
+    de: ["Mit der Kamera scannen", "Die App öffnet sich im App Store auf deinem iPhone.", "App Store öffnen", "Angemeldet als"],
+    nb: ["Skann med kameraet", "Appen åpnes i App Store på iPhonen din.", "Åpne App Store", "Logget inn som"],
+    da: ["Scan med kameraet", "Appen åbnes i App Store på din iPhone.", "Åbn App Store", "Logget ind som"],
+    nl: ["Scan met je camera", "De app opent in de App Store op je iPhone.", "Open de App Store", "Ingelogd als"],
+    fr: ["Scannez avec l’appareil photo", "L’app s’ouvre dans l’App Store sur votre iPhone.", "Ouvrir l’App Store", "Connecté en tant que"],
+    es: ["Escanea con la cámara", "La app se abre en la App Store de tu iPhone.", "Abrir la App Store", "Sesión iniciada como"],
+    fi: ["Skannaa kameralla", "Sovellus avautuu App Storessa iPhonessasi.", "Avaa App Store", "Kirjautuneena"],
+    pl: ["Zeskanuj aparatem", "Aplikacja otworzy się w App Store na Twoim iPhonie.", "Otwórz App Store", "Zalogowano jako"]
+  };
+
+  /** Ladda ner appen på datorn: ett klick öppnar ett kort med QR-koden,
+   *  så att appen hämtas på telefonen. I mobilen går länken direkt. Samma
+   *  kort finns i webbappen (WebApp/assets/app.js, qrCard). */
+  function qrCard(nav, code) {
+    var get = nav.querySelector(".cta:not(.train)");
+    if (!get) return;
+    var m = MORE[code] || MORE.en;
+    var desk = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 721px)");
+    var card = document.createElement("div");
+    card.className = "qr-card";
+    card.id = "qr-card";
+    card.hidden = true;
+    card.setAttribute("role", "dialog");
+    card.setAttribute("aria-label", m[0]);
+    var img = document.createElement("img");
+    img.src = code === "sv" ? "/assets/img/qr-appstore-se.svg" : "/assets/img/qr-appstore.svg";
+    img.width = 168; img.height = 168; img.alt = "";
+    var frame = document.createElement("div");
+    frame.className = "qr-frame";
+    frame.appendChild(img);
+    var title = document.createElement("p");
+    title.className = "qr-title";
+    title.textContent = m[0];
+    var body = document.createElement("p");
+    body.className = "qr-body";
+    body.textContent = m[1];
+    var open = document.createElement("a");
+    open.className = "qr-link";
+    open.href = get.getAttribute("href");
+    open.textContent = m[2];
+    card.appendChild(frame); card.appendChild(title); card.appendChild(body); card.appendChild(open);
+    nav.appendChild(card);
+    get.setAttribute("aria-controls", card.id);
+    get.setAttribute("aria-expanded", "false");
+    function set(show) {
+      card.hidden = !show;
+      get.setAttribute("aria-expanded", String(show));
+      if (show) {
+        var nb = nav.getBoundingClientRect(), gb = get.getBoundingClientRect();
+        card.style.right = Math.max(8, nb.right - gb.right) + "px";
+        card.style.setProperty("--arrow", Math.round(gb.width / 2 - 7) + "px");
+      }
+    }
+    get.addEventListener("click", function (e) {
+      if (!desk.matches) return;
+      e.preventDefault();
+      e.stopPropagation();
+      set(card.hidden);
+    });
+    document.addEventListener("click", function (e) { if (!card.hidden && !card.contains(e.target)) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !card.hidden) { set(false); get.focus(); } });
+  }
+
+  /** Inloggad som: e-postadressen överst i menyn, hämtad från kontot. Den
+   *  sparas aldrig på sajten. Bara på matristest.se, där kontots kaka följer
+   *  med (samma webbplats som app.matristest.se). */
+  function showEmail(panel, code) {
+    if (!/(^|\.)matristest\.se$/.test(location.hostname)) return;
+    fetch("https://app.matristest.se/v1/me", { credentials: "include" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (me) {
+        if (!me || !me.email) return;
+        var m = MORE[code] || MORE.en;
+        var head = document.createElement("div");
+        head.className = "menu-who";
+        var label = document.createElement("span");
+        label.textContent = m[3];
+        var mail = document.createElement("strong");
+        mail.textContent = me.email;
+        head.appendChild(label); head.appendChild(mail);
+        if (me.unlocked) {
+          var badge = document.createElement("span");
+          badge.className = "premium-badge";
+          badge.textContent = "Premium";
+          head.appendChild(badge);
+        }
+        panel.insertBefore(head, panel.firstChild);
+      })
+      .catch(function () {});
+  }
+
   // Webbappen får sidans språk med sig (WebApp/assets/app.js, chooseLang).
   var LOGIN = "https://app.matristest.se/service/?lang=";
   // Inloggningen var dold tills köpet på webben fungerade; visas igen
@@ -203,7 +300,10 @@
     sep.className = "menu-sep";
     sep.setAttribute("aria-hidden", "true");
     list.appendChild(sep);
-    if (state) list.appendChild(link("https://app.matristest.se/konto/?lang=" + code, t[4]));
+    if (state) {
+      list.appendChild(link("https://app.matristest.se/konto/?lang=" + code, t[4]));
+      list.appendChild(link("https://app.matristest.se/konto/?logout=1&back=" + encodeURIComponent(location.pathname), t[9]));
+    }
     else if (SHOW_LOGIN) list.appendChild(link(login, t[3]));
     // Menyfältets knappar, Träna nu och Ladda ner appen, står också i
     // menyn (där den vita knappen kan vara bara ett äpple).
@@ -239,6 +339,8 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) { set(false); button.focus(); } });
     nav.appendChild(button);
     nav.appendChild(panel);
+    qrCard(nav, code);
+    if (state) showEmail(panel, code);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build);
