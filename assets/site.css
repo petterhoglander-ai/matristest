@@ -162,10 +162,7 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .nav .premium-badge:hover { text-decoration: none; opacity: 0.9; }
 .nav .cta .cta-short { display: none; }
 @media (max-width: 620px) { .nav .cta .cta-full { display: none; } .nav .cta .cta-short { display: inline; } }
-/* Inloggad är knappen längre; kransen viker redan under 900 px. */
-@media (max-width: 900px) { html.signed-in .nav .rating { display: none; } }
 /* Franskans Träna nu är längst; kransen viker där innan menyn svämmar över. */
-@media (min-width: 721px) and (max-width: 860px) { html[lang="fr"] .nav .rating { display: none; } }
 /* Hamburgermenyn (2026-12-25): tre streck sist i menyfältet, på alla sidor
    och i webbappen. Panelen hänger under fältet till höger. Skriptet står i
    lang.js (sajten) och WebApp/assets/app.js (webbappen). */
@@ -232,11 +229,8 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 /* Kransen döljs hel när platsen tar slut; stjärnor utan text står inte kvar.
    Gränserna är mätta på alla fem språken: menyn får aldrig svämma över.
    Den tyska menyn är längst och behöver mer bredd när länkarna visas. */
-@media (min-width: 901px) and (max-width: 1020px) { .nav .rating { display: none; } }
-@media (min-width: 901px) and (max-width: 1110px) { html[lang="de"] .nav .rating { display: none; } }
 /* Betyget får plats först från 901 punkter; under det trängdes knapparna
    på spanska, finska och polska (2026-12-25 sent). */
-@media (max-width: 900px) { .nav .rating { display: none; } }
 @media (max-width: 720px) {
   .nav { padding-left: var(--space-normal); min-height: 56px; }
   .nav .links { display: none; }
@@ -1291,12 +1285,11 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
   .hero-store-wrap { display: flex; }
   .hero-buttons .button { width: 100%; padding: 0 20px; }
 }
-.page:has(.hero-store) > .nav .cta { display: none; }
+.page:has(.hero > .actions .hero-store) > .nav .cta { display: none; }
 /* Kransen står till vänster, bredvid namnet, på alla sidor. På
    startsidan, utan knappar i fältet, får den plats ned till 400 punkter. */
 .nav .wordmark { order: -2; }
 .nav .rating { order: -1; margin-left: 6px; }
-@media (min-width: 400px) { .page:has(.hero-store) > .nav .rating { display: inline-grid; } }
 /* Knapptexten bryts aldrig; på smala telefoner krymper den i stället
    (franskans App Store-text är längst). */
 .hero-buttons .button { white-space: nowrap; }
@@ -1314,3 +1307,47 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 .two-ways-actions .button.secondary { background: var(--card); box-shadow: 0 1px 0 rgba(15, 20, 27, 0.04); }
 .two-ways-actions .button.secondary:hover { background: var(--hairline); }
 @media (max-width: 720px) { .value.two-ways { grid-template-columns: 1fr; } }
+
+/* Köppanelen har samma två knappar som toppen (build/webbknapp.py). */
+.cta-panel .hero-buttons { margin: 0 auto; }
+/* QR-kortet i köppanelen: panelens vita stycken får inte slå igenom. */
+.qr-card p.qr-title { margin: 0; max-width: none; font-size: 16px; color: var(--ink); }
+.qr-card p.qr-body { margin: 4px 0 12px; max-width: none; font-size: 14px; line-height: 1.4; color: var(--ink-soft); }
+
+/* ---- Logga in i menyfältet (Petters önskemål 2026-12-25) -------------
+   För den som inte är inloggad, före knapparna och hamburgermenyn, på
+   sajten (lang.js) och i webbappen (app.js, barButtons). Står också kvar
+   i hamburgermenyn, så den kan vika när platsen tar slut. */
+.nav .nav-login {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px;
+  font-size: 15px; font-weight: 600; color: var(--ink); white-space: nowrap; flex-shrink: 0;
+}
+.nav .nav-login:hover { text-decoration: none; background: var(--hairline); }
+/* Mobilen (Petters önskemål 2026-12-25): ingen Logga in i fältet, i
+   stället kransen till vänster bredvid loggan. Ryms den inte viker den
+   (lang.js, fit). */
+@media (max-width: 720px) {
+  .nav .nav-login { display: none; }
+}
+/* Utan språkväxlaren (under 400 punkter, där den flyttar in i menyn)
+   står kransen mitt i fältet (Petters önskemål 2026-12-25); med
+   växlaren står den till vänster bredvid loggan. Kransen döljs inte
+   längre vid fasta bredder: fit i lang.js viker den när fältet är fullt
+   eller när den skulle nudda en knapp. */
+@media (max-width: 400px) {
+  .nav .rating { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; }
+}
+/* Webbappens språkväxlare är knappar (WebApp/assets/app.js, barStart). */
+.nav .lang button {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 0; border-radius: 999px;
+  background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--ink-soft); cursor: pointer;
+}
+.nav .lang button:hover { color: var(--ink); }
+.nav.fold-rating .rating, .nav.fold-login .nav-login { display: none !important; }
+/* 401–480 punkter: spacern är borta, så kransen tar själv platsen till
+   höger om sig och står kvar bredvid loggan. */
+@media (min-width: 401px) and (max-width: 480px) {
+  .nav .wordmark { margin-right: 0; }
+  .nav .rating { margin-right: auto; }
+  .nav.fold-rating .wordmark { margin-right: auto; }
+}
