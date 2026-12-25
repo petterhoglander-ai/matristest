@@ -114,6 +114,9 @@
   };
   // Webbappen får sidans språk med sig (WebApp/assets/app.js, chooseLang).
   var LOGIN = "https://app.matristest.se/service/?lang=";
+  // Inloggningen visas inte förrän köpet på webben fungerar (Petters
+  // beslut 2026-12-25). Sätt till true för att visa den igen.
+  var SHOW_LOGIN = false;
 
   function link(href, text) {
     var li = document.createElement("li");
@@ -147,7 +150,7 @@
     sep.className = "menu-sep";
     sep.setAttribute("aria-hidden", "true");
     list.appendChild(sep);
-    list.appendChild(link(login, t[3]));
+    if (SHOW_LOGIN) list.appendChild(link(login, t[3]));
     var cta = nav.querySelector(".cta");
     if (cta) list.appendChild(link(cta.getAttribute("href"), cta.textContent.trim()));
     panel.appendChild(list);
