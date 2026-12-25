@@ -167,10 +167,10 @@
     }
     var download = nav.querySelector(".cta:not(.train)");
     if (download && state.app) download.parentNode.removeChild(download);
-    if (state.premium) {
-      var rating = nav.querySelector(".rating");
-      if (rating) rating.parentNode.removeChild(rating);
-    }
+    // Stjärnorna står inte i webbappens menyfält, så inte här heller när
+    // man är inloggad (sajten och webbappen hålls lika).
+    var rating = nav.querySelector(".rating");
+    if (rating) rating.parentNode.removeChild(rating);
     var hero = document.querySelector(".hero .actions .button.light");
     if (hero && /app\.matristest\.se/.test(hero.href)) {
       hero.href = app + "service/?lang=" + code;
