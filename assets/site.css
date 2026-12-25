@@ -152,6 +152,14 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   .nav .cta:not(.train) .apple { margin-top: -0.18em; }
 }
 @media (max-width: 480px) { .nav .cta:not(.train) { width: 40px; } }
+/* Inloggad med köp (lang.js, 2026-12-25 kväll): Premium i stället för
+   Träna nu. Samma märke som i webbappen. */
+.nav .premium-badge { display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: linear-gradient(135deg, #E8B54A, #C8892A); color: #1A1204; font-size: 13px; font-weight: 700; letter-spacing: 0.02em; white-space: nowrap; }
+.nav .premium-badge:hover { text-decoration: none; opacity: 0.9; }
+.nav .cta .cta-short { display: none; }
+@media (max-width: 620px) { .nav .cta .cta-full { display: none; } .nav .cta .cta-short { display: inline; } }
+/* Inloggad är knappen längre; kransen viker redan under 900 px. */
+@media (max-width: 900px) { html.signed-in .nav .rating { display: none; } }
 /* Franskans Träna nu är längst; kransen viker där innan menyn svämmar över. */
 @media (min-width: 721px) and (max-width: 860px) { html[lang="fr"] .nav .rating { display: none; } }
 /* Hamburgermenyn (2026-12-25): tre streck sist i menyfältet, på alla sidor

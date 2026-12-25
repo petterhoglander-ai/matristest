@@ -101,16 +101,18 @@
  */
 (function () {
   var TEXT = {
-    sv: ["Meny", "Stäng menyn", "Startsida", "Logga in"],
-    en: ["Menu", "Close the menu", "Home", "Log in"],
-    de: ["Menü", "Menü schließen", "Startseite", "Anmelden"],
-    nb: ["Meny", "Lukk menyen", "Forside", "Logg inn"],
-    da: ["Menu", "Luk menuen", "Forside", "Log ind"],
-    nl: ["Menu", "Menu sluiten", "Startpagina", "Inloggen"],
-    fr: ["Menu", "Fermer le menu", "Accueil", "Se connecter"],
-    es: ["Menú", "Cerrar el menú", "Inicio", "Iniciar sesión"],
-    fi: ["Valikko", "Sulje valikko", "Etusivu", "Kirjaudu"],
-    pl: ["Menu", "Zamknij menu", "Strona główna", "Zaloguj się"]
+    // Meny, stäng, startsida, logga in, till kontot, börja träna,
+    // uppgradera till premium, premium, uppgradera kort (smala skärmar).
+    sv: ["Meny", "Stäng menyn", "Startsida", "Logga in", "Gå till kontot", "Börja träna", "Uppgradera till premium", "Premium", "Uppgradera"],
+    en: ["Menu", "Close the menu", "Home", "Log in", "Go to the account", "Start training", "Upgrade to premium", "Premium", "Upgrade"],
+    de: ["Menü", "Menü schließen", "Startseite", "Anmelden", "Zum Konto", "Training starten", "Auf Premium upgraden", "Premium", "Upgraden"],
+    nb: ["Meny", "Lukk menyen", "Forside", "Logg inn", "Gå til kontoen", "Begynn å trene", "Oppgrader til premium", "Premium", "Oppgrader"],
+    da: ["Menu", "Luk menuen", "Forside", "Log ind", "Gå til kontoen", "Begynd at træne", "Opgrader til premium", "Premium", "Opgrader"],
+    nl: ["Menu", "Menu sluiten", "Startpagina", "Inloggen", "Naar je account", "Begin met trainen", "Upgrade naar premium", "Premium", "Upgraden"],
+    fr: ["Menu", "Fermer le menu", "Accueil", "Se connecter", "Aller au compte", "Commencer", "Passer à premium", "Premium", "Premium"],
+    es: ["Menú", "Cerrar el menú", "Inicio", "Iniciar sesión", "Ir a la cuenta", "Empezar a entrenar", "Mejorar a premium", "Premium", "Mejorar"],
+    fi: ["Valikko", "Sulje valikko", "Etusivu", "Kirjaudu", "Siirry tiliin", "Aloita harjoittelu", "Päivitä premiumiin", "Premium", "Päivitä"],
+    pl: ["Menu", "Zamknij menu", "Strona główna", "Zaloguj się", "Przejdź do konta", "Zacznij trenować", "Przejdź na premium", "Premium", "Premium"]
   };
   // Webbappen får sidans språk med sig (WebApp/assets/app.js, chooseLang).
   var LOGIN = "https://app.matristest.se/service/?lang=";
@@ -127,6 +129,55 @@
     return li;
   }
 
+  // Inloggad i webbappen (2026-12-25 kväll): webbappen lämnar en cookie
+  // på matristest.se, "in" eller "premium" och ".app" om appen finns
+  // (WebApp/assets/app.js, rememberState). Inget id, ingen e-post.
+  // matrixreasoning.app är en annan domän och ser den aldrig.
+  function signedIn() {
+    var m = document.cookie.match(/(?:^|; )matris_state=([a-z.]+)/);
+    if (!m) return null;
+    var parts = m[1].split(".");
+    return { premium: parts[0] === "premium", app: parts.indexOf("app") > 0 };
+  }
+
+  /** Byter menyfältets och hjältens knappar efter läget. */
+  function applyState(nav, state, t, code) {
+    document.documentElement.classList.add("signed-in");
+    var app = "https://app.matristest.se/";
+    var train = nav.querySelector(".cta.train");
+    if (train) {
+      if (state.premium) {
+        var badge = document.createElement("a");
+        badge.className = "premium-badge";
+        badge.href = app + "service/?lang=" + code;
+        badge.textContent = t[7];
+        train.parentNode.replaceChild(badge, train);
+      } else {
+        train.href = app + "konto/?lang=" + code + "#unlock";
+        train.textContent = "";
+        var full = document.createElement("span");
+        full.className = "cta-full";
+        full.textContent = t[6];
+        var short = document.createElement("span");
+        short.className = "cta-short";
+        short.textContent = t[8];
+        train.appendChild(full);
+        train.appendChild(short);
+      }
+    }
+    var download = nav.querySelector(".cta:not(.train)");
+    if (download && state.app) download.parentNode.removeChild(download);
+    if (state.premium) {
+      var rating = nav.querySelector(".rating");
+      if (rating) rating.parentNode.removeChild(rating);
+    }
+    var hero = document.querySelector(".hero .actions .button.light");
+    if (hero && /app\.matristest\.se/.test(hero.href)) {
+      hero.href = app + "service/?lang=" + code;
+      hero.textContent = t[5];
+    }
+  }
+
   function build() {
     var nav = document.querySelector(".nav");
     if (!nav || nav.querySelector(".menu-button")) return;
@@ -134,6 +185,8 @@
     if (code === "no" || code === "nn") code = "nb";
     var t = TEXT[code] || TEXT.en;
     var login = LOGIN + code;
+    var state = signedIn();
+    if (state) applyState(nav, state, t, code);
 
     var panel = document.createElement("div");
     panel.className = "menu-panel";
@@ -150,11 +203,15 @@
     sep.className = "menu-sep";
     sep.setAttribute("aria-hidden", "true");
     list.appendChild(sep);
-    if (SHOW_LOGIN) list.appendChild(link(login, t[3]));
+    if (state) list.appendChild(link("https://app.matristest.se/konto/?lang=" + code, t[4]));
+    else if (SHOW_LOGIN) list.appendChild(link(login, t[3]));
     // Menyfältets knappar, Träna nu och Ladda ner appen, står också i
     // menyn (där den vita knappen kan vara bara ett äpple).
     var ctas = nav.querySelectorAll(".cta");
-    for (var c = 0; c < ctas.length; c++) list.appendChild(link(ctas[c].getAttribute("href"), ctas[c].textContent.trim()));
+    for (var c = 0; c < ctas.length; c++) {
+      var label = ctas[c].querySelector(".cta-full") || ctas[c].querySelector(".cta-label") || ctas[c];
+      list.appendChild(link(ctas[c].getAttribute("href"), label.textContent.trim()));
+    }
     panel.appendChild(list);
     // Språken: syns i menyn bara på smala skärmar, där växlaren döljs.
     var langs = nav.querySelector(".lang");
