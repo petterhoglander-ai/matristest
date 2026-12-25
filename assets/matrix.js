@@ -433,12 +433,15 @@
     var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     svg.setAttribute("id", "mx-defs");
     svg.setAttribute("width", "0"); svg.setAttribute("height", "0");
-    svg.setAttribute("style", "position:absolute;width:0;height:0;overflow:hidden");
+    svg.style.position = "absolute"; svg.style.width = "0"; svg.style.height = "0"; svg.style.overflow = "hidden";
     svg.setAttribute("aria-hidden", "true");
     svg.innerHTML =
       '<defs>' +
       '</defs>';
     document.body.insertBefore(svg, document.body.firstChild);
+    /* Webbappen (app.matristest.se) tillåter inga inbäddade stilar; där
+       står reglerna i app.css och sidan säger det med data-mx-css. */
+    if (document.documentElement.hasAttribute("data-mx-css")) return;
     var style = document.createElement("style");
     style.textContent = ".paper{fill:var(--card)}.ink{fill:currentColor}.stroke{fill:none;stroke:currentColor}";
     document.head.appendChild(style);

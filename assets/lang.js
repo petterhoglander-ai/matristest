@@ -90,3 +90,85 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", show);
   else show();
 })();
+
+/* Hamburgermenyn (2026-12-25): tre streck sist i menyfältet på varje sida.
+ *
+ * Panelen byggs ur sidans egna länkar, så att den alltid går till rätt språk:
+ * startsidan (logotypens länk), sidfotens länkar utan språkbyte (reglerna,
+ * om matristest, integritetspolicyn, supporten), inloggningen till
+ * webbappen och appens knapp i menyfältet. Stilen står i site.css, och
+ * webbappen har samma meny (WebApp/assets/app.js).
+ */
+(function () {
+  var TEXT = {
+    sv: ["Meny", "Stäng menyn", "Startsida", "Logga in"],
+    en: ["Menu", "Close the menu", "Home", "Log in"],
+    de: ["Menü", "Menü schließen", "Startseite", "Anmelden"],
+    nb: ["Meny", "Lukk menyen", "Forside", "Logg inn"],
+    da: ["Menu", "Luk menuen", "Forside", "Log ind"],
+    nl: ["Menu", "Menu sluiten", "Startpagina", "Inloggen"],
+    fr: ["Menu", "Fermer le menu", "Accueil", "Se connecter"],
+    es: ["Menú", "Cerrar el menú", "Inicio", "Iniciar sesión"],
+    fi: ["Valikko", "Sulje valikko", "Etusivu", "Kirjaudu"],
+    pl: ["Menu", "Zamknij menu", "Strona główna", "Zaloguj się"]
+  };
+  var LOGIN = "https://app.matristest.se/service/";
+
+  function link(href, text) {
+    var li = document.createElement("li");
+    var a = document.createElement("a");
+    a.href = href;
+    a.textContent = text;
+    li.appendChild(a);
+    return li;
+  }
+
+  function build() {
+    var nav = document.querySelector(".nav");
+    if (!nav || nav.querySelector(".menu-button")) return;
+    var code = String(document.documentElement.lang || "sv").toLowerCase().split("-")[0];
+    if (code === "no" || code === "nn") code = "nb";
+    var t = TEXT[code] || TEXT.en;
+
+    var panel = document.createElement("div");
+    panel.className = "menu-panel";
+    panel.id = "menu-panel";
+    panel.hidden = true;
+    var list = document.createElement("ul");
+    var home = nav.querySelector(".wordmark");
+    if (home) list.appendChild(link(home.getAttribute("href"), t[2]));
+    var footerLinks = document.querySelectorAll("footer nav:not(.footer-links) a:not([hreflang])");
+    for (var i = 0; i < footerLinks.length; i++) {
+      list.appendChild(link(footerLinks[i].getAttribute("href"), footerLinks[i].textContent.trim()));
+    }
+    var sep = document.createElement("li");
+    sep.className = "menu-sep";
+    sep.setAttribute("aria-hidden", "true");
+    list.appendChild(sep);
+    list.appendChild(link(LOGIN, t[3]));
+    var cta = nav.querySelector(".cta");
+    if (cta) list.appendChild(link(cta.getAttribute("href"), cta.textContent.trim()));
+    panel.appendChild(list);
+
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "menu-button";
+    button.setAttribute("aria-controls", panel.id);
+    button.setAttribute("aria-expanded", "false");
+    button.setAttribute("aria-label", t[0]);
+    button.innerHTML = '<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>';
+    function set(open) {
+      panel.hidden = !open;
+      button.setAttribute("aria-expanded", String(open));
+      button.setAttribute("aria-label", open ? t[1] : t[0]);
+    }
+    button.addEventListener("click", function (e) { e.stopPropagation(); set(panel.hidden); });
+    document.addEventListener("click", function (e) { if (!panel.hidden && !panel.contains(e.target)) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) { set(false); button.focus(); } });
+    nav.appendChild(button);
+    nav.appendChild(panel);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", build);
+  else build();
+})();
