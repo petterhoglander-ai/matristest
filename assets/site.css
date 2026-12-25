@@ -1301,3 +1301,16 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
    (franskans App Store-text är längst). */
 .hero-buttons .button { white-space: nowrap; }
 @media (max-width: 420px) { .hero-buttons .button { font-size: 16px; padding: 0 14px; gap: 8px; } }
+
+/* ---- Två sätt att träna (Petters önskemål 2026-12-25) ----------------
+   Ersätter skärmarna under Detta får du på startsidorna: två kort i
+   samma stil som Tre saker du får, med knappen sist. Ingen Google
+   Play-knapp förrän Android-appen finns i butiken. */
+.value.two-ways { grid-template-columns: repeat(2, 1fr); }
+.two-ways .card { padding: 44px 32px 40px; }
+.two-ways p { max-width: 40ch; }
+.two-ways-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
+.two-ways-actions .button { min-height: 56px; padding: 0 32px; }
+.two-ways-actions .button.secondary { background: var(--card); box-shadow: 0 1px 0 rgba(15, 20, 27, 0.04); }
+.two-ways-actions .button.secondary:hover { background: var(--hairline); }
+@media (max-width: 720px) { .value.two-ways { grid-template-columns: 1fr; } }
