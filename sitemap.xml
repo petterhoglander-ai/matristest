@@ -541,4 +541,19 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/obrot-i-zamiana-w-krzyzu.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/turn-and-change-in-the-cross.html"/>
   </url>
+  <url>
+    <loc>https://matristest.se/android/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/android/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/android/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/android/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/android/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/android/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/android/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/android/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/android/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/android/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/android/"/>
+  </url>
 </urlset>

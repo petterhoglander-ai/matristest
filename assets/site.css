@@ -173,6 +173,15 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 .menu-panel a:hover, .menu-panel .menu-link:hover { background: var(--hairline); text-decoration: none; }
 .menu-panel a[aria-current="page"] { color: var(--accent); }
 .menu-panel .menu-sep { height: 1px; margin: var(--space-tight) 12px; background: var(--hairline); }
+.menu-panel .menu-langs { display: none; }
+@media (max-width: 400px) {
+  /* Språkväxlaren flyttar in i menyn, annars trycks loggan ihop. */
+  .nav:has(.menu-button) .lang { display: none; }
+  .menu-panel .menu-langs { display: flex; gap: 6px; padding: 4px 12px 8px; }
+  .menu-panel .menu-langs a, .menu-panel .menu-langs span { width: auto; padding: 8px 12px; font-size: 14px; font-weight: 600; }
+  .menu-panel .menu-langs span { color: var(--accent); }
+}
+.wordmark img { flex-shrink: 0; }
 @media (max-width: 480px) {
   .nav:has(.menu-button) { gap: 8px; }
   .menu-button { width: 40px; height: 40px; flex-basis: 40px; }
@@ -244,6 +253,16 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
   margin: var(--space-wide) auto 0;
 }
 .hero .actions { margin-top: var(--space-section); display: flex; flex-direction: column; align-items: center; gap: var(--space-snug); }
+/* Träna i webbläsaren och Android-testet under App Store-knappen
+   (2026-12-25): mindre, genomskinliga, så att App Store står först. */
+.hero .more-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-tight); }
+.button.ghost { background: rgba(255, 255, 255, 0.12); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.35); min-height: 44px; padding: 0 18px; font-size: 15px; gap: 8px; }
+.button.ghost:hover { background: rgba(255, 255, 255, 0.2); }
+.play { width: 1em; height: 1em; flex: 0 0 auto; }
+.tester-steps { list-style: none; counter-reset: step; padding: 0 !important; margin: 0 0 var(--space-normal) !important; }
+.tester-steps li { counter-increment: step; position: relative; padding: 0 0 var(--space-wide) 44px; margin: 0 !important; }
+.tester-steps li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 15px; background: var(--accent); color: var(--on-accent); }
+.tester-steps li p { margin: 4px 0 var(--space-snug) !important; }
 .hero .note { font-size: 13px; color: rgba(255, 255, 255, 0.72); margin: 0; }
 
 .button {

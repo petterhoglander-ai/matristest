@@ -149,6 +149,14 @@
     var cta = nav.querySelector(".cta");
     if (cta) list.appendChild(link(cta.getAttribute("href"), cta.textContent.trim()));
     panel.appendChild(list);
+    // Språken: syns i menyn bara på smala skärmar, där växlaren döljs.
+    var langs = nav.querySelector(".lang");
+    if (langs) {
+      var row = document.createElement("div");
+      row.className = "menu-langs";
+      row.innerHTML = langs.innerHTML;
+      panel.insertBefore(row, list);
+    }
 
     var button = document.createElement("button");
     button.type = "button";
