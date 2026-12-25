@@ -215,7 +215,7 @@
     return '<div class="scr page ' + (extraClass || "") + '">' +
       '<div class="navbar"><button type="button" class="glass circle" data-act="back" aria-label="‹">' + icon("back") + "</button>" +
       '<span class="nav-title">' + esc(title) + "</span><span class=\"circle-spacer\"></span></div>" +
-      '<div class="body"><h1 class="page-title">' + esc(title) + "</h1>" + body + "</div></div>";
+      '<div class="body"><p class="page-title" role="heading" aria-level="2">' + esc(title) + "</p>" + body + "</div></div>";
   }
   function section(title, inner, note) {
     return '<div class="sec"><p class="sec-title">' + esc(title) + "</p>" + inner +
@@ -236,7 +236,7 @@
       '<span class="grow"></span><button type="button" class="glass circle" data-act="menu" aria-label="' + esc(t("menu.title")) +
       '" aria-haspopup="menu">' + icon("more") + "</button></div>";
     return '<div class="scr start">' + top +
-      '<div class="start-mid"><h1 class="hero-title">' + esc(t("app.name")) + '</h1><p class="intro">' + esc(t("start.subtitle")) + "</p>" +
+      '<div class="start-mid"><p class="hero-title" role="heading" aria-level="2">' + esc(t("app.name")) + '</p><p class="intro">' + esc(t("start.subtitle")) + "</p>" +
       '<div class="specimen">' + grid(data.specimen) + "</div></div>" +
       // När både testet och de fem träningsuppgifterna är gjorda finns
       // bara knappen till appen kvar.
