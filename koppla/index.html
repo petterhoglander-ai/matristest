@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koppla appen – Matristräning</title>
+<meta name="robots" content="noindex, nofollow">
+<!-- Två vägar hit. Utan kod: appen visar en kod och säger "Logga in på
+     matristest.se/koppla", och sidan leder till kontosidan på
+     app.matristest.se (K4). Med kod: länken i QR-koden på kontosidan (K3, Docs/Webbapp-Discovery.md):
+     matristest.se/koppla/?kod=K7M4QX2P. Finns appen öppnar iOS appen direkt
+     (apple-app-site-association) och sidan visas aldrig. Annars visar
+     sidan koden och vägen till appen. Inte i sitemap.xml. -->
+<link rel="stylesheet" href="/assets/site.css?v=33">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  .code { font: 600 40px/1.2 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .06em; color: var(--ink); margin: 8px 0 16px; }
+  .card.koppla { max-width: 520px; margin: 24px auto 0; text-align: left; }
+  .card.koppla ol { padding-left: 1.2em; color: var(--ink-soft); line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="nav"><a class="wordmark" href="/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Matristräning</span></a></nav>
+<main>
+  <section class="block-head" style="padding-top:96px">
+    <h1>Koppla appen.</h1>
+    <p id="ingress-kod" hidden>Skriv in koden i appen, så är den kopplad till ditt konto.</p>
+    <p id="ingress-app">Visar appen en kod? Logga in på kontot och skriv in den där.</p>
+    <div class="actions" id="till-kontot" style="display:flex;justify-content:center;margin-top:24px"><a class="button primary" href="https://app.matristest.se/konto/#kod-fran-appen">Logga in och skriv in koden</a></div>
+    <div class="card koppla" id="kort-kod" hidden>
+      <div id="har-kod" hidden>
+        <p>Koden</p>
+        <div class="code" id="kod"></div>
+      </div>
+      <ol>
+        <li>Öppna Matristräning på telefonen.</li>
+        <li>Tryck på menyn och välj Koppla till konto.</li>
+        <li>Skriv in koden. Den gäller i tio minuter.</li>
+      </ol>
+      <p style="margin-top:16px">Har du inte appen än?</p>
+      <div class="actions" style="display:flex;gap:12px;margin-top:8px"><a class="button primary" href="https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=sv-koppla-index&amp;mt=8">Hämta i App Store</a></div>
+    </div>
+  </section>
+</main>
+</div>
+<script>
+  var kod = (new URLSearchParams(location.search).get("kod") || "").toUpperCase().replace(/[^A-Z2-9]/g, "");
+  if (kod.length === 8) {
+    document.getElementById("kod").textContent = kod.slice(0, 4) + "-" + kod.slice(4);
+    document.getElementById("har-kod").hidden = false;
+  }
+  // Med en kod i adressen kom besökaren från QR-koden utan appen: visa
+  // koden och vägen till appen. Utan kod kom hen från appen, som visar en
+  // kod att skriva in på kontot.
+  if (kod.length === 8) {
+    document.getElementById("kort-kod").hidden = false;
+    document.getElementById("ingress-kod").hidden = false;
+    document.getElementById("ingress-app").hidden = true;
+    document.getElementById("till-kontot").style.display = "none";
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["K45JJW4W4K.com.petterhoglander.matrixreasoning"],
+        "components": [
+          { "/": "/koppla/*", "comment": "Koppla appen till kontot (K3): koden står i ?kod=" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+# GitHub Pages bygger sajten med Jekyll, som hoppar över mappar som börjar
+# med punkt. /.well-known/apple-app-site-association behövs för att länken
+# från QR-koden (matristest.se/koppla/) ska öppna appen (K3).
+include: [".well-known"]
