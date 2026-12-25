@@ -151,8 +151,10 @@
     sep.setAttribute("aria-hidden", "true");
     list.appendChild(sep);
     if (SHOW_LOGIN) list.appendChild(link(login, t[3]));
-    var cta = nav.querySelector(".cta");
-    if (cta) list.appendChild(link(cta.getAttribute("href"), cta.textContent.trim()));
+    // Menyfältets knappar, Träna nu och Ladda ner appen, står också i
+    // menyn (där den vita knappen kan vara bara ett äpple).
+    var ctas = nav.querySelectorAll(".cta");
+    for (var c = 0; c < ctas.length; c++) list.appendChild(link(ctas[c].getAttribute("href"), ctas[c].textContent.trim()));
     panel.appendChild(list);
     // Språken: syns i menyn bara på smala skärmar, där växlaren döljs.
     var langs = nav.querySelector(".lang");

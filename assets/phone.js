@@ -795,7 +795,9 @@
   }
 
   function pin(inDock, height) {
-    pinned = !inDock && !!slot;
+    // På breda skärmar står telefonen still i sektionen Så ser appen ut
+    // (2026-12-25 kväll); stoppet är för mobilen.
+    pinned = !inDock && !!slot && !wide.matches;
     if (!slot) return;
     slot.classList.toggle("pin", pinned);
     var mark = slot.querySelector(".pin-mark");

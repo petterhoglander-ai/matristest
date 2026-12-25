@@ -141,6 +141,19 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 }
 .nav .cta:hover { text-decoration: none; opacity: 0.9; }
 .nav .cta { gap: 8px; }
+/* Två knappar i menyfältet (Petters önskemål 2026-12-25 kväll): Träna nu
+   till webbappen, tonad, och Ladda ner appen, som förut. På smala skärmar
+   blir den andra bara äpplet; båda står också i hamburgermenyn. */
+.nav .cta.train { background: var(--hairline); color: var(--ink); }
+@media (max-width: 480px) { .nav .cta { min-height: 40px; padding: 0 14px; font-size: 14px; } }
+@media (max-width: 900px) {
+  .nav .cta:not(.train) { width: 44px; padding: 0; justify-content: center; }
+  .nav .cta:not(.train) .cta-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .nav .cta:not(.train) .apple { margin-top: -0.18em; }
+}
+@media (max-width: 480px) { .nav .cta:not(.train) { width: 40px; } }
+/* Franskans Träna nu är längst; kransen viker där innan menyn svämmar över. */
+@media (min-width: 721px) and (max-width: 860px) { html[lang="fr"] .nav .rating { display: none; } }
 /* Hamburgermenyn (2026-12-25): tre streck sist i menyfältet, på alla sidor
    och i webbappen. Panelen hänger under fältet till höger. Skriptet står i
    lang.js (sajten) och WebApp/assets/app.js (webbappen). */
@@ -1056,6 +1069,11 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 
 /* Platsen: i hjälten på mobil, i hyllan till höger på desktop. */
 .iphone-slot { display: flex; justify-content: center; margin-top: 44px; padding-bottom: 40px; }
+/* Startsidans hjälte utan telefon (2026-12-25 kväll): telefonen står i
+   sektionen Så ser appen ut, och hjälten slutar med knappen. */
+.hero:not(:has(.iphone-slot)) { padding-bottom: 72px; }
+@media (max-width: 720px) { .hero:not(:has(.iphone-slot)) { padding-bottom: 48px; } }
+.block .iphone-slot { margin-top: var(--space-wide); }
 .dock { display: none; }
 .phone-hint { display: none; }
 @media (max-width: 720px) { .iphone-slot { margin-top: 32px; padding-bottom: 28px; } }
