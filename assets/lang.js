@@ -112,7 +112,8 @@
     fi: ["Valikko", "Sulje valikko", "Etusivu", "Kirjaudu"],
     pl: ["Menu", "Zamknij menu", "Strona główna", "Zaloguj się"]
   };
-  var LOGIN = "https://app.matristest.se/service/";
+  // Webbappen får sidans språk med sig (WebApp/assets/app.js, chooseLang).
+  var LOGIN = "https://app.matristest.se/service/?lang=";
 
   function link(href, text) {
     var li = document.createElement("li");
@@ -129,6 +130,7 @@
     var code = String(document.documentElement.lang || "sv").toLowerCase().split("-")[0];
     if (code === "no" || code === "nn") code = "nb";
     var t = TEXT[code] || TEXT.en;
+    var login = LOGIN + code;
 
     var panel = document.createElement("div");
     panel.className = "menu-panel";
@@ -145,7 +147,7 @@
     sep.className = "menu-sep";
     sep.setAttribute("aria-hidden", "true");
     list.appendChild(sep);
-    list.appendChild(link(LOGIN, t[3]));
+    list.appendChild(link(login, t[3]));
     var cta = nav.querySelector(".cta");
     if (cta) list.appendChild(link(cta.getAttribute("href"), cta.textContent.trim()));
     panel.appendChild(list);
