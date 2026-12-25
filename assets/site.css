@@ -256,9 +256,10 @@ h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 
 /* Träna i webbläsaren och Android-testet under App Store-knappen
    (2026-12-25): mindre, genomskinliga, så att App Store står först. */
 .hero .more-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-tight); }
-/* Dolda tills köpet på webben fungerar (Petters beslut 2026-12-25):
-   ta bort raden nedanför för att visa knapparna igen. */
-.hero .more-actions { display: none; }
+/* Android-knappen väntar (Petters beslut 2026-12-25, kväll): ta bort
+   raden nedanför för att visa den. Webbappens knapp visas sedan
+   webbköpet gick live samma kväll. */
+.hero .more-actions a[href$="android/"] { display: none; }
 .button.ghost { background: rgba(255, 255, 255, 0.12); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.35); min-height: 44px; padding: 0 18px; font-size: 15px; gap: 8px; }
 .button.ghost:hover { background: rgba(255, 255, 255, 0.2); }
 svg.play { width: 1em; height: 1em; flex: 0 0 auto; }

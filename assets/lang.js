@@ -114,9 +114,9 @@
   };
   // Webbappen får sidans språk med sig (WebApp/assets/app.js, chooseLang).
   var LOGIN = "https://app.matristest.se/service/?lang=";
-  // Inloggningen visas inte förrän köpet på webben fungerar (Petters
-  // beslut 2026-12-25). Sätt till true för att visa den igen.
-  var SHOW_LOGIN = false;
+  // Inloggningen var dold tills köpet på webben fungerade; visas igen
+  // sedan det gick live (Petters beslut 2026-12-25, kväll).
+  var SHOW_LOGIN = true;
 
   function link(href, text) {
     var li = document.createElement("li");
