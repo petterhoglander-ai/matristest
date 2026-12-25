@@ -1268,3 +1268,36 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 @media (max-width: 900px) { .nav { gap: 10px; } }
 @media (max-width: 380px) { .nav { gap: 6px; padding-left: var(--space-normal); } }
 @media (max-width: 480px) { .nav .spacer { display: none; } .nav .wordmark { margin-right: auto; } }
+
+/* ---- Startsidans två knappar (Petters önskemål 2026-12-25) -----------
+   Träna direkt på webben och Hämta i App Store sida vid sida i hjälten,
+   lika stora. Där de står (klassen hero-store finns) har menyfältet inga
+   knappar; de står kvar i hamburgermenyn. QR-kortet hör då till
+   hjältens App Store-knapp och öppnas uppåt (lang.js, heroQr). */
+.hero-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+.button.glass {
+  background: rgba(255, 255, 255, 0.16); color: #FFFFFF; border: 1.5px solid rgba(255, 255, 255, 0.55);
+  min-height: 60px; padding: 0 34px; font-size: 18px;
+  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+}
+.button.glass:hover { background: rgba(255, 255, 255, 0.26); transform: translateY(-1px); }
+.button.glass .apple { width: 1.1em; height: 1.1em; }
+.hero-store-wrap { position: relative; display: inline-flex; }
+.qr-card.qr-up { top: auto; bottom: calc(100% + 12px); right: auto; left: calc(50% - 132px); transform-origin: bottom center; animation-name: qr-up-in; }
+.qr-card.qr-up::before { top: auto; bottom: -7px; right: calc(50% - 6px); transform: rotate(225deg); }
+@keyframes qr-up-in { from { opacity: 0; transform: translateY(4px) scale(0.98); } to { opacity: 1; transform: none; } }
+@media (max-width: 600px) {
+  .hero-buttons { flex-direction: column; align-items: stretch; width: 100%; max-width: 360px; }
+  .hero-store-wrap { display: flex; }
+  .hero-buttons .button { width: 100%; padding: 0 20px; }
+}
+.page:has(.hero-store) > .nav .cta { display: none; }
+/* Kransen står till vänster, bredvid namnet, på alla sidor. På
+   startsidan, utan knappar i fältet, får den plats ned till 400 punkter. */
+.nav .wordmark { order: -2; }
+.nav .rating { order: -1; margin-left: 6px; }
+@media (min-width: 400px) { .page:has(.hero-store) > .nav .rating { display: inline-grid; } }
+/* Knapptexten bryts aldrig; på smala telefoner krymper den i stället
+   (franskans App Store-text är längst). */
+.hero-buttons .button { white-space: nowrap; }
+@media (max-width: 420px) { .hero-buttons .button { font-size: 16px; padding: 0 14px; gap: 8px; } }

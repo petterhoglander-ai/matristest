@@ -136,6 +136,8 @@
   function qrCard(nav, code) {
     var get = nav.querySelector(".cta:not(.train)");
     if (!get) return;
+    var hero = document.querySelector(".hero .hero-store");
+    if (hero) return heroQr(hero, code);
     var m = MORE[code] || MORE.en;
     var desk = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 721px)");
     var card = document.createElement("div");
@@ -180,6 +182,56 @@
       set(card.hidden);
     });
     document.addEventListener("click", function (e) { if (!card.hidden && !card.contains(e.target)) set(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !card.hidden) { set(false); get.focus(); } });
+  }
+
+  /** Startsidan (Petters önskemål 2026-12-25): knapparna står i hjälten,
+   *  inte i menyfältet, och QR-kortet hör till hjältens App Store-knapp.
+   *  På datorn öppnas det när musen vilar på knappen, och ett klick
+   *  öppnar det också. Kortet står ovanför knappen: hjälten klipper allt
+   *  som sticker ut nedanför. I mobilen går länken direkt. */
+  function heroQr(get, code) {
+    var m = MORE[code] || MORE.en;
+    var desk = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 721px)");
+    var wrap = document.createElement("span");
+    wrap.className = "hero-store-wrap";
+    get.parentNode.insertBefore(wrap, get);
+    wrap.appendChild(get);
+    var card = document.createElement("div");
+    card.className = "qr-card qr-up";
+    card.id = "qr-card";
+    card.hidden = true;
+    card.setAttribute("role", "dialog");
+    card.setAttribute("aria-label", m[0]);
+    card.innerHTML = '<div class="qr-frame"><img width="168" height="168" alt=""></div><p class="qr-title"></p><p class="qr-body"></p><a class="qr-link"></a>';
+    card.querySelector("img").src = code === "sv" ? "/assets/img/qr-appstore-se.svg" : "/assets/img/qr-appstore.svg";
+    card.querySelector(".qr-title").textContent = m[0];
+    card.querySelector(".qr-body").textContent = m[1];
+    var open = card.querySelector(".qr-link");
+    open.href = get.getAttribute("href");
+    open.textContent = m[2];
+    wrap.appendChild(card);
+    get.setAttribute("aria-controls", card.id);
+    get.setAttribute("aria-expanded", "false");
+    var timer = null;
+    function set(show) {
+      clearTimeout(timer);
+      card.hidden = !show;
+      get.setAttribute("aria-expanded", String(show));
+    }
+    wrap.addEventListener("mouseenter", function () { if (desk.matches) set(true); });
+    wrap.addEventListener("mouseleave", function () {
+      if (!desk.matches) return;
+      clearTimeout(timer);
+      timer = setTimeout(function () { set(false); }, 180);
+    });
+    get.addEventListener("click", function (e) {
+      if (!desk.matches) return;
+      e.preventDefault();
+      e.stopPropagation();
+      set(true);
+    });
+    document.addEventListener("click", function (e) { if (!card.hidden && !wrap.contains(e.target)) set(false); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !card.hidden) { set(false); get.focus(); } });
   }
 
@@ -264,6 +316,8 @@
     }
     var download = nav.querySelector(".cta:not(.train)");
     if (download && state.app) download.parentNode.removeChild(download);
+    var heroStore = document.querySelector(".hero .hero-store");
+    if (heroStore && state.app) heroStore.parentNode.removeChild(heroStore);
     // Stjärnorna står inte i webbappens menyfält, så inte här heller när
     // man är inloggad (sajten och webbappen hålls lika).
     var rating = nav.querySelector(".rating");
