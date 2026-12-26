@@ -1351,3 +1351,37 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
   .nav .rating { margin-right: auto; }
   .nav.fold-rating .wordmark { margin-right: auto; }
 }
+
+/* Forskningen bakom (2026-12-26): stämpeln i startsidans hjälte och
+   undersidan den leder till. Texterna är appens, se build/forskning.py. */
+.hero .research-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: var(--space-wide) auto 0;
+  padding: 8px 16px 8px 12px;
+  border-radius: 999px;
+  font-size: 15px; font-weight: 600;
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  --seal-check: #16307A;
+  transition: background 0.2s ease;
+}
+.hero .research-badge:hover { background: rgba(255, 255, 255, 0.2); }
+.hero .research-badge svg { width: 20px; height: 20px; color: #FFFFFF; flex: none; }
+.hero .research-badge .chev { opacity: 0.7; font-size: 18px; line-height: 1; }
+.research-seal {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: 0 0 var(--space-snug);
+  padding: 6px 14px 6px 10px;
+  border-radius: 999px;
+  font-size: 14px; font-weight: 600;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  --seal-check: #FFFFFF;
+}
+.research-seal svg { width: 20px; height: 20px; flex: none; }
+.research-points { display: grid; gap: var(--space-snug); grid-template-columns: 1fr 1fr; margin-bottom: var(--space-snug); }
+@media (max-width: 720px) { .research-points { grid-template-columns: 1fr; } }
+.research-points .card { margin: 0; }
+.research-sources ol { font-size: 14px; color: var(--ink-soft, inherit); }

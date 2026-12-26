@@ -221,6 +221,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/terms.html"/>
   </url>
   <url>
+    <loc>https://matristest.se/forskning.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/forskning.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixreasoning.app/research.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/forschung.html"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/forskning.html"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/forskning.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/onderzoek.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/recherche.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/investigacion.html"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/tutkimus.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/badania.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/research.html"/>
+  </url>
+  <url>
     <loc>https://matristest.se/alva-labs-logiktest-exempel.html</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest-exempel.html"/>
