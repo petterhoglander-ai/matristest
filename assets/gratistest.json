@@ -1,0 +1,2321 @@
+{
+  "languages" : [
+    "sv",
+    "en",
+    "de",
+    "nb",
+    "da",
+    "nl",
+    "fr",
+    "es",
+    "fi",
+    "pl"
+  ],
+  "puzzles" : [
+    {
+      "answer" : 3,
+      "cells" : [
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Tomt, udfyldt og stribet optræder hver én gang i hver række og hver kolonne.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Leer, voll und gestreift: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "Unfilled, filled and striped each appear once in every row and every column.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "Cada uno de estos valores aparece una vez en cada fila y cada columna: sin relleno, macizo y rayado.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: tyhjä, täytetty ja raidallinen.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Vide, plein et rayé apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Disse forekommer én gang i hver rad og hver kolonne: ufylt, fylt og stripete.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "Elk van deze drie komt één keer voor in elke rij en elke kolom: ongevuld, gevuld en gestreept.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Każda z trzech wartości – puste, pełne i w paski – występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Ofylld, fylld och streckad förekommer en gång i varje rad och varje kolumn.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 1,
+      "level" : 1,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 5,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 1
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "square",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre"
+        ],
+        "de" : [
+          "Verteilung von drei Werten"
+        ],
+        "en" : [
+          "Three values distributed"
+        ],
+        "es" : [
+          "Tres valores repartidos"
+        ],
+        "fi" : [
+          "Kolmen arvon jako"
+        ],
+        "fr" : [
+          "Trois valeurs réparties"
+        ],
+        "nb" : [
+          "Fordeling av tre"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości"
+        ],
+        "sv" : [
+          "Fördelning av tre"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree"
+      ],
+      "seed" : 20261226001,
+      "version" : 11
+    },
+    {
+      "answer" : 3,
+      "cells" : [
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 3,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 3,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 3,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Prikken står i midten til højre, i nederste højre hjørne og i nederste venstre hjørne, én gang i hver række og hver kolonne.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Der Punkt sitzt rechts in der Mitte, in der Ecke unten rechts und in der Ecke unten links, jeweils einmal in jeder Zeile und jeder Spalte.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "The dot sits in the middle right, the bottom right corner and the bottom left corner, once in every row and every column.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "El punto está en el centro del lado derecho, la esquina inferior derecha y la esquina inferior izquierda, una vez en cada fila y cada columna.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Piste on oikean reunan keskellä, oikeassa alakulmassa ja vasemmassa alakulmassa, kukin paikka kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Le point se trouve tour à tour au milieu à droite, dans le coin en bas à droite et dans le coin en bas à gauche, une fois dans chaque ligne et chaque colonne.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Prikken står midt til høyre, i nedre høyre hjørne og i nedre venstre hjørne, én gang i hver rad og hver kolonne.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "De stip staat rechts in het midden, in de hoek rechtsonder en in de hoek linksonder, één keer in elke rij en elke kolom.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Położenie kropki: pośrodku po prawej, w prawym dolnym rogu i w lewym dolnym rogu – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Pricken står i mitt till höger, nedre högra hörnet och nedre vänstra hörnet, en gång i varje rad och varje kolumn.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 2,
+      "level" : 2,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "trapezoid",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "circle",
+          "size" : 3
+        },
+        {
+          "count" : 4,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "circle",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "pentagon",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "heart",
+          "size" : 3
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "tetroL",
+          "size" : 3
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre"
+        ],
+        "de" : [
+          "Verteilung von drei Werten"
+        ],
+        "en" : [
+          "Three values distributed"
+        ],
+        "es" : [
+          "Tres valores repartidos"
+        ],
+        "fi" : [
+          "Kolmen arvon jako"
+        ],
+        "fr" : [
+          "Trois valeurs réparties"
+        ],
+        "nb" : [
+          "Fordeling av tre"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości"
+        ],
+        "sv" : [
+          "Fördelning av tre"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree"
+      ],
+      "seed" : 20261226002,
+      "version" : 11
+    },
+    {
+      "answer" : 3,
+      "cells" : [
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "diamond",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "diamond",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "diamond",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Rombe, sekskant og stjerne optræder hver én gang i hver række og hver kolonne.",
+          "Antallet af figurer stiger med 1 mod højre og 1 nedad.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Raute, Sechseck und Stern: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Die Anzahl der Figuren nimmt nach rechts um 1 und nach unten um 1 zu.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "Diamond, hexagon and star each appear once in every row and every column.",
+          "The number of figures increases by 1 to the right and 1 downwards.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "Cada uno de estos valores aparece una vez en cada fila y cada columna: rombo, hexágono y estrella.",
+          "El número de figuras aumenta en 1 hacia la derecha y en 1 hacia abajo.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: vinoneliö, kuusikulmio ja tähti.",
+          "Kuvioiden määrä kasvaa oikealle mentäessä 1 kerrallaan ja alaspäin mentäessä 1 kerrallaan.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Un losange, un hexagone et une étoile apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+          "Le nombre de figures augmente de 1 vers la droite et de 1 vers le bas.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Disse forekommer én gang i hver rad og hver kolonne: rombe, sekskant og stjerne.",
+          "Antallet figurer øker med 1 mot høyre og 1 nedover.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "Elk van deze drie komt één keer voor in elke rij en elke kolom: ruit, zeshoek en ster.",
+          "Het aantal figuren neemt met 1 toe naar rechts en met 1 naar beneden.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Każda z trzech wartości – romb, sześciokąt i gwiazda – występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Liczba figur rośnie o 1 od lewej do prawej i o 1 od góry do dołu.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Romb, sexhörning och stjärna förekommer en gång i varje rad och varje kolumn.",
+          "Antalet figurer ökar med 1 åt höger och 1 nedåt.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 3,
+      "level" : 3,
+      "options" : [
+        {
+          "count" : 5,
+          "fill" : "striped",
+          "lines" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "diamond",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "dotted",
+          "lines" : 0,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "empty",
+          "lines" : 0,
+          "shape" : "diamond",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre",
+          "Trinvis ændring"
+        ],
+        "de" : [
+          "Verteilung von drei Werten",
+          "Schrittweise Änderung"
+        ],
+        "en" : [
+          "Three values distributed",
+          "Step by step change"
+        ],
+        "es" : [
+          "Tres valores repartidos",
+          "Cambio paso a paso"
+        ],
+        "fi" : [
+          "Kolmen arvon jako",
+          "Vaiheittainen muutos"
+        ],
+        "fr" : [
+          "Trois valeurs réparties",
+          "Changement pas à pas"
+        ],
+        "nb" : [
+          "Fordeling av tre",
+          "Trinnvis endring"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld",
+          "Stapsgewijze verandering"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości",
+          "Zmiana krok po kroku"
+        ],
+        "sv" : [
+          "Fördelning av tre",
+          "Stegvis förändring"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree",
+        "progression"
+      ],
+      "seed" : 20261226004,
+      "version" : 11
+    },
+    {
+      "answer" : 2,
+      "cells" : [
+        {
+          "count" : 5,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 0,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 180,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 270,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 270,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 0,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 180,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 180,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 270,
+          "shape" : "heart",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Fyldet bestemmer retningen: prikket giver 270°, udfyldt giver 0° og tomt giver 180°. Hvert par optræder én gang i hver række og hver kolonne.",
+          "Antallet i det tredje felt er forskellen mellem de to første: 4 − 3 = 1. Det gælder i hver række.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Die Füllung bestimmt, wie die Richtung ausfällt: gepunktet ergibt 270°, voll ergibt 0° und leer ergibt 180°. Jedes Paar kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Die Anzahl im dritten Feld ist die Differenz der ersten beiden: 4 − 3 = 1. Das gilt in jeder Zeile.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "The fill determines the direction: dotted means 270°, filled means 0° and unfilled means 180°. Each pair appears once in every row and every column.",
+          "The number in the third cell is the difference between the first two: 4 − 3 = 1. This holds in every row.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "El relleno determina la dirección: punteado significa 270°, macizo significa 0° y sin relleno significa 180°. Cada pareja aparece una vez en cada fila y cada columna.",
+          "El número de la tercera celda es la diferencia entre las dos primeras: 4 − 3 = 1. Se cumple en cada fila.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Täyttö ratkaisee, mikä suunta on: pilkullinen → 270°, täytetty → 0° ja tyhjä → 180°. Jokainen pari esiintyy kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+          "Kolmannen ruudun määrä on kahden ensimmäisen erotus: 4 − 3 = 1. Pätee jokaisella rivillä.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Le remplissage détermine la direction : pointillé donne 270°, plein donne 0° et vide donne 180°. Chaque paire apparaît une fois dans chaque ligne et chaque colonne.",
+          "Le nombre dans la troisième case est la différence entre les deux premiers : 4 − 3 = 1. C'est le cas dans chaque ligne.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Fyllet bestemmer retningen: prikkete gir 270°, fylt gir 0° og ufylt gir 180°. Hvert par forekommer én gang i hver rad og hver kolonne.",
+          "Antallet i den tredje ruten er differansen mellom de to første: 4 − 3 = 1. Gjelder i hver rad.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "De vulling bepaalt de richting: gestippeld betekent 270°, gevuld betekent 0° en ongevuld betekent 180°. Elk paar komt één keer voor in elke rij en elke kolom.",
+          "Het aantal in het derde vak is het verschil tussen de eerste twee: 4 − 3 = 1. Dit geldt in elke rij.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Cecha „kierunek” zależy od cechy „wypełnienie”: w kropki → 270°, pełne → 0° i puste → 180°. Każda para występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Liczba w trzeciej komórce to różnica dwóch pierwszych: 4 − 3 = 1. Dotyczy to każdego wiersza.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Fyllnaden styr riktningen: prickig ger 270°, fylld ger 0° och ofylld ger 180°. Varje par förekommer en gång i varje rad och varje kolumn.",
+          "Antalet i tredje rutan är skillnaden mellan de två första: 4 − 3 = 1. Gäller i varje rad.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 4,
+      "level" : 4,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 0,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 0,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 315,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 270,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "rotation" : 0,
+          "shape" : "heart",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Betinget regel",
+          "Regning med antal"
+        ],
+        "de" : [
+          "Bedingte Regel",
+          "Rechnen mit der Anzahl"
+        ],
+        "en" : [
+          "Conditional rule",
+          "Arithmetic on the number"
+        ],
+        "es" : [
+          "Regla condicional",
+          "Aritmética con el número"
+        ],
+        "fi" : [
+          "Ehdollinen sääntö",
+          "Laskutoimitus määrillä"
+        ],
+        "fr" : [
+          "Règle conditionnelle",
+          "Calcul sur le nombre"
+        ],
+        "nb" : [
+          "Betinget regel",
+          "Regning med antall"
+        ],
+        "nl" : [
+          "Voorwaardelijke regel",
+          "Rekenen met het aantal"
+        ],
+        "pl" : [
+          "Reguła warunkowa",
+          "Działania na liczbie"
+        ],
+        "sv" : [
+          "Villkorad regel",
+          "Aritmetik på antal"
+        ]
+      },
+      "rules" : [
+        "conditional",
+        "countArithmetic"
+      ],
+      "seed" : 20261226005,
+      "version" : 11
+    },
+    {
+      "answer" : 2,
+      "cells" : [
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 0,
+          "shape" : "heptagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 1,
+          "shape" : "octagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 0,
+          "shape" : "pentagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 1,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "heptagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 1,
+          "shape" : "square",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "pentagon",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Figuren står øverst til venstre, øverst i midten og i midten, én gang i hver række og hver kolonne.",
+          "Antallet af hjørner stiger med 1 mod højre og falder med 1 nedad.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Die Figur steht oben links, oben in der Mitte und genau in der Mitte, jeweils einmal in jeder Zeile und jeder Spalte.",
+          "Die Anzahl der Ecken nimmt nach rechts um 1 zu und nimmt nach unten um 1 ab.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "The figure's place is top left, top middle and the centre, once in every row and every column.",
+          "The number of corners increases by 1 to the right and decreases by 1 downwards.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "La posición de la figura toma estos valores, cada uno una vez en cada fila y cada columna: arriba a la izquierda, arriba en el centro y en el centro.",
+          "El número de esquinas aumenta en 1 hacia la derecha y disminuye en 1 hacia abajo.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Kuvio on ylhäällä vasemmalla, ylhäällä keskellä ja keskellä, kukin paikka kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+          "Kulmien määrä kasvaa oikealle mentäessä 1 kerrallaan ja vähenee alaspäin mentäessä 1 kerrallaan.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "La figure se trouve tour à tour en haut à gauche, en haut au milieu et au centre, une fois dans chaque ligne et chaque colonne.",
+          "Le nombre de coins augmente de 1 vers la droite et diminue de 1 vers le bas.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Figuren står øverst til venstre, øverst i midten og i midten, én gang i hver rad og hver kolonne.",
+          "Antallet hjørner øker med 1 mot høyre og minker med 1 nedover.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "De figuur staat linksboven, middenboven en in het midden, één keer in elke rij en elke kolom.",
+          "Het aantal hoeken neemt met 1 toe naar rechts en neemt met 1 af naar beneden.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Miejsce figury: u góry po lewej, u góry pośrodku i w samym środku – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+          "Liczba kątów rośnie o 1 od lewej do prawej i maleje o 1 od góry do dołu.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Figurens plats är övre vänster, övre mitten och mitten, en gång i varje rad och varje kolumn.",
+          "Antalet hörn ökar med 1 åt höger och minskar med 1 nedåt.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 5,
+      "level" : 5,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "pentagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "placement" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 0,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 1,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 0,
+          "shape" : "triangle",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "hexagon",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre",
+          "Antal sider"
+        ],
+        "de" : [
+          "Verteilung von drei Werten",
+          "Anzahl der Ecken"
+        ],
+        "en" : [
+          "Three values distributed",
+          "Number of sides"
+        ],
+        "es" : [
+          "Tres valores repartidos",
+          "Número de lados"
+        ],
+        "fi" : [
+          "Kolmen arvon jako",
+          "Kulmien määrä"
+        ],
+        "fr" : [
+          "Trois valeurs réparties",
+          "Nombre de côtés"
+        ],
+        "nb" : [
+          "Fordeling av tre",
+          "Antall sider"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld",
+          "Aantal zijden"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości",
+          "Liczba boków"
+        ],
+        "sv" : [
+          "Fördelning av tre",
+          "Antal sidor"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree",
+        "sideCount"
+      ],
+      "seed" : 20261226006,
+      "version" : 11
+    },
+    {
+      "answer" : 2,
+      "cells" : [
+        {
+          "count" : 2,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 135,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 45,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 135,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 45,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 315,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 45,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 315,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Retningen drejer 90° mod uret mod højre og 90° nedad.",
+          "Tomt, udfyldt og prikket optræder hver én gang i hver række og hver kolonne.",
+          "Antallet i det tredje felt er summen af de to første: 2 + 2 = 4. Det gælder i hver række.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Die Richtung dreht sich nach rechts um 90° gegen den Uhrzeigersinn und nach unten um 90°.",
+          "Leer, voll und gepunktet: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Die Anzahl im dritten Feld ist die Summe der ersten beiden: 2 + 2 = 4. Das gilt in jeder Zeile.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "The direction rotates 90° counterclockwise to the right and 90° downwards.",
+          "Unfilled, filled and dotted each appear once in every row and every column.",
+          "The number in the third cell is the first two added: 2 + 2 = 4. This holds in every row.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "La dirección gira 90° en sentido antihorario hacia la derecha y 90° hacia abajo.",
+          "Cada uno de estos valores aparece una vez en cada fila y cada columna: sin relleno, macizo y punteado.",
+          "El número de la tercera celda es la suma de las dos primeras: 2 + 2 = 4. Se cumple en cada fila.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Suunta kiertyy vastapäivään: oikealle mentäessä 90° ja alaspäin mentäessä 90°.",
+          "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: tyhjä, täytetty ja pilkullinen.",
+          "Kolmannen ruudun määrä on kahden ensimmäisen summa: 2 + 2 = 4. Pätee jokaisella rivillä.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "La direction tourne de 90° dans le sens antihoraire vers la droite et de 90° vers le bas.",
+          "Vide, plein et pointillé apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+          "Le nombre dans la troisième case est la somme des deux premiers : 2 + 2 = 4. C'est le cas dans chaque ligne.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Retningen dreies 90° mot klokken mot høyre og 90° nedover.",
+          "Disse forekommer én gang i hver rad og hver kolonne: ufylt, fylt og prikkete.",
+          "Antallet i den tredje ruten er de to første lagt sammen: 2 + 2 = 4. Gjelder i hver rad.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "De richting draait 90° tegen de klok in naar rechts en 90° naar beneden.",
+          "Elk van deze drie komt één keer voor in elke rij en elke kolom: ongevuld, gevuld en gestippeld.",
+          "Het aantal in het derde vak is de som van de eerste twee: 2 + 2 = 4. Dit geldt in elke rij.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Kierunek zmienia się o 90° przeciwnie do ruchu wskazówek zegara od lewej do prawej i o 90° od góry do dołu.",
+          "Każda z trzech wartości – puste, pełne i w kropki – występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Liczba w trzeciej komórce to suma dwóch pierwszych: 2 + 2 = 4. Dotyczy to każdego wiersza.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Riktningen vrids 90° moturs åt höger och 90° nedåt.",
+          "Ofylld, fylld och prickig förekommer en gång i varje rad och varje kolumn.",
+          "Antalet i tredje rutan är de två första lagda ihop: 2 + 2 = 4. Gäller i varje rad.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 6,
+      "level" : 6,
+      "options" : [
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 315,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "solid",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "crescent",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "rotation" : 225,
+          "shape" : "crescent",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Trinvis ændring",
+          "Fordeling af tre",
+          "Regning med antal"
+        ],
+        "de" : [
+          "Schrittweise Änderung",
+          "Verteilung von drei Werten",
+          "Rechnen mit der Anzahl"
+        ],
+        "en" : [
+          "Step by step change",
+          "Three values distributed",
+          "Arithmetic on the number"
+        ],
+        "es" : [
+          "Cambio paso a paso",
+          "Tres valores repartidos",
+          "Aritmética con el número"
+        ],
+        "fi" : [
+          "Vaiheittainen muutos",
+          "Kolmen arvon jako",
+          "Laskutoimitus määrillä"
+        ],
+        "fr" : [
+          "Changement pas à pas",
+          "Trois valeurs réparties",
+          "Calcul sur le nombre"
+        ],
+        "nb" : [
+          "Trinnvis endring",
+          "Fordeling av tre",
+          "Regning med antall"
+        ],
+        "nl" : [
+          "Stapsgewijze verandering",
+          "Drie waarden verdeeld",
+          "Rekenen met het aantal"
+        ],
+        "pl" : [
+          "Zmiana krok po kroku",
+          "Rozkład trzech wartości",
+          "Działania na liczbie"
+        ],
+        "sv" : [
+          "Stegvis förändring",
+          "Fördelning av tre",
+          "Aritmetik på antal"
+        ]
+      },
+      "rules" : [
+        "progression",
+        "distributionOfThree",
+        "countArithmetic"
+      ],
+      "seed" : 20261226007,
+      "version" : 11
+    },
+    {
+      "answer" : 2,
+      "cells" : [
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 3,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 1,
+          "shape" : "circle",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 7,
+          "shape" : "cross",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 6,
+          "shape" : "cross",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 2,
+          "shape" : "circle",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 1,
+          "shape" : "circle",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 7,
+          "shape" : "cross",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Cirkel, stjerne og kors optræder hver én gang i hver række og hver kolonne.",
+          "Prikken flytter sig 2 trin mod uret mod højre og 3 trin med uret nedad.",
+          "Antallet i det tredje felt er forskellen mellem de to første: 5 − 4 = 1. Det gælder i hver række.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Kreis, Stern und Kreuz: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Der Punkt bewegt sich nach rechts um 2 Schritte gegen den Uhrzeigersinn und nach unten um 3 Schritte im Uhrzeigersinn.",
+          "Die Anzahl im dritten Feld ist die Differenz der ersten beiden: 5 − 4 = 1. Das gilt in jeder Zeile.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "Circle, star and cross each appear once in every row and every column.",
+          "The dot moves 2 steps counterclockwise to the right and 3 steps clockwise downwards.",
+          "The number in the third cell is the difference between the first two: 5 − 4 = 1. This holds in every row.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "Cada uno de estos valores aparece una vez en cada fila y cada columna: círculo, estrella y cruz.",
+          "El punto se mueve 2 pasos en sentido antihorario hacia la derecha y 3 pasos en sentido horario hacia abajo.",
+          "El número de la tercera celda es la diferencia entre las dos primeras: 5 − 4 = 1. Se cumple en cada fila.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: ympyrä, tähti ja risti.",
+          "Piste siirtyy oikealle mentäessä 2 askelta vastapäivään ja alaspäin mentäessä 3 askelta myötäpäivään.",
+          "Kolmannen ruudun määrä on kahden ensimmäisen erotus: 5 − 4 = 1. Pätee jokaisella rivillä.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Un cercle, une étoile et une croix apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+          "Le point se déplace de 2 pas dans le sens antihoraire vers la droite et de 3 pas dans le sens horaire vers le bas.",
+          "Le nombre dans la troisième case est la différence entre les deux premiers : 5 − 4 = 1. C'est le cas dans chaque ligne.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Disse forekommer én gang i hver rad og hver kolonne: sirkel, stjerne og kors.",
+          "Prikken flytter seg 2 steg mot klokken mot høyre og 3 steg med klokken nedover.",
+          "Antallet i den tredje ruten er differansen mellom de to første: 5 − 4 = 1. Gjelder i hver rad.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "Elk van deze drie komt één keer voor in elke rij en elke kolom: cirkel, ster en kruis.",
+          "De stip gaat 2 stappen tegen de klok in naar rechts en 3 stappen met de klok mee naar beneden.",
+          "Het aantal in het derde vak is het verschil tussen de eerste twee: 5 − 4 = 1. Dit geldt in elke rij.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Każda z trzech wartości – koło, gwiazda i krzyż – występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Kropka przesuwa się o 2 kroki przeciwnie do ruchu wskazówek zegara od lewej do prawej i przesuwa się o 3 kroki zgodnie z ruchem wskazówek zegara od góry do dołu.",
+          "Liczba w trzeciej komórce to różnica dwóch pierwszych: 5 − 4 = 1. Dotyczy to każdego wiersza.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Cirkel, stjärna och kors förekommer en gång i varje rad och varje kolumn.",
+          "Pricken flyttar 2 steg moturs åt höger och 3 steg medurs nedåt.",
+          "Antalet i tredje rutan är skillnaden mellan de två första: 5 − 4 = 1. Gäller i varje rad.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 7,
+      "level" : 7,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 2,
+          "shape" : "circle",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 5,
+          "shape" : "cross",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 5,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 7,
+          "shape" : "cross",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 4,
+          "shape" : "star",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "empty",
+          "lines" : 0,
+          "position" : 5,
+          "shape" : "star",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre",
+          "Bevægelse langs en bane",
+          "Regning med antal"
+        ],
+        "de" : [
+          "Verteilung von drei Werten",
+          "Bewegung entlang einer Bahn",
+          "Rechnen mit der Anzahl"
+        ],
+        "en" : [
+          "Three values distributed",
+          "Movement along a path",
+          "Arithmetic on the number"
+        ],
+        "es" : [
+          "Tres valores repartidos",
+          "Movimiento por una trayectoria",
+          "Aritmética con el número"
+        ],
+        "fi" : [
+          "Kolmen arvon jako",
+          "Liike radalla",
+          "Laskutoimitus määrillä"
+        ],
+        "fr" : [
+          "Trois valeurs réparties",
+          "Déplacement le long d'un tracé",
+          "Calcul sur le nombre"
+        ],
+        "nb" : [
+          "Fordeling av tre",
+          "Bevegelse langs bane",
+          "Regning med antall"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld",
+          "Beweging langs een baan",
+          "Rekenen met het aantal"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości",
+          "Ruch po ścieżce",
+          "Działania na liczbie"
+        ],
+        "sv" : [
+          "Fördelning av tre",
+          "Rörelse längs bana",
+          "Aritmetik på antal"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree",
+        "pathMovement",
+        "countArithmetic"
+      ],
+      "seed" : 20261226008,
+      "version" : 11
+    },
+    {
+      "answer" : 2,
+      "cells" : [
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 2,
+          "rotation" : 315,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 1,
+          "rotation" : 45,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 0,
+          "rotation" : 135,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 1,
+          "rotation" : 270,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 0,
+          "rotation" : 0,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 7,
+          "rotation" : 90,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 0,
+          "rotation" : 225,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 7,
+          "rotation" : 315,
+          "shape" : "heart",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Antallet af figurer er 1, 2 og 3, én gang i hver række og hver kolonne.",
+          "Prikken flytter sig 1 trin mod uret mod højre og 1 trin nedad.",
+          "Retningen drejer 90° med uret mod højre og 45° mod uret nedad.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Die Anzahl der Figuren ist 1, 2 und 3, jeweils einmal in jeder Zeile und jeder Spalte.",
+          "Der Punkt rückt gegen den Uhrzeigersinn weiter: nach rechts 1-mal und nach unten 1-mal um eine Position.",
+          "Die Richtung dreht sich nach rechts um 90° im Uhrzeigersinn und nach unten um 45° gegen den Uhrzeigersinn.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "The number of figures is 1, 2 and 3, once in every row and every column.",
+          "The dot moves counterclockwise by 1 to the right and by 1 downwards.",
+          "The direction rotates 90° clockwise to the right and 45° counterclockwise downwards.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "El número de figuras es 1, 2 y 3, una vez en cada fila y cada columna.",
+          "El punto se mueve en sentido antihorario; número de pasos: 1 hacia la derecha y 1 hacia abajo.",
+          "La dirección gira 90° en sentido horario hacia la derecha y 45° en sentido antihorario hacia abajo.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Kuvioiden määrä on 1, 2 ja 3, kukin kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+          "Piste siirtyy vastapäivään: oikealle mentäessä askelia 1 ja alaspäin mentäessä askelia 1.",
+          "Suunta kiertyy oikealle mentäessä 90° myötäpäivään ja alaspäin mentäessä 45° vastapäivään.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Le nombre de figures prend les valeurs 1, 2 et 3, une fois dans chaque ligne et chaque colonne.",
+          "Le point se déplace de 1 pas dans le sens antihoraire vers la droite et de 1 pas vers le bas.",
+          "La direction tourne de 90° dans le sens horaire vers la droite et de 45° dans le sens antihoraire vers le bas.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Antallet figurer er 1, 2 og 3, én gang i hver rad og hver kolonne.",
+          "Prikken flytter seg 1 steg mot klokken mot høyre og 1 steg nedover.",
+          "Retningen dreies 90° med klokken mot høyre og 45° mot klokken nedover.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "Het aantal figuren is 1, 2 en 3, één keer in elke rij en elke kolom.",
+          "De stip gaat 1 stappen tegen de klok in naar rechts en 1 stappen naar beneden.",
+          "De richting draait 90° met de klok mee naar rechts en 45° tegen de klok in naar beneden.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Liczba figur: 1, 2 i 3 – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+          "Kropka przesuwa się przeciwnie do ruchu wskazówek zegara, liczba kroków od lewej do prawej: 1, od góry do dołu: 1.",
+          "Kierunek zmienia się o 90° zgodnie z ruchem wskazówek zegara od lewej do prawej i zmienia się o 45° przeciwnie do ruchu wskazówek zegara od góry do dołu.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Antalet figurer är 1, 2 och 3, en gång i varje rad och varje kolumn.",
+          "Pricken flyttar 1 steg moturs åt höger och 1 steg nedåt.",
+          "Riktningen vrids 90° medurs åt höger och 45° moturs nedåt.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 8,
+      "level" : 8,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 6,
+          "rotation" : 45,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 6,
+          "rotation" : 315,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 6,
+          "rotation" : 45,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 6,
+          "rotation" : 45,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 5,
+          "rotation" : 45,
+          "shape" : "heart",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 6,
+          "rotation" : 90,
+          "shape" : "heart",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre",
+          "Bevægelse langs en bane",
+          "Trinvis ændring"
+        ],
+        "de" : [
+          "Verteilung von drei Werten",
+          "Bewegung entlang einer Bahn",
+          "Schrittweise Änderung"
+        ],
+        "en" : [
+          "Three values distributed",
+          "Movement along a path",
+          "Step by step change"
+        ],
+        "es" : [
+          "Tres valores repartidos",
+          "Movimiento por una trayectoria",
+          "Cambio paso a paso"
+        ],
+        "fi" : [
+          "Kolmen arvon jako",
+          "Liike radalla",
+          "Vaiheittainen muutos"
+        ],
+        "fr" : [
+          "Trois valeurs réparties",
+          "Déplacement le long d'un tracé",
+          "Changement pas à pas"
+        ],
+        "nb" : [
+          "Fordeling av tre",
+          "Bevegelse langs bane",
+          "Trinnvis endring"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld",
+          "Beweging langs een baan",
+          "Stapsgewijze verandering"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości",
+          "Ruch po ścieżce",
+          "Zmiana krok po kroku"
+        ],
+        "sv" : [
+          "Fördelning av tre",
+          "Rörelse längs bana",
+          "Stegvis förändring"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree",
+        "pathMovement",
+        "progression"
+      ],
+      "seed" : 20261226009,
+      "version" : 11
+    },
+    {
+      "answer" : 0,
+      "cells" : [
+        {
+          "count" : 4,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 1,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 2,
+          "rotation" : 225,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "solid",
+          "lines" : 0,
+          "position" : 3,
+          "rotation" : 180,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "solid",
+          "lines" : 0,
+          "position" : 2,
+          "rotation" : 315,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 3,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 4,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 4,
+          "rotation" : 225,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 2,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 3,
+          "rotation" : 0,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "position" : 4,
+          "rotation" : 315,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Udfyldt, stribet og prikket optræder hver én gang i hver række og hver kolonne.",
+          "Retningen drejer 45° mod uret mod højre og 45° med uret nedad.",
+          "Antallet i det tredje felt er forskellen mellem de to første: 2 − 1 = 1. Det gælder i hver række.",
+          "Prikken flytter sig 1 trin med uret mod højre og 1 trin nedad.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Voll, gestreift und gepunktet: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Die Richtung dreht sich nach rechts um 45° gegen den Uhrzeigersinn und nach unten um 45° im Uhrzeigersinn.",
+          "Die Anzahl im dritten Feld ist die Differenz der ersten beiden: 2 − 1 = 1. Das gilt in jeder Zeile.",
+          "Der Punkt rückt im Uhrzeigersinn weiter: nach rechts 1-mal und nach unten 1-mal um eine Position.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "Filled, striped and dotted each appear once in every row and every column.",
+          "The direction rotates 45° counterclockwise to the right and 45° clockwise downwards.",
+          "The number in the third cell is the difference between the first two: 2 − 1 = 1. This holds in every row.",
+          "The dot moves clockwise by 1 to the right and by 1 downwards.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "Cada uno de estos valores aparece una vez en cada fila y cada columna: macizo, rayado y punteado.",
+          "La dirección gira 45° en sentido antihorario hacia la derecha y 45° en sentido horario hacia abajo.",
+          "El número de la tercera celda es la diferencia entre las dos primeras: 2 − 1 = 1. Se cumple en cada fila.",
+          "El punto se mueve en sentido horario; número de pasos: 1 hacia la derecha y 1 hacia abajo.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: täytetty, raidallinen ja pilkullinen.",
+          "Suunta kiertyy oikealle mentäessä 45° vastapäivään ja alaspäin mentäessä 45° myötäpäivään.",
+          "Kolmannen ruudun määrä on kahden ensimmäisen erotus: 2 − 1 = 1. Pätee jokaisella rivillä.",
+          "Piste siirtyy myötäpäivään: oikealle mentäessä askelia 1 ja alaspäin mentäessä askelia 1.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "Plein, rayé et pointillé apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+          "La direction tourne de 45° dans le sens antihoraire vers la droite et de 45° dans le sens horaire vers le bas.",
+          "Le nombre dans la troisième case est la différence entre les deux premiers : 2 − 1 = 1. C'est le cas dans chaque ligne.",
+          "Le point se déplace de 1 pas dans le sens horaire vers la droite et de 1 pas vers le bas.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Disse forekommer én gang i hver rad og hver kolonne: fylt, stripete og prikkete.",
+          "Retningen dreies 45° mot klokken mot høyre og 45° med klokken nedover.",
+          "Antallet i den tredje ruten er differansen mellom de to første: 2 − 1 = 1. Gjelder i hver rad.",
+          "Prikken flytter seg 1 steg med klokken mot høyre og 1 steg nedover.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "Elk van deze drie komt één keer voor in elke rij en elke kolom: gevuld, gestreept en gestippeld.",
+          "De richting draait 45° tegen de klok in naar rechts en 45° met de klok mee naar beneden.",
+          "Het aantal in het derde vak is het verschil tussen de eerste twee: 2 − 1 = 1. Dit geldt in elke rij.",
+          "De stip gaat 1 stappen met de klok mee naar rechts en 1 stappen naar beneden.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Każda z trzech wartości – pełne, w paski i w kropki – występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Kierunek zmienia się o 45° przeciwnie do ruchu wskazówek zegara od lewej do prawej i zmienia się o 45° zgodnie z ruchem wskazówek zegara od góry do dołu.",
+          "Liczba w trzeciej komórce to różnica dwóch pierwszych: 2 − 1 = 1. Dotyczy to każdego wiersza.",
+          "Kropka przesuwa się zgodnie z ruchem wskazówek zegara, liczba kroków od lewej do prawej: 1, od góry do dołu: 1.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Fylld, streckad och prickig förekommer en gång i varje rad och varje kolumn.",
+          "Riktningen vrids 45° moturs åt höger och 45° medurs nedåt.",
+          "Antalet i tredje rutan är skillnaden mellan de två första: 2 − 1 = 1. Gäller i varje rad.",
+          "Pricken flyttar 1 steg medurs åt höger och 1 steg nedåt.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 9,
+      "level" : 9,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 5,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 5,
+          "rotation" : 225,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 3,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 5,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "position" : 5,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 5,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 5,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "position" : 7,
+          "rotation" : 270,
+          "shape" : "tetroL",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre",
+          "Trinvis ændring",
+          "Regning med antal",
+          "Bevægelse langs en bane"
+        ],
+        "de" : [
+          "Verteilung von drei Werten",
+          "Schrittweise Änderung",
+          "Rechnen mit der Anzahl",
+          "Bewegung entlang einer Bahn"
+        ],
+        "en" : [
+          "Three values distributed",
+          "Step by step change",
+          "Arithmetic on the number",
+          "Movement along a path"
+        ],
+        "es" : [
+          "Tres valores repartidos",
+          "Cambio paso a paso",
+          "Aritmética con el número",
+          "Movimiento por una trayectoria"
+        ],
+        "fi" : [
+          "Kolmen arvon jako",
+          "Vaiheittainen muutos",
+          "Laskutoimitus määrillä",
+          "Liike radalla"
+        ],
+        "fr" : [
+          "Trois valeurs réparties",
+          "Changement pas à pas",
+          "Calcul sur le nombre",
+          "Déplacement le long d'un tracé"
+        ],
+        "nb" : [
+          "Fordeling av tre",
+          "Trinnvis endring",
+          "Regning med antall",
+          "Bevegelse langs bane"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld",
+          "Stapsgewijze verandering",
+          "Rekenen met het aantal",
+          "Beweging langs een baan"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości",
+          "Zmiana krok po kroku",
+          "Działania na liczbie",
+          "Ruch po ścieżce"
+        ],
+        "sv" : [
+          "Fördelning av tre",
+          "Stegvis förändring",
+          "Aritmetik på antal",
+          "Rörelse längs bana"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree",
+        "progression",
+        "countArithmetic",
+        "pathMovement"
+      ],
+      "seed" : 20261226013,
+      "version" : 11
+    },
+    {
+      "answer" : 3,
+      "cells" : [
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 6,
+          "shape" : "heptagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "placement" : 5,
+          "shape" : "octagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "placement" : 6,
+          "shape" : "pentagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 5,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "heptagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "dotted",
+          "lines" : 0,
+          "placement" : 5,
+          "shape" : "square",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "pentagon",
+          "size" : 5
+        },
+        null
+      ],
+      "explanations" : {
+        "da" : [
+          "Figuren står i midten, i midten til højre og nederst til venstre, én gang i hver række og hver kolonne.",
+          "Antallet af hjørner stiger med 1 mod højre og falder med 1 nedad.",
+          "Udfyldt, stribet og prikket optræder hver én gang i hver række og hver kolonne.",
+          "Alt andet er ens i alle felter."
+        ],
+        "de" : [
+          "Die Figur steht genau in der Mitte, rechts in der Mitte und unten links, jeweils einmal in jeder Zeile und jeder Spalte.",
+          "Die Anzahl der Ecken nimmt nach rechts um 1 zu und nimmt nach unten um 1 ab.",
+          "Voll, gestreift und gepunktet: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.",
+          "Alles andere ist in allen Feldern gleich."
+        ],
+        "en" : [
+          "The figure's place is the centre, middle right and bottom left, once in every row and every column.",
+          "The number of corners increases by 1 to the right and decreases by 1 downwards.",
+          "Filled, striped and dotted each appear once in every row and every column.",
+          "Everything else is the same in every cell."
+        ],
+        "es" : [
+          "La posición de la figura toma estos valores, cada uno una vez en cada fila y cada columna: en el centro, en medio a la derecha y abajo a la izquierda.",
+          "El número de esquinas aumenta en 1 hacia la derecha y disminuye en 1 hacia abajo.",
+          "Cada uno de estos valores aparece una vez en cada fila y cada columna: macizo, rayado y punteado.",
+          "Todo lo demás es igual en todas las celdas."
+        ],
+        "fi" : [
+          "Kuvio on keskellä, keskellä oikealla ja alhaalla vasemmalla, kukin paikka kerran jokaisella rivillä ja jokaisessa sarakkeessa.",
+          "Kulmien määrä kasvaa oikealle mentäessä 1 kerrallaan ja vähenee alaspäin mentäessä 1 kerrallaan.",
+          "Jokaisella rivillä ja jokaisessa sarakkeessa esiintyy kerran kukin näistä: täytetty, raidallinen ja pilkullinen.",
+          "Kaikki muu on samanlaista kaikissa ruuduissa."
+        ],
+        "fr" : [
+          "La figure se trouve tour à tour au centre, au milieu à droite et en bas à gauche, une fois dans chaque ligne et chaque colonne.",
+          "Le nombre de coins augmente de 1 vers la droite et diminue de 1 vers le bas.",
+          "Plein, rayé et pointillé apparaissent chacun une fois dans chaque ligne et chaque colonne.",
+          "Tout le reste est identique dans toutes les cases."
+        ],
+        "nb" : [
+          "Figuren står i midten, midt til høyre og nederst til venstre, én gang i hver rad og hver kolonne.",
+          "Antallet hjørner øker med 1 mot høyre og minker med 1 nedover.",
+          "Disse forekommer én gang i hver rad og hver kolonne: fylt, stripete og prikkete.",
+          "Alt annet er likt i alle rutene."
+        ],
+        "nl" : [
+          "De figuur staat in het midden, rechts in het midden en linksonder, één keer in elke rij en elke kolom.",
+          "Het aantal hoeken neemt met 1 toe naar rechts en neemt met 1 af naar beneden.",
+          "Elk van deze drie komt één keer voor in elke rij en elke kolom: gevuld, gestreept en gestippeld.",
+          "Al het andere is in elk vak hetzelfde."
+        ],
+        "pl" : [
+          "Miejsce figury: w samym środku, pośrodku po prawej i na dole po lewej – każda wartość raz w każdym wierszu i w każdej kolumnie.",
+          "Liczba kątów rośnie o 1 od lewej do prawej i maleje o 1 od góry do dołu.",
+          "Każda z trzech wartości – pełne, w paski i w kropki – występuje raz w każdym wierszu i w każdej kolumnie.",
+          "Wszystko inne jest takie samo we wszystkich komórkach."
+        ],
+        "sv" : [
+          "Figurens plats är mitten, mitten höger och nedre vänster, en gång i varje rad och varje kolumn.",
+          "Antalet hörn ökar med 1 åt höger och minskar med 1 nedåt.",
+          "Fylld, streckad och prickig förekommer en gång i varje rad och varje kolumn.",
+          "Allt annat är lika i alla rutor."
+        ]
+      },
+      "id" : 10,
+      "level" : 10,
+      "options" : [
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 5,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "solid",
+          "lines" : 0,
+          "placement" : 6,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 6,
+          "shape" : "trapezoid",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 6,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 4,
+          "shape" : "hexagon",
+          "size" : 5
+        },
+        {
+          "count" : 1,
+          "fill" : "striped",
+          "lines" : 0,
+          "placement" : 6,
+          "shape" : "octagon",
+          "size" : 5
+        }
+      ],
+      "ruleNames" : {
+        "da" : [
+          "Fordeling af tre",
+          "Antal sider",
+          "Fordeling af tre"
+        ],
+        "de" : [
+          "Verteilung von drei Werten",
+          "Anzahl der Ecken",
+          "Verteilung von drei Werten"
+        ],
+        "en" : [
+          "Three values distributed",
+          "Number of sides",
+          "Three values distributed"
+        ],
+        "es" : [
+          "Tres valores repartidos",
+          "Número de lados",
+          "Tres valores repartidos"
+        ],
+        "fi" : [
+          "Kolmen arvon jako",
+          "Kulmien määrä",
+          "Kolmen arvon jako"
+        ],
+        "fr" : [
+          "Trois valeurs réparties",
+          "Nombre de côtés",
+          "Trois valeurs réparties"
+        ],
+        "nb" : [
+          "Fordeling av tre",
+          "Antall sider",
+          "Fordeling av tre"
+        ],
+        "nl" : [
+          "Drie waarden verdeeld",
+          "Aantal zijden",
+          "Drie waarden verdeeld"
+        ],
+        "pl" : [
+          "Rozkład trzech wartości",
+          "Liczba boków",
+          "Rozkład trzech wartości"
+        ],
+        "sv" : [
+          "Fördelning av tre",
+          "Antal sidor",
+          "Fördelning av tre"
+        ]
+      },
+      "rules" : [
+        "distributionOfThree",
+        "sideCount",
+        "distributionOfThree"
+      ],
+      "seed" : 20261226014,
+      "version" : 11
+    }
+  ],
+  "version" : 2
+}
