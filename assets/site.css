@@ -1370,10 +1370,13 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 /* Hela "Bygger på forskning", i mindre stil (Petters önskemål samma dag:
    bara "Forskning" sa för lite). */
 /* På två rader, på datorn och i mobilen (Petters önskemål samma dag),
-   så att kransen inte blir bredare än med stjärnorna. */
-.rating .rating-alt .alt-text { white-space: normal; width: max-content; max-width: 8.6em; font-size: 11px; line-height: 1.15; text-align: left; }
-@keyframes laurel-first { 0%, 44% { opacity: 1; visibility: visible; } 50%, 94% { opacity: 0; visibility: hidden; } 100% { opacity: 1; visibility: visible; } }
-@keyframes laurel-second { 0%, 44% { opacity: 0; visibility: hidden; } 50%, 94% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: hidden; } }
+   så att kransen inte blir bredare än med stjärnorna. Brytningen står i
+   koden (forskning.py, two_lines), så att rutan står mitt i kransen. */
+.rating .rating-alt .alt-text { white-space: nowrap; font-size: 11px; line-height: 1.15; text-align: left; }
+/* Den ena tonar ut helt innan den andra tonar in, så att texterna aldrig
+   syns ovanpå varandra mitt i bytet (Petters skärmbild 2026-12-26). */
+@keyframes laurel-first { 0%, 45% { opacity: 1; visibility: visible; } 48%, 97% { opacity: 0; visibility: hidden; } 100% { opacity: 1; visibility: visible; } }
+@keyframes laurel-second { 0%, 48% { opacity: 0; visibility: hidden; } 51%, 95% { opacity: 1; visibility: visible; } 98%, 100% { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: no-preference) {
   .rating:has(.rating-alt) > .rating-text, .rating:has(.rating-alt) > .stars { animation: laurel-first 10s ease-in-out infinite; }
   .rating .rating-alt { animation: laurel-second 10s ease-in-out infinite; }
