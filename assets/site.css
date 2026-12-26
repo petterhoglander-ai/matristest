@@ -1352,36 +1352,53 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
   .nav.fold-rating .wordmark { margin-right: auto; }
 }
 
-/* Forskningen bakom (2026-12-26): stämpeln i startsidans hjälte och
-   undersidan den leder till. Texterna är appens, se build/forskning.py. */
-.hero .research-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  margin: var(--space-wide) auto 0;
-  padding: 8px 16px 8px 12px;
-  border-radius: 999px;
-  font-size: 15px; font-weight: 600;
-  color: #FFFFFF;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  --seal-check: #16307A;
-  transition: background 0.2s ease;
-}
-.hero .research-badge:hover { background: rgba(255, 255, 255, 0.2); }
-.hero .research-badge svg { width: 20px; height: 20px; color: #FFFFFF; flex: none; }
-.hero .research-badge .chev { opacity: 0.7; font-size: 18px; line-height: 1; }
-.research-seal {
-  display: inline-flex; align-items: center; gap: 8px;
-  margin: 0 0 var(--space-snug);
-  padding: 6px 14px 6px 10px;
-  border-radius: 999px;
+/* Forskningen bakom (2026-12-26, Petters önskemål): en krans med ett
+   universitet i, bredvid App Store-kransen i menyfältet på datorn, på
+   sajten och i webbappen. Den är ingen knapp och tar inte fokus från
+   hjältens knappar. Smalare än 900 punkter står den inte i fältet; där
+   står en stillsam rad under hjältens knappar (startsidorna). Texterna
+   är appens, se build/forskning.py. */
+.nav .research-rating { display: none; color: var(--ink); margin-left: 2px; }
+.nav .research-rating:hover { text-decoration: none; opacity: 0.8; }
+.research-rating .seal { grid-column: 2; grid-row: 2; display: inline-flex; color: var(--star); }
+.research-rating .seal svg { width: 13px; height: 13px; }
+@media (min-width: 900px) { .nav .research-rating { display: inline-grid; } }
+.nav.fold-research .research-rating, .nav.fold-rating .research-rating { display: none !important; }
+
+.hero .research-note {
+  display: inline-flex; align-items: center; gap: 7px;
+  margin: var(--space-snug) auto 0;
   font-size: 14px; font-weight: 600;
-  color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 8%, transparent);
-  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
-  --seal-check: #FFFFFF;
+  color: rgba(255, 255, 255, 0.82);
 }
-.research-seal svg { width: 20px; height: 20px; flex: none; }
+.hero .research-note:hover { color: #FFFFFF; text-decoration: none; }
+.hero .research-note svg { width: 16px; height: 16px; color: var(--star); flex: none; }
+@media (min-width: 900px) { .hero .research-note { display: none; } }
+
+/* Stämpeln överst på undersidan: universitetet i en krans. */
+.research-seal {
+  --laurel: var(--laurel-svg);
+  display: inline-grid; grid-template-columns: auto auto auto; grid-template-rows: auto auto;
+  align-items: center; justify-items: center; column-gap: 10px; row-gap: 6px;
+  margin: 0 0 var(--space-wide);
+  color: var(--ink); font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1;
+}
+.research-seal::before, .research-seal::after { content: ""; grid-row: 1 / 3; width: 30px; height: 48px; background: currentColor; -webkit-mask: var(--laurel) center / contain no-repeat; mask: var(--laurel) center / contain no-repeat; }
+.research-seal::before { grid-column: 1; }
+.research-seal::after { grid-column: 3; transform: scaleX(-1); }
+.research-seal .seal-icon { grid-column: 2; grid-row: 1; display: inline-flex; color: var(--star); }
+.research-seal .seal-icon svg { width: 24px; height: 24px; }
+.research-seal .seal-text { grid-column: 2; grid-row: 2; }
+
+/* Universiteten, satta som namn. Logotyperna används inte: de läses som
+   att universitetet står bakom appen (build/forskning.py). */
+.universities { text-align: center; margin: 0 auto var(--space-section); max-width: 860px; }
+.universities p { margin: 0 0 var(--space-snug); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+.universities ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 28px; }
+.universities li { display: inline-flex; align-items: center; gap: 8px; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 18px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+.universities li svg { width: 18px; height: 18px; color: var(--ink-soft); flex: none; }
+
 .research-points { display: grid; gap: var(--space-snug); grid-template-columns: 1fr 1fr; margin-bottom: var(--space-snug); }
 @media (max-width: 720px) { .research-points { grid-template-columns: 1fr; } }
 .research-points .card { margin: 0; }
-.research-sources ol { font-size: 14px; color: var(--ink-soft, inherit); }
+.research-sources ol { font-size: 14px; color: var(--ink-soft); }

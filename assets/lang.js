@@ -329,7 +329,7 @@
   }
 
   /** Menyfältet svämmar aldrig över: ryms det inte viker först kransen
-   *  och sedan Logga in (som står kvar i hamburgermenyn). Mäts om när
+   *  Forskning, sedan App Store-kransen och sist Logga in (som står kvar i hamburgermenyn). Mäts om när
    *  fönstret ändrar storlek. */
   /** Kransen står mitt i fältet på mobilen (site.css) och kan då nudda
    *  loggan eller en knapp; den viker hellre. */
@@ -340,7 +340,7 @@
     var kids = nav.children;
     for (var i = 0; i < kids.length; i++) {
       var k = kids[i];
-      if (k === rating || k.classList.contains("spacer") || k.hidden || getComputedStyle(k).display === "none" || getComputedStyle(k).position === "absolute") continue;
+      if (k === rating || k.classList.contains("research-rating") || k.classList.contains("spacer") || k.hidden || getComputedStyle(k).display === "none" || getComputedStyle(k).position === "absolute") continue;
       var b = k.getBoundingClientRect();
       if (b.width && b.left < r.right + 8 && b.right > r.left - 8) return true;
     }
@@ -349,7 +349,9 @@
 
   function fit(nav) {
     function run() {
-      nav.classList.remove("fold-rating", "fold-login");
+      nav.classList.remove("fold-research", "fold-rating", "fold-login");
+      // Kransen Forskning (2026-12-26) viker först, sedan App Store-kransen.
+      if (nav.scrollWidth > nav.clientWidth + 1 || crowded(nav)) nav.classList.add("fold-research");
       if (nav.scrollWidth > nav.clientWidth + 1 || crowded(nav)) nav.classList.add("fold-rating");
       if (nav.scrollWidth > nav.clientWidth + 1) nav.classList.add("fold-login");
     }
