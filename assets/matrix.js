@@ -751,6 +751,7 @@
     this.locked = true;
     var self = this;
     this.answers[this.index] = parseInt(button.getAttribute("data-option"), 10);
+    if (window.matrisStat) window.matrisStat.track("web_sample_answered", { index: this.index + 1, is_correct: this.answers[this.index] === this.puzzles[this.index].answer });
     button.classList.add("chosen");
     var buttons = this.root.querySelectorAll(".option");
     for (var b = 0; b < buttons.length; b++) buttons[b].disabled = true;
@@ -763,6 +764,10 @@
 
   Sample.prototype.renderResult = function () {
     var self = this;
+    if (!this.reported && window.matrisStat) {
+      this.reported = true;
+      window.matrisStat.track("web_sample_finished", { correct: this.score(), total: this.puzzles.length });
+    }
     var body = this.root.querySelector(".sample-body");
     var total = this.puzzles.length;
     var appUrl = this.root.getAttribute("data-sample-app");
