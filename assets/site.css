@@ -1285,7 +1285,11 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
   .hero-store-wrap { display: flex; }
   .hero-buttons .button { width: 100%; padding: 0 20px; }
 }
-.page:has(.hero > .actions .hero-store) > .nav .cta { display: none; }
+/* Inga knappar i menyfältet på någon sida (Petters beslut 2026-12-26:
+   fältet ska se likadant ut överallt, som på startsidan och i
+   webbappen). Träna nu och Ladda ner appen står kvar i hamburgermenyn,
+   som läser dem ur fältet (lang.js), och i sidfoten. */
+.nav .cta { display: none; }
 /* Kransen står till vänster, bredvid namnet, på alla sidor. På
    startsidan, utan knappar i fältet, får den plats ned till 400 punkter. */
 .nav .wordmark { order: -2; }
@@ -1365,8 +1369,8 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 /* Symbolen till vänster om texten (Petters önskemål samma dag). */
 .rating .rating-alt { grid-column: 2; grid-row: 1 / 3; display: inline-flex; flex-direction: row-reverse; align-items: center; gap: 5px; color: inherit; opacity: 0; visibility: hidden; }
 .rating .rating-alt:hover { text-decoration: none; }
-.rating .rating-alt .seal { display: inline-flex; color: var(--star); }
-.rating .rating-alt .seal svg { width: 14px; height: 14px; }
+.rating .rating-alt .alt-seal { display: inline-flex; color: var(--star); }
+.rating .rating-alt .alt-seal svg { width: 14px; height: 14px; }
 /* Hela "Bygger på forskning", i mindre stil (Petters önskemål samma dag:
    bara "Forskning" sa för lite). */
 /* På två rader, på datorn och i mobilen (Petters önskemål samma dag),
@@ -1383,25 +1387,31 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 }
 
 /* Stämpeln överst på undersidan: universitetet i en krans. */
+/* Samma krans som i menyfältet, fast större (Petters önskemål
+   2026-12-26: kransen ska se likadan ut överallt): universitetet till
+   vänster om texten på två rader. */
 .research-seal {
   --laurel: var(--laurel-svg);
-  display: inline-grid; grid-template-columns: auto auto auto; grid-template-rows: auto auto;
-  align-items: center; justify-items: center; column-gap: 10px; row-gap: 6px;
+  display: inline-flex; align-items: center; gap: 12px;
   margin: 0 0 var(--space-wide);
-  color: var(--ink); font-size: 15px; font-weight: 700; letter-spacing: -0.01em; line-height: 1;
+  color: var(--ink); font-size: 20px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.15;
 }
-.research-seal::before, .research-seal::after { content: ""; grid-row: 1 / 3; width: 30px; height: 48px; background: currentColor; -webkit-mask: var(--laurel) center / contain no-repeat; mask: var(--laurel) center / contain no-repeat; }
-.research-seal::before { grid-column: 1; }
-.research-seal::after { grid-column: 3; transform: scaleX(-1); }
-.research-seal .seal-icon { grid-column: 2; grid-row: 1; display: inline-flex; color: var(--star); }
-.research-seal .seal-icon svg { width: 24px; height: 24px; }
-.research-seal .seal-text { grid-column: 2; grid-row: 2; }
+.research-seal::before, .research-seal::after { content: ""; width: 32px; height: 56px; background: currentColor; -webkit-mask: var(--laurel) center / contain no-repeat; mask: var(--laurel) center / contain no-repeat; }
+.research-seal::before { margin-right: 6px; }
+.research-seal::after { margin-left: 6px; transform: scaleX(-1); }
+.research-seal .seal-icon { display: inline-flex; color: var(--star); }
+.research-seal .seal-icon svg { width: 30px; height: 30px; }
+.research-seal .seal-text { text-align: left; white-space: nowrap; }
 
 /* Universiteten, satta som namn. Logotyperna används inte: de läses som
    att universitetet står bakom appen (build/forskning.py). */
 .universities { text-align: center; margin: 0 auto var(--space-section); max-width: 860px; }
 .universities p { margin: 0 0 var(--space-snug); font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
-.universities ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 28px; }
+/* Tre per rad, vänsterställda, och hela listan mitt på sidan (Petters
+   önskemål 2026-12-26). */
+.universities ul { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(3, max-content); justify-content: center; justify-items: start; text-align: left; gap: 14px 40px; }
+@media (max-width: 860px) { .universities ul { grid-template-columns: repeat(2, max-content); gap: 14px 28px; } }
+@media (max-width: 560px) { .universities ul { grid-template-columns: max-content; } }
 .universities li { display: inline-flex; align-items: center; gap: 8px; font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 18px; font-weight: 600; color: var(--ink); white-space: nowrap; }
 .universities li svg { width: 18px; height: 18px; color: var(--ink-soft); flex: none; }
 
