@@ -42,7 +42,6 @@
   base.$screen_width = screen.width;
   base.$screen_height = screen.height;
   base.$browser_language = nav.language;
-  base.language = (document.documentElement.lang || "").slice(0, 5);
   var params = new URLSearchParams(location.search);
   ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (key) {
     if (params.get(key)) base[key] = params.get(key);
@@ -57,7 +56,13 @@
     clearTimeout(timer);
     timer = null;
     if (!queue.length) return;
-    var body = JSON.stringify({ events: queue.splice(0, 20) });
+    // Språket läses när händelserna skickas, inte när skriptet laddas:
+    // webbappen sätter sidans språk först i sin modul, som körs efter
+    // det här skriptet. Före det stod alla webbappens sidor som sv.
+    var language = (document.documentElement.lang || "").slice(0, 5);
+    var events = queue.splice(0, 20);
+    events.forEach(function (e) { if (!e.properties.language) e.properties.language = language; });
+    var body = JSON.stringify({ events: events });
     var sent = false;
     try { sent = nav.sendBeacon && nav.sendBeacon(endpoint, new Blob([body], { type: "text/plain" })); } catch (e) { sent = false; }
     if (!sent) {
