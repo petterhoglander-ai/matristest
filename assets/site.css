@@ -1366,7 +1366,12 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 .rating .rating-alt { grid-column: 2; grid-row: 1 / 3; display: inline-flex; flex-direction: row-reverse; align-items: center; gap: 5px; color: inherit; opacity: 0; visibility: hidden; }
 .rating .rating-alt:hover { text-decoration: none; }
 .rating .rating-alt .seal { display: inline-flex; color: var(--star); }
-.rating .rating-alt .seal svg { width: 15px; height: 15px; }
+.rating .rating-alt .seal svg { width: 14px; height: 14px; }
+/* Hela "Bygger på forskning", i mindre stil (Petters önskemål samma dag:
+   bara "Forskning" sa för lite). */
+/* På två rader, på datorn och i mobilen (Petters önskemål samma dag),
+   så att kransen inte blir bredare än med stjärnorna. */
+.rating .rating-alt .alt-text { white-space: normal; width: max-content; max-width: 8.6em; font-size: 11px; line-height: 1.15; text-align: left; }
 @keyframes laurel-first { 0%, 44% { opacity: 1; visibility: visible; } 50%, 94% { opacity: 0; visibility: hidden; } 100% { opacity: 1; visibility: visible; } }
 @keyframes laurel-second { 0%, 44% { opacity: 0; visibility: hidden; } 50%, 94% { opacity: 1; visibility: visible; } 100% { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: no-preference) {
