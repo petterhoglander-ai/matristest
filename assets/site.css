@@ -615,6 +615,11 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 .review span { display: block; color: var(--ink-soft); }
 .restart { display: block; margin: var(--space-tight) auto 0; min-height: var(--target); padding: 0 var(--space-normal); background: none; border: 0; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink-soft); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .restart:hover { color: var(--ink); }
+/* Gratistestet: testet står direkt under rubriken, och korten under har
+   testets bredd och samma luft till testet som testet till rubriken. */
+.free-test #testet { padding-top: var(--space-tight); }
+.free-test #testet + .narrow { max-width: 480px; margin-top: var(--space-section); }
+@media (min-width: 760px) { .free-test #testet + .narrow { max-width: 780px; } }
 @media (max-width: 460px) { .sample.card { padding: var(--space-normal) var(--space-normal) var(--space-wide); } }
 /* Bred skärm: alternativen står till höger om matrisen, två i bredd, så
    att rubriken och hela testet syns samtidigt. Sidan är då matrisens höjd,
