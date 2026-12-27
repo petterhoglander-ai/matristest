@@ -471,6 +471,8 @@
       right: "Rätt", wrongAnswer: "Fel, rätt svar är {letter}",
       restart: "Gör om testet",
       trainTitle: "Träna vidare och gå upp två nivåer.",
+      timeLeft: "Tid kvar på frågan",
+      timeUp: "Tiden tog slut",
       trainApp: "Träna i appen",
       trainWeb: "Träna direkt på webben",
       loadError: "Uppgifterna kunde inte läsas in."
@@ -492,6 +494,8 @@
       right: "Correct", wrongAnswer: "Wrong, the correct answer is {letter}",
       restart: "Take the test again",
       trainTitle: "Keep practising and move up two levels.",
+      timeLeft: "Time left on this question",
+      timeUp: "Time ran out",
       trainApp: "Practise in the app",
       trainWeb: "Practise on the web",
       loadError: "The tasks could not be loaded."
@@ -692,10 +696,12 @@
     if (!key) return;
     try {
       var saved = JSON.parse(localStorage.getItem(key) || "null");
-      if (saved && saved.answers && saved.answers.length === this.puzzles.length) {
+      if (saved && saved.answers && saved.answers.length && saved.answers.length <= this.puzzles.length) {
+        // Ett påbörjat test fortsätter där det slutade, så att en
+        // omladdning varken ger en ny chans eller mer tid.
         this.answers = saved.answers;
-        this.index = this.puzzles.length;
-        this.reported = true;
+        this.index = saved.answers.length;
+        if (this.index === this.puzzles.length) this.reported = true;
       }
     } catch (e) { /* utan lagring går testet att göra som förut */ }
   };
@@ -750,6 +756,46 @@
     if (bottom - top > view) this.root.scrollIntoView({ block: "start", behavior: "auto" });
   };
 
+  /* Med data-sample-seconds har varje fråga en klocka (gratistestet: en
+     minut, Petters beslut 2026-12-27). Bara klockans egen text byts varje
+     sekund. När tiden är slut räknas frågan som fel (svaret -1) och nästa
+     kommer. Tiden räknas mot en fast sluttid, så en flik i bakgrunden
+     får ingen extra tid. */
+  Sample.prototype.stopTimer = function () {
+    if (this.timer) clearInterval(this.timer);
+    this.timer = null;
+  };
+
+  Sample.prototype.startTimer = function () {
+    this.stopTimer();
+    var seconds = parseInt(this.root.getAttribute("data-sample-seconds") || "0", 10);
+    var clock = this.root.querySelector(".sample-timer");
+    if (!seconds || !clock) return;
+    var self = this, deadline = Date.now() + seconds * 1000;
+    var tick = function () {
+      var left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      clock.textContent = Math.floor(left / 60) + ":" + ("0" + (left % 60)).slice(-2);
+      clock.classList.toggle("low", left <= 10);
+      if (left === 0) { self.stopTimer(); self.timeUp(); }
+    };
+    tick();
+    this.timer = setInterval(tick, 250);
+  };
+
+  Sample.prototype.timeUp = function () {
+    if (this.locked) return;
+    this.locked = true;
+    var self = this;
+    this.answers[this.index] = -1;
+    this.save();
+    if (window.matrisStat) window.matrisStat.track("web_sample_answered", { index: this.index + 1, is_correct: false });
+    var clock = this.root.querySelector(".sample-timer");
+    if (clock) clock.textContent = t(this.lang, "timeUp");
+    var buttons = this.root.querySelectorAll(".option");
+    for (var b = 0; b < buttons.length; b++) buttons[b].disabled = true;
+    setTimeout(function () { self.index += 1; self.render(); self.keepInView(); }, 900);
+  };
+
   Sample.prototype.render = function () {
     if (this.index >= this.puzzles.length) return this.renderResult();
     var self = this;
@@ -758,6 +804,8 @@
     var total = this.puzzles.length;
     var html = this.steps(false) +
       '<div class="sample-head"><strong>' + t(this.lang, "task", { n: this.index + 1, total: total }) +
+      // Klockan på frågans rad, så att modulen inte blir högre.
+      (this.root.hasAttribute("data-sample-seconds") ? '<span class="sample-timer" role="timer" aria-label="' + t(this.lang, "timeLeft") + '"></span>' : "") +
       "</strong><span>" + t(this.lang, "prompt") + "</span></div>";
     html += '<div class="stage"><div class="matrix" role="img" aria-label="' + t(this.lang, "prompt") + '">';
     for (var i = 0; i < 9; i++) {
@@ -771,6 +819,7 @@
     html += "</ul></div>";
     body.innerHTML = html;
     this.locked = false;
+    this.startTimer();
     var buttons = body.querySelectorAll(".option");
     for (var b = 0; b < buttons.length; b++) {
       buttons[b].addEventListener("click", function (event) {
@@ -783,8 +832,10 @@
   Sample.prototype.answer = function (button) {
     if (this.locked) return;
     this.locked = true;
+    this.stopTimer();
     var self = this;
     this.answers[this.index] = parseInt(button.getAttribute("data-option"), 10);
+    this.save();
     if (window.matrisStat) window.matrisStat.track("web_sample_answered", { index: this.index + 1, is_correct: this.answers[this.index] === this.puzzles[this.index].answer });
     button.classList.add("chosen");
     var buttons = this.root.querySelectorAll(".option");
