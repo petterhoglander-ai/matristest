@@ -600,6 +600,11 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 .result h3 + p { color: var(--ink-soft); font-size: 16px; }
 .sample-actions { max-width: 380px; margin: var(--space-wide) auto 0; display: flex; flex-direction: column; gap: var(--space-tight); }
 .sample .result-note { font-size: 13px; color: var(--ink-soft); margin: 0; }
+/* Två vägar efter gratistestet: webben och appen sida vid sida. */
+.sample-actions.wide { max-width: 520px; }
+.sample-two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-tight); }
+.sample-two .button { width: 100%; }
+@media (max-width: 460px) { .sample-two { grid-template-columns: 1fr; } }
 .review { max-width: 380px; margin: var(--space-wide) auto 0; border-top: 1px solid var(--hairline); padding-top: var(--space-snug); }
 .review summary { cursor: pointer; font-size: 15px; font-weight: 600; color: var(--ink-soft); list-style: none; min-height: var(--target); display: flex; align-items: center; justify-content: center; gap: 6px; }
 .review summary::-webkit-details-marker { display: none; }

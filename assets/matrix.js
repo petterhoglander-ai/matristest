@@ -470,6 +470,9 @@
       review: "Visa facit",
       right: "Rätt", wrongAnswer: "Fel, rätt svar är {letter}",
       restart: "Gör om testet",
+      trainTitle: "Träna vidare och gå upp två nivåer.",
+      trainApp: "Träna i appen",
+      trainWeb: "Träna direkt på webben",
       loadError: "Uppgifterna kunde inte läsas in."
     },
     en: {
@@ -488,6 +491,9 @@
       review: "Show the answers",
       right: "Correct", wrongAnswer: "Wrong, the correct answer is {letter}",
       restart: "Take the test again",
+      trainTitle: "Keep practising and move up two levels.",
+      trainApp: "Practise in the app",
+      trainWeb: "Practise on the web",
       loadError: "The tasks could not be loaded."
     },
     de: {
@@ -645,7 +651,7 @@
   };
 
   function t(lang, key, values) {
-    var s = (texts[lang] || texts.sv)[key] || key;
+    var s = (texts[lang] || texts.sv)[key] || texts.en[key] || key;
     return s.replace(/\{(\w+)\}/g, function (_, k) { return values && k in values ? values[k] : "{" + k + "}"; });
   }
 
@@ -664,12 +670,40 @@
     var self = this;
     fetch(url).then(function (r) { return r.json(); }).then(function (data) {
       self.puzzles = data.puzzles;
+      self.restore();
       self.render();
       self.alignToHash();
       window.addEventListener("hashchange", function () { self.alignToHash(); });
     }).catch(function () {
       self.root.querySelector(".sample-body").innerHTML = '<p class="caption">' + t(self.lang, "loadError") + "</p>";
     });
+  };
+
+  /* Med data-sample-once görs testet en gång (gratistestet, Petters beslut
+     2026-12-27): svaren sparas i webbläsaren, aldrig på servern, och den
+     som kommer tillbaka ser sitt resultat och facit, utan Gör om testet. */
+  Sample.prototype.onceKey = function () {
+    var key = this.root.getAttribute("data-sample-once");
+    return key ? "matris.once." + key : null;
+  };
+
+  Sample.prototype.restore = function () {
+    var key = this.onceKey();
+    if (!key) return;
+    try {
+      var saved = JSON.parse(localStorage.getItem(key) || "null");
+      if (saved && saved.answers && saved.answers.length === this.puzzles.length) {
+        this.answers = saved.answers;
+        this.index = this.puzzles.length;
+        this.reported = true;
+      }
+    } catch (e) { /* utan lagring går testet att göra som förut */ }
+  };
+
+  Sample.prototype.save = function () {
+    var key = this.onceKey();
+    if (!key) return;
+    try { localStorage.setItem(key, JSON.stringify({ answers: this.answers })); } catch (e) { /* ingen lagring */ }
   };
 
   // Apples logga på köpknappen, samma som på sidornas knappar.
@@ -768,16 +802,22 @@
       this.reported = true;
       window.matrisStat.track("web_sample_finished", { correct: this.score(), total: this.puzzles.length });
     }
+    this.save();
+    var once = !!this.onceKey();
     var body = this.root.querySelector(".sample-body");
     var total = this.puzzles.length;
     var appUrl = this.root.getAttribute("data-sample-app");
+    var webUrl = this.root.getAttribute("data-sample-web");
+    var buttons = webUrl
+      ? '<div class="sample-two"><a class="button primary" href="' + escapeHtml(webUrl) + '">' + t(this.lang, "trainWeb") + "</a>" +
+        (appUrl ? '<a class="button secondary" href="' + escapeHtml(appUrl) + '">' + APPLE_LOGO + t(this.lang, "trainApp") + "</a>" : "") + "</div>"
+      : (appUrl ? '<a class="button primary wide" href="' + escapeHtml(appUrl) + '">' + APPLE_LOGO + t(this.lang, "getApp") + "</a>" : "");
     var html = this.steps(true) +
       '<div class="result"><p class="result-label">' + t(this.lang, "resultLabel") + "</p>" +
       '<p class="result-score">' + t(this.lang, "score", { correct: this.score(), total: total }) + "</p>" +
-      "<h3>" + t(this.lang, "pitchTitle") + "</h3><p>" + t(this.lang, "pitchBody") + "</p></div>" +
-      '<div class="sample-actions">' +
-      (appUrl ? '<a class="button primary wide" href="' + escapeHtml(appUrl) + '">' + APPLE_LOGO + t(this.lang, "getApp") + "</a>" +
-        '<p class="result-note">' + t(this.lang, "note") + "</p>" : "") +
+      "<h3>" + t(this.lang, webUrl ? "trainTitle" : "pitchTitle") + "</h3><p>" + t(this.lang, "pitchBody") + "</p></div>" +
+      '<div class="sample-actions' + (webUrl ? " wide" : "") + '">' + buttons +
+      (appUrl || webUrl ? '<p class="result-note">' + t(this.lang, "note") + "</p>" : "") +
       "</div>";
     html += '<details class="review"><summary>' + t(this.lang, "review") + "</summary><ol>";
     for (var i = 0; i < total; i++) {
@@ -788,8 +828,9 @@
         (right ? t(this.lang, "right") : t(this.lang, "wrongAnswer", { letter: letters[puzzle.answer] })) + "</strong>" +
         lines.map(function (l) { return "<span>" + escapeHtml(l) + "</span>"; }).join("") + "</div></li>";
     }
-    html += '</ol></details><button type="button" class="restart" data-action="restart">' + t(this.lang, "restart") + "</button>";
+    html += "</ol></details>" + (once ? "" : '<button type="button" class="restart" data-action="restart">' + t(this.lang, "restart") + "</button>");
     body.innerHTML = html;
+    if (once) return;
     body.querySelector("[data-action=restart]").addEventListener("click", function () {
       self.index = 0; self.answers = []; self.render(); self.keepInView();
     });
