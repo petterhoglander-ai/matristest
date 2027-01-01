@@ -475,6 +475,22 @@
       timeUp: "Tiden tog slut",
       trainApp: "Träna i appen",
       trainWeb: "Träna direkt på webben",
+      startLabel: "Gratis logiktest",
+      startTitle: "{total} uppgifter, en minut per uppgift",
+      startRule1: "Uppgifterna blir svårare för varje fråga, från nivå 1 till 10.",
+      startAdaptive: "Svårigheten följer dina svar: rätt ger en svårare uppgift, fel en lättare. Du börjar på nivå {start}.",
+      levelLabel: "Din nivå",
+      level: "Nivå {level}",
+      levelScore: "{correct} av {total} rätt",
+      wrongShort: "Fel",
+      lockedTitle: "Se facit för alla tio frågor",
+      lockedBody: "Facit för fråga {from}–{to} finns när du tränar vidare, på webben och i appen. Där förklarar facit regeln i varje uppgift du missar.",
+      startRule2: "Välj ett alternativ och tryck på Nästa. Du kan byta alternativ tills du går vidare, men inte gå tillbaka.",
+      startRule3: "Tar tiden slut räknas alternativet du valt, eller frågan som fel om du inte valt något.",
+      startRule4: "Du gör testet en gång. Klockan går vidare även om du laddar om sidan.",
+      startButton: "Starta testet",
+      next: "Nästa",
+      finish: "Avsluta testet",
       loadError: "Uppgifterna kunde inte läsas in."
     },
     en: {
@@ -498,6 +514,22 @@
       timeUp: "Time ran out",
       trainApp: "Practise in the app",
       trainWeb: "Practise on the web",
+      startLabel: "Free logic test",
+      startTitle: "{total} questions, one minute each",
+      startRule1: "The questions get harder each time, from level 1 to 10.",
+      startAdaptive: "The difficulty follows your answers: a right answer gives a harder question, a wrong one an easier one. You start at level {start}.",
+      levelLabel: "Your level",
+      level: "Level {level}",
+      levelScore: "{correct} of {total} correct",
+      wrongShort: "Wrong",
+      lockedTitle: "See the answers to all ten questions",
+      lockedBody: "The answers to questions {from}–{to} are there when you keep practising, on the web and in the app. There the answers explain the rule in every task you miss.",
+      startRule2: "Choose an option and press Next. You can change your choice until you move on, but you cannot go back.",
+      startRule3: "If time runs out, the option you chose counts, or the question counts as wrong if you chose nothing.",
+      startRule4: "You take the test once. The clock keeps running if you reload the page.",
+      startButton: "Start the test",
+      next: "Next",
+      finish: "Finish the test",
       loadError: "The tasks could not be loaded."
     },
     de: {
@@ -668,14 +700,29 @@
     this.answers = [];
     this.puzzles = [];
     this.locked = false;
+    // data-sample-mode="test": startskärm, val med Nästa och klockan sparad
+    // (gratistestet, Petters beslut 2027-01-01). Proven på de andra
+    // sidorna svarar med ett tryck som förut.
+    this.testMode = root.getAttribute("data-sample-mode") === "test";
+    // data-sample-adaptive="10": tio frågor ur en bank, nästa uppgift väljs
+    // efter svaren som i appens adaptiva test (Petters beslut 2027-01-01).
+    // Samma regler som SessionModel.swift och webbappens test.js: start på
+    // nivå 4, ett steg upp vid rätt och ned vid fel, och nivån är snittet
+    // av där svaren landade under sista tredjedelen.
+    this.adaptive = parseInt(root.getAttribute("data-sample-adaptive") || "0", 10);
+    this.bank = [];
+    this.started = !this.testMode;
+    this.selected = null;
+    this.deadline = null;
   }
 
   Sample.prototype.load = function (url) {
     var self = this;
     fetch(url).then(function (r) { return r.json(); }).then(function (data) {
-      self.puzzles = data.puzzles;
+      if (self.adaptive) { self.bank = data.puzzles; self.length = self.adaptive; }
+      else { self.puzzles = data.puzzles; self.length = data.puzzles.length; }
       self.restore();
-      self.render();
+      if (self.started) self.render(); else self.renderStart();
       self.alignToHash();
       window.addEventListener("hashchange", function () { self.alignToHash(); });
     }).catch(function () {
@@ -696,12 +743,19 @@
     if (!key) return;
     try {
       var saved = JSON.parse(localStorage.getItem(key) || "null");
-      if (saved && saved.answers && saved.answers.length && saved.answers.length <= this.puzzles.length) {
+      if (saved && (saved.started || (saved.answers && saved.answers.length))) this.started = true;
+      if (saved && typeof saved.deadline === "number" && saved.at === (saved.answers || []).length) this.deadline = saved.deadline;
+      if (this.adaptive && saved && saved.ids) {
+        var bank = this.bank;
+        this.puzzles = saved.ids.map(function (id) { return bank.filter(function (p) { return p.id === id; })[0]; });
+        if (this.puzzles.some(function (p) { return !p; })) { this.puzzles = []; return; }
+      }
+      if (saved && saved.answers && saved.answers.length && saved.answers.length <= this.length && saved.answers.length <= this.puzzles.length) {
         // Ett påbörjat test fortsätter där det slutade, så att en
         // omladdning varken ger en ny chans eller mer tid.
         this.answers = saved.answers;
         this.index = saved.answers.length;
-        if (this.index === this.puzzles.length) this.reported = true;
+        if (this.index === this.length) this.reported = true;
       }
     } catch (e) { /* utan lagring går testet att göra som förut */ }
   };
@@ -709,7 +763,10 @@
   Sample.prototype.save = function () {
     var key = this.onceKey();
     if (!key) return;
-    try { localStorage.setItem(key, JSON.stringify({ answers: this.answers })); } catch (e) { /* ingen lagring */ }
+    var state = { answers: this.answers };
+    if (this.testMode) { state.started = this.started; state.deadline = this.deadline; state.at = this.index; }
+    if (this.adaptive) state.ids = this.puzzles.map(function (p) { return p.id; });
+    try { localStorage.setItem(key, JSON.stringify(state)); } catch (e) { /* ingen lagring */ }
   };
 
   // Apples logga på köpknappen, samma som på sidornas knappar.
@@ -718,7 +775,7 @@
   // Stegen överst: ett streck per fråga. Under testet fylls de besvarade,
   // i resultatet blir de gröna och röda.
   Sample.prototype.steps = function (result) {
-    var total = this.puzzles.length;
+    var total = this.length;
     var html = '<div class="steps" role="img" aria-label="' +
       (result ? t(this.lang, "score", { correct: this.score(), total: total })
               : t(this.lang, "progressLabel", { n: this.index + 1, total: total })) + '">';
@@ -771,7 +828,9 @@
     var seconds = parseInt(this.root.getAttribute("data-sample-seconds") || "0", 10);
     var clock = this.root.querySelector(".sample-timer");
     if (!seconds || !clock) return;
-    var self = this, deadline = Date.now() + seconds * 1000;
+    // I testläget sparas sluttiden, så att en omladdning inte ger en ny minut.
+    if (!this.testMode || !this.deadline) { this.deadline = Date.now() + seconds * 1000; this.save(); }
+    var self = this, deadline = this.deadline;
     var tick = function () {
       var left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
       clock.textContent = Math.floor(left / 60) + ":" + ("0" + (left % 60)).slice(-2);
@@ -786,22 +845,26 @@
     if (this.locked) return;
     this.locked = true;
     var self = this;
-    this.answers[this.index] = -1;
+    this.answers[this.index] = this.selected === null ? -1 : this.selected;
+    this.deadline = null;
     this.save();
-    if (window.matrisStat) window.matrisStat.track("web_sample_answered", { index: this.index + 1, is_correct: false });
+    if (window.matrisStat) window.matrisStat.track("web_sample_answered", { index: this.index + 1, is_correct: this.answers[this.index] === this.puzzles[this.index].answer });
     var clock = this.root.querySelector(".sample-timer");
     if (clock) clock.textContent = t(this.lang, "timeUp");
     var buttons = this.root.querySelectorAll(".option");
     for (var b = 0; b < buttons.length; b++) buttons[b].disabled = true;
+    var nextButton = this.root.querySelector("[data-action=next]");
+    if (nextButton) nextButton.disabled = true;
     setTimeout(function () { self.index += 1; self.render(); self.keepInView(); }, 900);
   };
 
   Sample.prototype.render = function () {
-    if (this.index >= this.puzzles.length) return this.renderResult();
+    if (this.index >= this.length) return this.renderResult();
     var self = this;
     var body = this.root.querySelector(".sample-body");
+    if (this.adaptive && !this.puzzles[this.index]) { this.puzzles[this.index] = this.pick(); this.save(); }
     var puzzle = this.puzzles[this.index];
-    var total = this.puzzles.length;
+    var total = this.length;
     var html = this.steps(false) +
       '<div class="sample-head"><strong>' + t(this.lang, "task", { n: this.index + 1, total: total }) +
       // Klockan på frågans rad, så att modulen inte blir högre.
@@ -817,15 +880,98 @@
         '<span class="letter">' + letters[o] + "</span>" + renderCell(puzzle.options[o]) + "</button></li>";
     }
     html += "</ul></div>";
+    if (this.testMode) {
+      html += '<div class="sample-next"><button type="button" class="button primary" data-action="next" disabled>' +
+        t(this.lang, this.index === total - 1 ? "finish" : "next") + "</button></div>";
+    }
     body.innerHTML = html;
     this.locked = false;
+    this.selected = null;
     this.startTimer();
     var buttons = body.querySelectorAll(".option");
     for (var b = 0; b < buttons.length; b++) {
       buttons[b].addEventListener("click", function (event) {
-        self.answer(event.currentTarget);
+        if (self.testMode) self.select(event.currentTarget); else self.answer(event.currentTarget);
       });
     }
+    if (this.testMode) {
+      body.querySelector("[data-action=next]").addEventListener("click", function () { self.confirm(); });
+    }
+  };
+
+  var START_LEVEL = 4;
+  var FREE_REVIEW = 5;
+
+  function clampLevel(level) { return Math.min(10, Math.max(1, level)); }
+
+  // Nivån där svar i landade: ett steg upp vid rätt, ned vid fel.
+  Sample.prototype.landed = function (i) {
+    return clampLevel(this.puzzles[i].level + (this.answers[i] === this.puzzles[i].answer ? 1 : -1));
+  };
+
+  // Nästa uppgift: på nivån där förra svaret landade, slumpad bland de
+  // uppgifter på nivån som inte visats i testet.
+  Sample.prototype.pick = function () {
+    var level = this.index === 0 ? START_LEVEL : this.landed(this.index - 1);
+    var used = this.puzzles.slice(0, this.index).map(function (p) { return p.id; });
+    var pool = this.bank.filter(function (p) { return p.level === level && used.indexOf(p.id) < 0; });
+    if (!pool.length) pool = this.bank.filter(function (p) { return p.level === level; });
+    return pool[Math.floor(Math.random() * pool.length)];
+  };
+
+  // Resultatnivån: snittet av där svaren landade under sista tredjedelen.
+  Sample.prototype.resultLevel = function () {
+    var tail = Math.max(1, Math.floor(this.length / 3)), sum = 0;
+    for (var i = this.length - tail; i < this.length; i++) sum += this.landed(i);
+    return clampLevel(Math.round(sum / tail));
+  };
+
+  /* Startskärmen i testläget: vad testet är, och klockan börjar först
+     på Starta testet. */
+  Sample.prototype.renderStart = function () {
+    var self = this;
+    var body = this.root.querySelector(".sample-body");
+    var rules = [this.adaptive ? "startAdaptive" : "startRule1", "startRule2", "startRule3", "startRule4"].map(function (k) {
+      return "<li>" + t(self.lang, k, { start: START_LEVEL }) + "</li>";
+    }).join("");
+    body.innerHTML = '<div class="sample-start">' +
+      '<p class="result-label">' + t(this.lang, "startLabel") + "</p>" +
+      "<h3>" + t(this.lang, "startTitle", { total: this.length }) + "</h3>" +
+      "<ul>" + rules + "</ul>" +
+      '<button type="button" class="button primary" data-action="start">' + t(this.lang, "startButton") + "</button>" +
+      "</div>";
+    body.querySelector("[data-action=start]").addEventListener("click", function () {
+      self.started = true;
+      self.save();
+      self.render();
+      self.keepInView();
+    });
+  };
+
+  // Testläget: ett tryck väljer, Nästa svarar.
+  Sample.prototype.select = function (button) {
+    if (this.locked) return;
+    this.selected = parseInt(button.getAttribute("data-option"), 10);
+    var buttons = this.root.querySelectorAll(".option");
+    for (var b = 0; b < buttons.length; b++) {
+      var on = buttons[b] === button;
+      buttons[b].classList.toggle("chosen", on);
+      buttons[b].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    this.root.querySelector("[data-action=next]").disabled = false;
+  };
+
+  Sample.prototype.confirm = function () {
+    if (this.locked || this.selected === null) return;
+    this.locked = true;
+    this.stopTimer();
+    this.answers[this.index] = this.selected;
+    this.deadline = null;
+    this.index += 1;
+    this.save();
+    if (window.matrisStat) window.matrisStat.track("web_sample_answered", { index: this.index, is_correct: this.answers[this.index - 1] === this.puzzles[this.index - 1].answer });
+    this.render();
+    this.keepInView();
   };
 
   // Ett tryck är svaret. Valet syns en kort stund, sedan kommer nästa fråga.
@@ -851,12 +997,12 @@
     var self = this;
     if (!this.reported && window.matrisStat) {
       this.reported = true;
-      window.matrisStat.track("web_sample_finished", { correct: this.score(), total: this.puzzles.length });
+      window.matrisStat.track("web_sample_finished", { correct: this.score(), total: this.length });
     }
     this.save();
     var once = !!this.onceKey();
     var body = this.root.querySelector(".sample-body");
-    var total = this.puzzles.length;
+    var total = this.length;
     var appUrl = this.root.getAttribute("data-sample-app");
     var webUrl = this.root.getAttribute("data-sample-web");
     var buttons = webUrl
@@ -864,20 +1010,38 @@
         (appUrl ? '<a class="button secondary" href="' + escapeHtml(appUrl) + '">' + APPLE_LOGO + t(this.lang, "trainApp") + "</a>" : "") + "</div>"
       : (appUrl ? '<a class="button primary wide" href="' + escapeHtml(appUrl) + '">' + APPLE_LOGO + t(this.lang, "getApp") + "</a>" : "");
     var html = this.steps(true) +
-      '<div class="result"><p class="result-label">' + t(this.lang, "resultLabel") + "</p>" +
-      '<p class="result-score">' + t(this.lang, "score", { correct: this.score(), total: total }) + "</p>" +
+      '<div class="result"><p class="result-label">' + t(this.lang, this.adaptive ? "levelLabel" : "resultLabel") + "</p>" +
+      (this.adaptive
+        ? '<p class="result-score">' + t(this.lang, "level", { level: this.resultLevel() }) + '</p><p class="result-sub">' + t(this.lang, "levelScore", { correct: this.score(), total: total }) + "</p>"
+        : '<p class="result-score">' + t(this.lang, "score", { correct: this.score(), total: total }) + "</p>") +
       "<h3>" + t(this.lang, webUrl ? "trainTitle" : "pitchTitle") + "</h3><p>" + t(this.lang, "pitchBody") + "</p></div>" +
       '<div class="sample-actions' + (webUrl ? " wide" : "") + '">' + buttons +
-      (appUrl || webUrl ? '<p class="result-note">' + t(this.lang, "note") + "</p>" : "") +
+      // Gratistestet har ingen rad under knapparna (Petters beslut 2027-01-01).
+      ((appUrl || webUrl) && !this.testMode ? '<p class="result-note">' + t(this.lang, "note") + "</p>" : "") +
       "</div>";
     html += '<details class="review"><summary>' + t(this.lang, "review") + "</summary><ol>";
+    // I gratistestet visas facit för de fem första frågorna; resten står
+    // låsta under en uppmaning att träna vidare (Petters beslut 2027-01-01).
+    // De låsta raderna har inga förklaringar i sidan, bara gråa streck.
+    var open = this.testMode ? Math.min(total, FREE_REVIEW) : total;
     for (var i = 0; i < total; i++) {
       var puzzle = this.puzzles[i];
       var right = this.answers[i] === puzzle.answer;
+      var head = (this.adaptive ? t(this.lang, "level", { level: puzzle.level }) + " · " : "") + (right ? t(this.lang, "right") : t(this.lang, "wrongShort"));
+      if (i >= open) {
+        html += '<li class="locked ' + (right ? "right" : "wrong") + '"><div class="review-figure" aria-hidden="true"></div><div><strong>' + head +
+          '</strong><span class="bar"></span><span class="bar short"></span></div></li>';
+        continue;
+      }
       var lines = puzzle.explanations[this.lang] || puzzle.explanations.sv;
       html += '<li class="' + (right ? "right" : "wrong") + '"><div class="review-figure">' + renderCell(puzzle.options[puzzle.answer]) + "</div><div><strong>" +
+        (this.adaptive ? t(this.lang, "level", { level: puzzle.level }) + " · " : "") +
         (right ? t(this.lang, "right") : t(this.lang, "wrongAnswer", { letter: letters[puzzle.answer] })) + "</strong>" +
         lines.map(function (l) { return "<span>" + escapeHtml(l) + "</span>"; }).join("") + "</div></li>";
+      if (i === open - 1 && open < total) {
+        html += '<li class="review-cta"><div><h3>' + t(this.lang, "lockedTitle") + "</h3><p>" +
+          t(this.lang, "lockedBody", { from: open + 1, to: total }) + "</p>" + buttons + "</div></li>";
+      }
     }
     html += "</ol></details>" + (once ? "" : '<button type="button" class="restart" data-action="restart">' + t(this.lang, "restart") + "</button>");
     body.innerHTML = html;

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gratis logiktest med facit: tio matrisuppgifter</title>
-<meta name="description" content="Gör ett gratis logiktest direkt i webbläsaren: tio matrisuppgifter i stigande svårighet, resultat direkt och facit som förklarar varje regel. Samma typ av uppgifter som i Matrigma och Alva Labs.">
+<meta name="description" content="Gör ett gratis logiktest direkt i webbläsaren: ett adaptivt test med tio matrisuppgifter där svårigheten följer dina svar, din nivå direkt och facit som förklarar varje regel. Samma typ av uppgifter som i Matrigma och Alva Labs.">
 <link rel="canonical" href="https://matristest.se/gratis-logiktest.html">
 <link rel="alternate" hreflang="sv" href="https://matristest.se/gratis-logiktest.html">
 <link rel="alternate" hreflang="x-default" href="https://matristest.se/gratis-logiktest.html">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Matristräning">
 <meta property="og:locale" content="sv_SE">
 <meta property="og:title" content="Gratis logiktest med facit: tio matrisuppgifter">
-<meta property="og:description" content="Tio matrisuppgifter i stigande svårighet, resultat direkt och facit som förklarar varje regel. Gratis, utan konto.">
+<meta property="og:description" content="Adaptivt test med tio matrisuppgifter, din nivå direkt och facit som förklarar varje regel. Gratis, utan konto.">
 <meta property="og:url" content="https://matristest.se/gratis-logiktest.html">
 <meta property="og:image" content="https://matristest.se/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/site.css?v=62">
+<link rel="stylesheet" href="/assets/site.css?v=65">
 <script src="/assets/lang.js?v=15" defer></script>
 <script src="/assets/stat.js?v=2" defer></script>
 </head>
@@ -42,11 +42,11 @@
   <header class="page-header">
     <p class="meta">Gratis, utan konto</p>
     <h1>Gratis logiktest.</h1>
-    <p class="lead">Tio matrisuppgifter i stigande svårighet, från nivå 1 till 10. Du får resultatet direkt och facit som förklarar varje uppgift.</p>
+    <p class="lead">Tio matrisuppgifter där svårigheten följer dina svar, som i de adaptiva rekryteringstesten. Du får din nivå direkt och facit som förklarar varje uppgift.</p>
   </header>
 
   <section class="block" id="testet">
-    <div class="card sample" data-sample="/assets/gratistest.json?v=1" data-sample-once="gratistest-1" data-sample-seconds="60" data-sample-web="https://app.matristest.se/?lang=sv" data-sample-app="https://apps.apple.com/se/app/id6814397251?pt=126693486&amp;ct=sv-gratis-logiktest&amp;mt=8">
+    <div class="card sample" data-sample="/assets/gratistest-bank.json?v=1" data-sample-once="gratistest-2" data-sample-adaptive="10" data-sample-mode="test" data-sample-seconds="60" data-sample-web="https://app.matristest.se/?lang=sv" data-sample-app="https://apps.apple.com/se/app/id6814397251?pt=126693486&amp;ct=sv-gratis-logiktest&amp;mt=8">
       <div class="sample-body"><p class="caption">Läser in uppgifterna …</p></div>
     </div>
   </section>
@@ -55,12 +55,12 @@
   <article class="card prose" id="sa-fungerar-det">
     <h2>Så fungerar testet</h2>
     <p>Varje uppgift är ett rutnät med tre gånger tre rutor där den sista saknas. Rutorna följer en eller flera regler, åt höger och nedåt. Din uppgift är att hitta regeln och välja den figur som passar i den tomma rutan bland sex alternativ.</p>
-    <p>Du har en minut per fråga, ungefär som i rekryteringstesten, och ett tryck är ditt svar. Tar tiden slut räknas frågan som fel och nästa kommer. Uppgift 1 är lätt och uppgift 10 är svår: på de sista nivåerna styrs rutorna av flera regler samtidigt, och varje felaktigt alternativ skiljer sig från svaret i bara en regel. Du gör testet en gång. Resultatet sparas bara i din webbläsare, så att du kan gå tillbaka till facit, och du behöver inget konto.</p>
+    <p>Du har en minut per fråga, ungefär som i rekryteringstesten. Klockan börjar när du trycker på Starta testet. Du väljer ett alternativ och trycker på Nästa, och du kan inte gå tillbaka. Tar tiden slut räknas alternativet du valt, eller frågan som fel om du inte valt något. Testet är adaptivt: du börjar på nivå 4 av 10, ett rätt svar ger en svårare uppgift och ett fel en lättare. På de högsta nivåerna styrs rutorna av flera regler samtidigt, och varje felaktigt alternativ skiljer sig från svaret i bara en regel. Uppgifterna väljs ur en bank, så två personer får sällan samma test. Du gör testet en gång. Resultatet sparas bara i din webbläsare, så att du kan gå tillbaka till facit, och du behöver inget konto.</p>
   </article>
 
   <article class="card prose" id="resultatet">
     <h2>Vad resultatet säger</h2>
-    <p>Resultatet är antalet rätt av tio. Eftersom uppgifterna blir svårare för varje fråga säger det ungefär hur långt upp i svårighet du kommer i dag. Facit under resultatet visar för varje uppgift vilken regel som gällde, så att du ser exakt vad du missade utan att jämföra rutorna igen.</p>
+    <p>Resultatet är en nivå från 1 till 10. När du svarar rätt och fel om vartannat har svårigheten hittat din nivå, och därför räknas nivån på de sista frågorna: snittet av var svaren landade. Antalet rätt står under nivån, men säger mindre än i ett vanligt test, eftersom ett adaptivt test lägger frågorna där du svarar rätt ungefär varannan gång. Facit under resultatet visar för varje uppgift vilken regel som gällde, så att du ser exakt vad du missade utan att jämföra rutorna igen.</p>
     <p>Nivåerna är vår egen skala från 1 till 10. De visar hur svåra uppgifter du klarar här, inte vad du får i ett annat test. Det som går att ändra är hur väl du känner formatet och reglerna, och det är det övning ger.</p>
   </article>
 
@@ -136,6 +136,6 @@
   </nav>
 </footer>
 </div>
-<script src="/assets/matrix.js?v=61" defer></script>
+<script src="/assets/matrix.js?v=65" defer></script>
 </body>
 </html>

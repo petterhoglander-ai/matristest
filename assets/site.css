@@ -621,6 +621,16 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
 .review .right strong { color: var(--correct); }
 .review .wrong strong { color: var(--wrong); }
 .review span { display: block; color: var(--ink-soft); }
+/* Gratistestet: facit för fem frågor, sedan uppmaningen och de låsta. */
+.sample .review li.review-cta { display: block; margin: var(--space-snug) 0; padding: var(--space-normal); border: 0; border-radius: 16px; background: var(--background); text-align: center; }
+.sample .review .review-cta h3 { font-size: 18px; letter-spacing: -0.01em; margin: 0 0 var(--space-hair); }
+.sample .review .review-cta p { margin: 0 0 var(--space-normal); color: var(--ink-soft); font-size: 15px; }
+.sample .review .review-cta .sample-two { grid-template-columns: 1fr; }
+.sample .review .review-cta .button { width: 100%; }
+.review li.locked .review-figure { background: var(--hairline); border-color: transparent; }
+.review li.locked .bar { height: 10px; margin-top: 8px; border-radius: 5px; background: var(--hairline); }
+.review li.locked .bar.short { width: 60%; }
+.review li.locked { opacity: 0.7; }
 .restart { display: block; margin: var(--space-tight) auto 0; min-height: var(--target); padding: 0 var(--space-normal); background: none; border: 0; font: inherit; font-size: 15px; font-weight: 600; color: var(--ink-soft); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .restart:hover { color: var(--ink); }
 /* Gratistestet: testet står direkt under rubriken, och korten under har
@@ -637,6 +647,23 @@ svg.play { width: 1em; height: 1em; flex: 0 0 auto; }
   .stage { width: auto; display: flex; justify-content: center; align-items: stretch; gap: var(--space-wide); }
   .sample .matrix { width: var(--side); flex: 0 0 auto; margin: 0; }
   .sample .options { grid-template-columns: repeat(2, 1fr); margin: 0; width: calc((var(--side) - 16px) / 3 * 2 + 8px); align-content: space-between; }
+}
+/* Gratistestet i testläget (2027-01-01): startskärm, och Nästa under
+   alternativen. Knappens rad tar plats, så matrisen krymper lika mycket. */
+.sample-start { max-width: 460px; margin: var(--space-tight) auto 0; text-align: left; }
+.sample-start .result-label { text-align: center; margin: 0; }
+.sample .sample-start h3 { text-align: center; font-size: clamp(22px, 4vw, 28px); letter-spacing: -0.02em; line-height: 1.2; margin: var(--space-hair) 0 var(--space-normal); }
+.sample-start ul { margin: 0 0 var(--space-wide); padding-left: 20px; color: var(--ink-soft); font-size: 16px; line-height: 1.45; }
+.sample-start li { margin: 0 0 var(--space-tight); }
+.sample-start .button { display: flex; width: 100%; }
+.sample .result .result-sub { margin: calc(-1 * var(--space-normal)) 0 var(--space-wide); color: var(--ink-soft); font-size: 15px; }
+.sample-next { display: flex; justify-content: flex-end; margin-top: var(--space-snug); }
+.sample-next .button { min-width: 180px; }
+.sample-next .button:disabled { opacity: 0.4; cursor: default; transform: none; }
+@media (max-width: 759px) { .sample-next .button { width: 100%; } }
+@media (min-width: 760px) {
+  .sample[data-sample-mode="test"].card { --side: clamp(230px, calc(100svh - 500px), 380px); }
+  .sample[data-sample-mode="test"] .sample-next { width: calc(var(--side) + var(--space-wide) + (var(--side) - 16px) / 3 * 2 + 8px); margin-left: auto; margin-right: auto; }
 }
 .hidden { display: none !important; }
 
